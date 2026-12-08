@@ -1,0 +1,27 @@
+@layer legacy{
+/* Owner workspace layout. Surface and text colours come from the shared console theme. */
+.admin-workspace .admin-overview-grid, .admin-workspace .admin-delivery-grid {
+  display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 12px; align-items: start;
+}
+.admin-workspace .admin-delivery-grid { grid-template-columns: minmax(0,1.45fr) minmax(300px,1fr); }
+.admin-workspace .admin-project-filters { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: 10px; }
+.admin-workspace .admin-project-filters label { margin: 0; }
+.admin-workspace .admin-project-filters :is(input,select) { min-height: 39px; margin: 4px 0 0; }
+.admin-workspace .admin-queue { display: grid; margin-bottom: 10px; }
+.admin-workspace .admin-queue > a {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 1px;
+  border-bottom: 1px solid var(--cc-line); font-size: 12px; overflow-wrap: anywhere;
+}
+.admin-workspace .admin-queue > a small { display: block; font-size: 10px; }
+.admin-workspace .admin-queue > a:last-child { border-bottom: 0; }
+.admin-workspace .admin-queue > a:hover { background: var(--cc-hover); }
+.admin-workspace .admin-table-scroll { width: 100%; overflow: auto; border: 1px solid var(--cc-line); border-radius: 12px; margin-bottom: 12px; }
+.admin-workspace .admin-table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; font-size: 12px; }
+.admin-workspace .admin-table th { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; padding: 8px 10px; border-bottom: 1px solid var(--cc-line); }
+.admin-workspace .admin-table td { padding: 8px 10px; border-top: 1px solid var(--cc-line); vertical-align: middle; }
+.admin-workspace .admin-table small { display: block; margin-top: 2px; font-size: 10px; }
+.admin-workspace .cc-table-details summary { cursor: pointer; padding: 6px 1px; font-weight: 650; }
+@media (max-width: 1040px) { .admin-workspace .admin-delivery-grid { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 760px) { .admin-workspace :is(.admin-overview-grid,.admin-project-filters) { grid-template-columns: minmax(0,1fr); } }
+
+}

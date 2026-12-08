@@ -1,0 +1,103 @@
+{
+  "brand": "Auralis Retreats",
+  "website_tier_inr": 60000,
+  "route_count": 19,
+  "base_path": "/demo/6/site/",
+  "routes": [
+    {
+      "path": "/",
+      "title": "Collection home",
+      "kind": "full-page"
+    },
+    {
+      "path": "/stays",
+      "title": "Hideaway collection",
+      "kind": "full-page"
+    },
+    {
+      "path": "/retreat/canopy",
+      "title": "The Canopy House",
+      "kind": "full-page"
+    },
+    {
+      "path": "/retreat/water",
+      "title": "Stillwater Sanctuary",
+      "kind": "full-page"
+    },
+    {
+      "path": "/retreat/highlands",
+      "title": "Highland Residence",
+      "kind": "full-page"
+    },
+    {
+      "path": "/room/canopy-villa",
+      "title": "Forest Villa",
+      "kind": "full-page"
+    },
+    {
+      "path": "/room/water-suite",
+      "title": "Water Garden Suite",
+      "kind": "full-page"
+    },
+    {
+      "path": "/room/highland-residence",
+      "title": "Highland Residence room",
+      "kind": "full-page"
+    },
+    {
+      "path": "/rituals",
+      "title": "Ways to restore",
+      "kind": "full-page"
+    },
+    {
+      "path": "/experience/forest",
+      "title": "The quieter path",
+      "kind": "full-page"
+    },
+    {
+      "path": "/dining",
+      "title": "At the table",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journeys",
+      "title": "Three unhurried days",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal",
+      "title": "The slower journal",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal/slow-mornings",
+      "title": "The luxury of a slow morning",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal/a-table-in-place",
+      "title": "A sense of place",
+      "kind": "full-page"
+    },
+    {
+      "path": "/philosophy",
+      "title": "Our philosophy",
+      "kind": "full-page"
+    },
+    {
+      "path": "/plan",
+      "title": "Stay planner",
+      "kind": "full-page"
+    },
+    {
+      "path": "/login",
+      "title": "Demo member entry",
+      "kind": "full-page"
+    },
+    {
+      "path": "/member",
+      "title": "Saved stays",
+      "kind": "full-page"
+    }
+  ]
+}

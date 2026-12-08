@@ -1,0 +1,108 @@
+{
+  "brand": "ORA Atelier",
+  "website_tier_inr": 100000,
+  "route_count": 20,
+  "base_path": "/demo/8/site/",
+  "routes": [
+    {
+      "path": "/",
+      "title": "Digital flagship home",
+      "kind": "full-page"
+    },
+    {
+      "path": "/collection",
+      "title": "Complete collection",
+      "kind": "full-page"
+    },
+    {
+      "path": "/timepieces",
+      "title": "Timepieces catalogue",
+      "kind": "full-page"
+    },
+    {
+      "path": "/objects",
+      "title": "Objects catalogue",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/meridian",
+      "title": "Meridian",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/solstice",
+      "title": "Solstice",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/umbra",
+      "title": "Umbra",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/tide",
+      "title": "Tide",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/arc",
+      "title": "Arc clock",
+      "kind": "full-page"
+    },
+    {
+      "path": "/product/form",
+      "title": "Form vessel",
+      "kind": "full-page"
+    },
+    {
+      "path": "/atelier",
+      "title": "Atelier and scroll craft story",
+      "kind": "full-page"
+    },
+    {
+      "path": "/materials",
+      "title": "Material library",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal",
+      "title": "Journal index",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal/the-shape-of-time",
+      "title": "The shape of time article",
+      "kind": "full-page"
+    },
+    {
+      "path": "/journal/objects-that-stay",
+      "title": "Objects that stay article",
+      "kind": "full-page"
+    },
+    {
+      "path": "/services",
+      "title": "Care and services",
+      "kind": "full-page"
+    },
+    {
+      "path": "/appointments",
+      "title": "Appointment planner",
+      "kind": "full-page"
+    },
+    {
+      "path": "/bag",
+      "title": "Shopping bag",
+      "kind": "full-page"
+    },
+    {
+      "path": "/checkout",
+      "title": "Checkout and confirmation",
+      "kind": "full-page"
+    },
+    {
+      "path": "/account",
+      "title": "Collector account",
+      "kind": "full-page"
+    }
+  ]
+}

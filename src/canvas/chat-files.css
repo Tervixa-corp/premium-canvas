@@ -1,0 +1,31 @@
+@layer legacy{
+.chat-compose.with-files{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:end;gap:12px}
+.chat-compose.with-files textarea{width:100%;min-width:0;min-height:64px;resize:vertical;margin:0}
+.chat-attach-button{width:44px;height:44px;border:1px solid #c8c9d8;border-radius:50%;background:#ffffff;color:#453bf7;display:grid;place-items:center;cursor:pointer;margin-bottom:9px}
+.chat-attach-button:hover{background:#efeff9;border-color:#453bf7}
+.chat-attach-button:focus-visible,.attachment-download:focus-visible{outline:3px solid #5850ee;outline-offset:4px}
+.chat-attach-button svg{width:23px;height:23px}.chat-attach-button:disabled{opacity:.5;cursor:wait}
+.chat-file-input{display:none}.chat-attachment-draft{padding:14px 20px;background:#f7f5f1;border-top:1px solid #dcd7cc}
+.chat-attachment-draft>label{margin-bottom:12px}.chat-attachment-draft select{background:#ffffff}.chat-attachment-draft .small{margin:8px 0}
+.chat-selection-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.chat-selection{display:flex;align-items:center;gap:10px;min-width:0;padding:8px;background:#ffffff;border:1px solid #dcd7cc;border-radius:10px}
+.chat-selection-picture{width:44px;height:44px;flex:none;display:grid;place-items:center;overflow:hidden;border-radius:7px;background:#ede9df;color:#453bf7;font-size:25px}
+.chat-selection-picture img{width:100%;height:100%;object-fit:cover}.chat-selection>div:nth-child(2){min-width:0;flex:1}.chat-selection b{display:block;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chat-selection small{display:block;font-size:11px;color:#595b75;margin-top:3px}.chat-selection .text-link{font-size:22px;padding:6px}
+.chat-draft-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.chat-draft-heading strong{font-size:14px;color:#2c2872}.chat-upload-progress{width:100%;height:7px;accent-color:#453bf7}
+.messages article:has(.chat-attachments){width:min(430px,90%);max-width:90%;padding:12px}.chat-attachments{margin:10px 0}.messages .attachment-project{font-size:11px;color:#5b5e80;margin:0 0 8px;white-space:normal}
+.attachment-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.attachment-media-grid.single{grid-template-columns:minmax(0,1fr);max-width:300px}
+.chat-attachment{min-width:0}.attachment-square{aspect-ratio:1;position:relative;overflow:hidden;border-radius:10px;background:#dfd9cb}.attachment-square img,.attachment-square video{width:100%;height:100%;object-fit:cover;display:block}.attachment-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3d3992;background:linear-gradient(145deg,#ebeaf6,#d5cebe)}.attachment-placeholder>span{font-size:42px;margin-bottom:20px}.messages .attachment-placeholder small{color:#3d3992}
+.messages .attachment-placeholder>span{font-size:42px;color:#3d3992}.attachment-download{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;display:grid;place-items:center;border:1px solid #ffffffaa;background:#2c2876e8;color:#ffffff;border-radius:50%;cursor:pointer;box-shadow:0 2px 14px #0004}.attachment-download:hover{background:#453bf7}.attachment-download:disabled{opacity:.55;cursor:default}.attachment-download svg{width:22px;height:22px}.messages .attachment-spinner{font-size:25px;color:#ffffff}.messages .attachment-video-label{position:absolute;bottom:8px;left:8px;padding:3px 6px;background:#2f2b75dc;color:#ffffff;font-size:9px;border-radius:4px;letter-spacing:1px}
+.attachment-caption{padding:5px 1px 2px}.attachment-caption b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;font-weight:600}.messages .attachment-caption small{font-size:10px;color:#5b5e80}.attachment-caption .text-link{font-size:10px;display:block;padding:3px 0}
+.attachment-show-more{width:100%;border:1px solid #c1c3d6;background:#ffffff;border-radius:8px;padding:9px;color:#453bf7;cursor:pointer;font-size:12px;margin-top:7px;font-weight:600}.attachment-documents{display:grid;gap:7px;margin-top:8px}.attachment-document{width:100%;display:flex;text-align:left;align-items:center;gap:10px;border:1px solid #c7c8d9;border-radius:10px;background:#ffffff;padding:12px;color:#2f2d64;cursor:pointer}.attachment-document:disabled{opacity:.6;cursor:default}.messages .attachment-document-icon{font-size:25px;flex:none;color:#453bf7}.attachment-document>div{min-width:0;flex:1}.attachment-document b{display:block;font-size:13px;overflow-wrap:anywhere}.messages .attachment-document small{display:block;margin-top:4px;color:#5b5e80;font-size:11px}.attachment-document>svg{width:21px;height:21px;flex:none;color:#453bf7}.messages .attachment-result{font-size:11px;white-space:normal;overflow-wrap:anywhere;color:#3328f6;margin:6px 0}.messages .attachment-result.error{color:#9b2619}.messages .chat-attachments button{font-family:inherit}
+.client-workspace-path{overflow-wrap:anywhere;font-size:12px;background:#f5f3ed;border-radius:8px;padding:10px;color:#3e3994}.client-workspace-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.client-workspace-actions .button{min-height:42px;font-size:13px}
+@media(max-width:600px){.chat-compose.with-files{grid-template-columns:38px minmax(0,1fr) auto;padding:12px;gap:8px}.chat-attach-button{width:38px;height:38px}.chat-compose.with-files>.button{font-size:12px;padding:12px 10px;min-height:44px;gap:4px;margin-left:0}.chat-selection-list{grid-template-columns:minmax(0,1fr)}.chat-attachment-draft{padding:12px}.messages article:has(.chat-attachments){width:94%;max-width:94%}.attachment-download{width:40px;height:40px}.attachment-caption b{font-size:10px}}
+.chat-folder-tools{margin:12px 0;border:1px solid var(--line,#d8dbd2);border-radius:12px;padding:12px}
+.chat-folder-tools>summary{cursor:pointer;font-weight:650}
+.chat-folder-tools .panel{margin-top:12px;box-shadow:none}
+.drive-settings form{display:grid;gap:12px;margin:20px 0}
+.drive-settings code{overflow-wrap:anywhere}
+.drive-settings details{margin-top:18px}
+.drive-settings details li{margin:8px 0}
+
+}

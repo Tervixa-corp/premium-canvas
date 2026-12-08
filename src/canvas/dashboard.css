@@ -1,0 +1,73 @@
+/*
+  Canvas — dashboard re-skin (customer workspace + studio admin).
+  Same components and behaviour, new identity: bone / ink surfaces, ultramarine actions,
+  a citron "active" signal and the Bricolage + Hanken type pair used on the public site.
+  Everything here is unlayered, so it overrides `@layer legacy` without specificity fights.
+*/
+html[data-view=app],html[data-view=app] body{background:#ebe7dc;font-family:var(--cv-body,'Hanken Grotesk Variable',system-ui,sans-serif)}
+
+.canvas-console[data-console-tone="light"]{
+  --cc-paper:#ebe7dc;--cc-surface:#f8f5ed;--cc-card:#f2eee3;--cc-field:#f8f5ed;
+  --cc-line:#d8d1c0;--cc-field-line:#b9b19d;--cc-ink:#12121a;--cc-muted:#585665;
+  --cc-glow:#d9d9ff;--cc-glass:#f8f5edeb;--cc-lens:linear-gradient(165deg,#ffffff,#ece8dc);
+  --cc-lens-on:#12121a;--cc-tab:#0a0a0f;--cc-tab-on:#e4ff3d;--cc-tab-shadow:0 6px 14px -6px #0a0a0f66;
+  --cc-hover:#3b3bff14;--cc-selected:#e5e5ff;--cc-focus:#3b3bff;--cc-focus-soft:#3b3bff33;
+  --cc-float:0 12px 34px -16px #1a1a4a40;
+  --cc-accent:#2a2ad6;--cc-accent-fill:#3b3bff;--cc-accent-hover:#2828e0;--cc-accent-on:#ffffff;
+  --cc-accent-soft:#e5e5ff;--cc-accent-border:#a8a8ff;--cc-accent-line:#5555ff;--cc-accent-shadow:0 8px 18px -8px #3b3bff80;--cc-accent-halo:#c8c8ff80;
+  --cc-teal:#2a2ad6;--cc-teal-line:#7b7bff;--cc-teal-soft:#e9e9ff;--cc-teal-border:#bcbcff;
+  --cc-gold:#5f6b00;--cc-gold-line:#a0b000;--cc-gold-soft:#f2f8c4;
+}
+.canvas-console[data-console-tone="dark"]{
+  --cc-paper:#0a0a10;--cc-surface:#14141d;--cc-card:#191924;--cc-field:#191924;
+  --cc-line:#2b2b3b;--cc-field-line:#47475c;--cc-ink:#efeadf;--cc-muted:#a4a2b4;
+  --cc-glow:#1c1c52;--cc-glass:#12121bd9;--cc-lens:linear-gradient(165deg,#212130,#14141d);
+  --cc-lens-on:#efeadf;--cc-tab:#e4ff3d;--cc-tab-on:#0a0a0f;--cc-tab-shadow:0 6px 16px -6px #e4ff3d55;
+  --cc-hover:#8f8fff22;--cc-selected:#20203f;--cc-focus:#a5a5ff;--cc-focus-soft:#a5a5ff44;
+  --cc-float:0 14px 40px -16px #000000b0;
+  --cc-accent:#e4ff3d;--cc-accent-fill:#e4ff3d;--cc-accent-hover:#f2ff8c;--cc-accent-on:#0a0a0f;
+  --cc-accent-soft:#2b3009;--cc-accent-border:#87971c;--cc-accent-line:#c3d92e;--cc-accent-shadow:0 8px 20px -8px #e4ff3d55;--cc-accent-halo:#e4ff3d22;
+  --cc-teal:#a5a5ff;--cc-teal-line:#6c6cff;--cc-teal-soft:#20203f;--cc-teal-border:#3d3d8a;
+  --cc-gold:#e4ff3d;--cc-gold-line:#a8bd22;--cc-gold-soft:#2b3009;
+}
+
+/* type */
+.canvas-console{font-family:var(--cv-body,'Hanken Grotesk Variable',system-ui,sans-serif);-webkit-font-smoothing:antialiased}
+.canvas-console :is(h1,h2,h3){font-family:var(--cv-display,'Bricolage Grotesque Variable',system-ui,sans-serif);letter-spacing:-.035em;font-weight:650}
+.canvas-console .workspace-top h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.05em;font-weight:700}
+.canvas-console :is(.tag,.eyebrow,.credits-badge small,.cc-field-label){font-family:var(--cv-mono,'JetBrains Mono Variable',monospace);letter-spacing:.08em}
+
+/* shell */
+.canvas-console .cc-topbar,.canvas-console .cc-rail-links,.canvas-console .cc-rail-bottom,.canvas-console .cc-appearance{border-radius:22px}
+.canvas-console .cc-top-switch,.canvas-console .cc-segment{border-radius:999px}
+.canvas-console .cc-brand-mark{border-radius:12px;overflow:hidden}
+.canvas-console .cc-new-button{background:var(--cv-citron,#e4ff3d);color:#0a0a0f;border:0;border-radius:999px;font-weight:700;box-shadow:0 10px 22px -12px rgba(150,170,0,.9);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.canvas-console .cc-new-button:hover{transform:translateY(-2px) rotate(-.6deg);box-shadow:0 16px 28px -12px rgba(150,170,0,.95)}
+.canvas-console .cc-profile>span{background:var(--cc-accent-fill);color:var(--cc-accent-on);border-radius:50%;font-family:var(--cv-display)}
+.canvas-console .credits-badge{border-radius:999px;font-weight:600}
+.canvas-console .credits-badge.low{animation:cc-pulse 2.6s ease-in-out infinite}
+@keyframes cc-pulse{50%{box-shadow:0 0 0 6px rgba(228,255,61,.22)}}
+
+/* surfaces and actions */
+.canvas-console :is(.panel,.plan-card,.cc-project-card,.cc-metric,.auth-card){border-radius:22px;border-color:var(--cc-line);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .3s}
+.canvas-console :is(.cc-project-card,.plan-card):hover{transform:translateY(-4px);box-shadow:var(--cc-float);border-color:var(--cc-accent-line)}
+.canvas-console .button,.canvas-console button.button{border-radius:999px;font-weight:600;letter-spacing:-.005em;transition:transform .35s cubic-bezier(.2,.7,.2,1),background .25s,box-shadow .25s}
+.canvas-console .button:not(.secondary):not(:disabled){background:var(--cc-accent-fill);color:var(--cc-accent-on);border-color:transparent;box-shadow:var(--cc-accent-shadow)}
+.canvas-console .button:not(.secondary):not(:disabled):hover{background:var(--cc-accent-hover);transform:translateY(-2px)}
+.canvas-console .button.secondary{background:transparent;color:var(--cc-ink);border:1.5px solid var(--cc-field-line)}
+.canvas-console .button.secondary:hover:not(:disabled){border-color:var(--cc-ink);transform:translateY(-2px)}
+.canvas-console :is(input,select,textarea):focus-visible,.canvas-console :is(a,button):focus-visible{outline:3px solid var(--cc-focus);outline-offset:2px}
+.canvas-console :is(input,select,textarea){border-radius:14px}
+.canvas-console .notice{border-radius:16px}
+.canvas-console .empty-state{border-radius:26px}
+.canvas-console .preview-panel{border-radius:22px;overflow:hidden}
+.canvas-console .cc-indicator{border-radius:inherit}
+
+/* legacy embedded on public routes (terms, status, second sign-in) */
+.cv-legacy{font-family:var(--cv-body,'Hanken Grotesk Variable',system-ui,sans-serif);color:#1b1b24}
+.cv-legacy :is(h1,h2,h3){font-family:var(--cv-display,'Bricolage Grotesque Variable',system-ui,sans-serif);letter-spacing:-.035em}
+.cv-legacy .section,.cv-legacy .wrap{padding-left:0;padding-right:0;margin-inline:auto}
+.cv-legacy .button:not(.secondary):not(:disabled){background:#3b3bff;color:#fff;border-radius:999px}
+.cv-legacy .button.secondary{border-radius:999px}
+
+@media(prefers-reduced-motion:reduce){.canvas-console *{animation:none!important;transition-duration:.01ms!important}}

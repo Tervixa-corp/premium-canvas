@@ -1,0 +1,13 @@
+{
+  "campaign": "Veloce flagship design study / October 2026",
+  "generatedImages": [
+    {"file":"launch-studio.webp","source":"Original image generated for Tervixa Canvas","brief":"Photographic midnight graphite electric roadster in an architectural blue light studio. Reference silhouette: the licensed CarConcept model used in the live viewer. No third-party campaign image or badge."},
+    {"file":"precision-macro.webp","source":"Original image generated for Tervixa Canvas","brief":"Matching automotive campaign detail: forged wheel, blade headlight, graphite fender and carbon lower surface."}
+  ],
+  "model": {
+    "source":"https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "artist":"Eric Chadwick / Darmstadt Graphics Group GmbH, 2024",
+    "license":"CC BY 4.0",
+    "adaptation":"Removed model license plate/emblems from the visible presentation, applied custom material studies and a new studio environment. Offline glTF Transform 4.5.0 simplification, quantization and WebP packaging preserve node and material identities. No runtime geometry decoder is required."
+  }
+}

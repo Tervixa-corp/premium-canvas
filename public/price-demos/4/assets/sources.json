@@ -1,0 +1,111 @@
+{
+  "sourceProvider": "Unsplash",
+  "purpose": "Illustrative photography for a fictional Canvas demo; no claim of architectural or hotel authorship.",
+  "downloadDate": "2026-10-14",
+  "images": [
+    {
+      "site": 4,
+      "id": "photo-1497366754035-f200968a6e72",
+      "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1497366754035-f200968a6e72.avif",
+      "bytes": 63554,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        935
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1497366811353-6870744d04b2",
+      "source": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1497366811353-6870744d04b2.avif",
+      "bytes": 92491,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        935
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1511818966892-d7d671e672a2",
+      "source": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1511818966892-d7d671e672a2.avif",
+      "bytes": 210349,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        933
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1600210492486-724fe5c67fb0",
+      "source": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1600210492486-724fe5c67fb0.avif",
+      "bytes": 153099,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        1050
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1600566753086-00f18fb6b3ea",
+      "source": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1600566753086-00f18fb6b3ea.avif",
+      "bytes": 105350,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        933
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1600607687920-4e2a09cf159d",
+      "source": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1600607687920-4e2a09cf159d.avif",
+      "bytes": 86632,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        933
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1615874959474-d609969a20ed",
+      "source": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1615874959474-d609969a20ed.avif",
+      "bytes": 171926,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        1400
+      ]
+    },
+    {
+      "site": 4,
+      "id": "photo-1616486338812-3dadae4b4ace",
+      "source": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80",
+      "path": "./assets/photo-1616486338812-3dadae4b4ace.avif",
+      "bytes": 98054,
+      "contentType": "image/avif",
+      "format": "AVIF",
+      "dimensions": [
+        1400,
+        788
+      ]
+    }
+  ]
+}

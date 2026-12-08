@@ -1,0 +1,106 @@
+{
+  "source": "Unsplash public photography",
+  "images": [
+    {
+      "original_url": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/butter-croissant.webp",
+      "bytes": 89404,
+      "width": 700,
+      "height": 560,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/cafe-details.webp",
+      "bytes": 90536,
+      "width": 700,
+      "height": 467,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1400&q=85",
+      "download_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=max&w=1400&q=80&h=1400",
+      "local_path": "./assets/cafe-space.webp",
+      "bytes": 132498,
+      "width": 1400,
+      "height": 925,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85",
+      "download_url": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=max&w=1000&q=80&h=1400",
+      "local_path": "./assets/coffee-story.webp",
+      "bytes": 60192,
+      "width": 1000,
+      "height": 667,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/cold-brew.webp",
+      "bytes": 84164,
+      "width": 700,
+      "height": 1050,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/espresso.webp",
+      "bytes": 120756,
+      "width": 700,
+      "height": 1050,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/flat-white.webp",
+      "bytes": 45990,
+      "width": 700,
+      "height": 467,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/morning-toast.webp",
+      "bytes": 77440,
+      "width": 700,
+      "height": 700,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=85",
+      "download_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=max&w=1400&q=80&h=1400",
+      "local_path": "./assets/morrow-cafe-interior.webp",
+      "bytes": 331004,
+      "width": 1400,
+      "height": 960,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    },
+    {
+      "original_url": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",
+      "download_url": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=max&w=700&q=80&h=1400",
+      "local_path": "./assets/proper-tea.webp",
+      "bytes": 30584,
+      "width": 700,
+      "height": 966,
+      "format": "WEBP",
+      "content_type": "image/webp"
+    }
+  ],
+  "failed_downloads": []
+}

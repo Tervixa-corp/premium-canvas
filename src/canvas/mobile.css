@@ -1,0 +1,106 @@
+@layer legacy{
+/* Phone and tablet layouts retain the full workspace, with a compact menu. */
+.mobile-navigation { display: contents; }
+.mobile-menu-toggle { display: none; }
+@media (max-width: 1100px) {
+ .editor-layout,.settings-grid,.domain-layout { grid-template-columns: minmax(0,1fr); }
+ .workspace-main,.workspace-top>div,.conversation,.project-card,.plan-card { min-width:0; }
+ .public-header { gap:16px; }
+}
+@media (max-width: 900px) {
+ .public-header { display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:84px;padding-block:12px;gap:12px; }
+ .public-menu { display:contents; }
+ .public-menu>.mobile-menu-toggle { display:flex;align-items:center;justify-content:space-between;gap:14px;grid-column:2;grid-row:1; }
+ .public-header .public-menu>nav { grid-column:1/-1;display:none;flex-direction:column;align-items:stretch;gap:4px;padding:12px 0;max-height:70dvh;overflow-y:auto; }
+ .public-header .public-menu[data-open=true]>nav { display:flex; }
+ .public-header nav>a { min-height:48px;padding:12px 14px!important;font-size:16px; }
+ .public-header .admin-link { font-size:15px; }
+ .mobile-menu-toggle { border:1px solid var(--field-line);border-radius:9px;background:var(--surface);padding:10px 14px;min-height:48px;font-size:15px;font-weight:700; }
+ .mobile-menu-toggle>span { font-size:22px;line-height:1; }
+ .wrap { width:calc(100% - 36px); }
+ .workspace { display:block; }
+ .sidebar,.admin-workspace .sidebar { position:relative;width:auto;height:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:16px 18px;overflow:visible; }
+ .sidebar .brand { margin:0;min-width:0;gap:8px;font-size:20px; }
+ .sidebar .brand>span { font-size:20px; }
+ .sidebar .brand img { width:38px;height:38px; }
+ .sidebar>.eyebrow { display:none; }
+ .sidebar-bottom,.admin-workspace .sidebar-bottom { grid-column:2;grid-row:1;position:static;margin:0;padding:0;border:0;align-self:center; }
+ .sidebar-bottom .mini-profile { display:none; }
+ .sidebar-bottom>button { min-height:44px;font-size:13px;margin:0;padding:6px; }
+ .sidebar .workspace-menu { display:block;grid-column:1/-1; }
+ .workspace-menu>.mobile-menu-toggle { display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;color:#ffffff;background:#373289;border-color:#777a9e; }
+ .sidebar .workspace-menu>nav { display:none;margin:12px 0 0;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px; }
+ .sidebar .workspace-menu[data-open=true]>nav { display:grid; }
+ .sidebar nav a,.admin-workspace .sidebar nav a { min-height:48px;font-size:14px;line-height:1.5;padding:12px;white-space:normal; }
+ .workspace-main { width:auto;margin:0;padding:28px 18px; }
+ .workspace-top { flex-wrap:wrap;gap:16px; }
+ .workspace-top h1 { font-size:clamp(30px,7vw,42px); }
+ .plan-grid,.service-grid,.project-grid,.process-grid { grid-template-columns:minmax(0,1fr); }
+ .public-footer { gap:25px;flex-wrap:wrap; }
+}
+@media (max-width: 600px) {
+ body { font-size:16px; }
+ .wrap { width:calc(100% - 32px); }
+ .section { padding-block:48px; }
+ h1,.hero h1,.plans-page>h1 { font-size:clamp(38px,10vw,56px); }
+ h2 { font-size:clamp(28px,8vw,38px); }
+ .hero { padding-top:36px;gap:34px; }
+ .hero-art { max-width:100%;padding-inline:8px; }
+ .browser-card { transform:rotate(1deg); }
+ .floating-chip { left:0;max-width:85%;font-size:13px;padding:12px 16px; }
+ .corner-cross { right:0; }
+ .lead,.hero .lead,.panel p,.case-copy p,.service-grid p { font-size:16px;line-height:1.75; }
+ .hero-bottom { flex-direction:column;gap:12px; }
+ .section-title,.panel-heading,.preview-toolbar,.project-heading { flex-wrap:wrap;align-items:flex-start; }
+ .button,.text-link,.panel-heading>button,.project-tabs button { min-height:48px;font-size:15px; }
+ .actions { gap:12px; }
+ .panel { padding:20px; }
+ .panel h2 { font-size:28px; }
+ input,select,textarea { font-size:16px!important;max-width:100%; }
+ input,select { min-height:48px; }
+ label,.small,.panel p.small { font-size:14px; }
+ .panel form,.auth-card,.auth-panel,.domain-name-fields,.registrant-grid,.settings-grid { min-width:0; }
+ .domain-name-fields,.registrant-grid,.domain-search-results,.pack-grid { grid-template-columns:minmax(0,1fr); }
+ .pack-grid .panel { display:block; }
+ .pack-grid .panel .button { margin-top:16px;width:100%; }
+ .project-tabs { gap:8px;margin-block:18px; }
+ .project-tabs button { flex:1 1 auto;text-align:center;padding:10px 12px; }
+ .conversation { min-width:0;min-height:0; }
+ .conversation-heading { padding:16px; }
+ .conversation-heading h3 { font-size:21px; }
+ .messages { height:clamp(290px,52dvh,520px);padding:14px; }
+ .messages article { max-width:94%;padding:12px 14px; }
+ .chat-compose.with-files { grid-template-columns:44px minmax(0,1fr);gap:10px;padding:12px; }
+ .chat-compose.with-files>.button { grid-column:2;width:100%;min-height:48px;font-size:15px; }
+ .chat-attach-button { width:44px;height:44px; }
+ .chat-compose textarea { min-height:64px;max-height:180px; }
+ .attachment-caption b,.messages .attachment-caption small,.messages .attachment-document small { font-size:12px; }
+ .messages .attachment-document b { font-size:14px; }
+ .attachment-download { width:44px;height:44px; }
+ .admin-workspace .admin-metrics { grid-template-columns:minmax(0,1fr); }
+ .admin-detail-tabs,.customer-tabs { flex-wrap:wrap; }
+ .admin-detail-tabs button,.customer-tabs button { min-height:44px; }
+ .admin-table-scroll { overscroll-behavior-x:contain; }
+ .admin-table { font-size:14px; }
+ .admin-table .button { min-height:44px; }
+ .connection-row>span { max-width:100%; }
+ .connection-status { text-align:left;font-size:13px; }
+ .status-chip,.domain-card h3,.client-workspace-path,.invoice-number { overflow-wrap:anywhere;white-space:normal; }
+ .preview-panel .demo-browser-navigation button,.preview-panel .demo-browser-display button,.preview-panel .demo-browser-display a { width:44px;height:44px;flex:0 0 44px; }
+ .demo-browser-toolbar { gap:8px;padding:8px; }
+ .demo-browser-address { order:-1;flex:1 0 100%;min-width:0;font-size:12px; }
+ .demo-browser-navigation,.demo-browser-display { gap:4px; }
+ .demo-browser-display { margin-left:0;flex-wrap:wrap; }
+ .demo-browser-viewport { height:65dvh;min-height:380px;max-height:720px; }
+ .preview-panel .demo-browser iframe { height:100%; }
+ .demo-browser-mobile .demo-browser-viewport { width:min(390px,100%); }
+ .demo-browser-footer { gap:10px;flex-wrap:wrap;font-size:12px; }
+ .demo-upload-stages { font-size:13px; }
+ .demo-link-result>code { font-size:13px; }
+ .public-footer .brand { min-width:0; }
+ .admin-delivery-grid .preview-toolbar button { min-height:44px;font-size:14px; }
+ .first-project-note { flex-wrap:wrap; }
+ .plan-card .included-care small { font-size:14px; }
+}
+
+}

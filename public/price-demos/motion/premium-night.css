@@ -1,0 +1,179 @@
+/* The demo identities live in their artwork and type; the reading surface
+   stays neutral from the header to the final action. */
+:root:has(body[data-tx-flagship]),body[data-tx-flagship] {
+  color-scheme:dark; background:#000; color:#f1f1f1;
+  --paper:#000; --cream:#101010; --bg:#000; --panel:#151515; --raised:#1d1d1d;
+  --ink:#f1f1f1; --text:#f1f1f1; --muted:#b7b7b7; --line:#3b3b3b;
+  --deep:#090909; --dark:#090909; --night:#090909; --forest:#161616; --green:#a8d0b5;
+  --silver:#d6d6d6; --brass:#bdcfc9; --blue:#a0c8ff;
+}
+body[data-tx-flagship] :is(main,.header,.header.inner,.header.scrolled,header.nav,.footer,.header-reserve,.all-pages,.mobile-nav,
+  .inner-page,.inner-page.cream,.article-page,.checkout-light,.closing,.route-home .header nav,.v3-manifesto,
+  .atlas-launch,.atl-postcards,.auralis-arrival,.architect-hero,.architect-scene,.arrival-intro,.journal-section,
+  .auralis-botanical-collection,.auralis-day-score,.auralis-light-portal,.auralis-contour-statement,.auralis-quiet-coda,
+  .auralis-meadow,.auralis-meadow-footer,.ora-journal-print,.reference-panorama,.reference-panorama-stage,.reference-liquid,
+  .reference-liquid-stage,.reference-scrub,.reference-scrub-stage,.reference-tunnel,.reference-tunnel-stage,
+  .ln-ora-time,.ln-ora-mechanics,.ln-ora-light,.ln-ora-edit,.ln-ora-craft,.ln-ora-care,.ln-ae-word,.ln-ae-section,.ln-ae-survey,
+  .ln-ae-day,.ln-ae-life,.ln-ae-material,.ae-collections,.ae-elevation-note,.v3-materials,
+  .v3-plan-intro,.floorplan-section,.v3-collection-spec,.concierge-content,.cta-band,.design-sequence,.ritual-section,.forest-cta) {
+  background:#000; color:#f0f0f0; border-color:#303030;
+}
+body[data-tx-flagship] :is(.header,.header.inner,.header.scrolled,header.nav) {
+  background:#000; backdrop-filter:none; -webkit-backdrop-filter:none;
+  color:#f3f3f3; border-color:#303030;
+}
+body[data-tx-flagship="8"] > .announcement { background:#000; color:#bdbdbd; border-bottom:1px solid #242424; }
+body[data-tx-flagship].front header.nav:not(.scrolled):not(.menu-active) {
+  background:#000; color:#eee; border-color:#303030; backdrop-filter:none;
+}
+body[data-tx-flagship] :is(.header,header.nav) :is(.brand,.logo,nav>a) { color:#efefef; }
+body[data-tx-flagship] :is(.header,header.nav) :is(.brand,.logo)>small { color:#bdbdbd; }
+body[data-tx-flagship] :is(.ln-section-copy,.ln-time-copy,.ln-plan-copy,.ln-material-title,.ln-day-copy,
+  .ln-life-card,.ln-edit-card,.ae-elevation-note,.auralis-meadow-inner,.checkout-block,.article-page,
+  .reference-liquid-copy,.reference-panorama-copy,.reference-scrub-copy,.v3-collection-spec) :is(h1,h2,h3,h4,strong,label) { color:#f0f0f0; }
+body[data-tx-flagship] :is(.ln-section-copy,.ln-time-copy,.ln-plan-copy,.ln-material-title,.ln-day-copy,
+  .ln-life-card,.ln-edit-card,.ae-elevation-note,.checkout-block,.reference-liquid-copy,.reference-panorama-copy,
+  .reference-scrub-copy,.v3-collection-spec) :is(p,small,.text-link,.eyebrow) { color:#bebebe; }
+body[data-tx-flagship] :is(.reference-chapters,.ln-story-index) button { background:#141414; color:#e7e7e7; border-color:#454545; }
+body[data-tx-flagship] :is(.reference-chapters,.ln-story-index) button[aria-pressed="true"] { background:#2b2b2b; color:#fff; border-color:#868686; }
+body[data-tx-flagship] :is(.reference-car-host,.reference-car-host .model-status,.reference-liquid-sculpture,
+  .reference-panorama-plane figure,.reference-tunnel-frame,.ae-survey-frame,.ae-survey-frame figcaption,.ln-edit-card,
+  .atlas-layout,.atlas-index,.abstract-map,.auralis-room-spotlight,.auralis-app-rail,.room-feature,.room-feature-copy,
+  .modern-room-intro>aside,.room-floating-fact,.property-navigation,.property-amenities,.property-book-strip,.floor-plan,
+  .room-gallery,.experience-pair article,.dining-hero,.dining-hero-visual>div,.menu-sheet,.food-story,.menu-paper,
+  .modern-journey-header,.journey-select,.journal-note,.modern-article-top,.atl-postcard,.flight-search,.flight-filters,
+  .flight-row,.fare-flight,.fare-option,.fare-option.selected,.journey-summary,.account-stats,.empty-account,
+  .destination-cta,.next-destination,.model-tile,.config-controls,.form-panel,thead,.saved-card,.studio-map,
+  .booking-panel aside,.checkout-block,.radio-card:has(input:checked),.compare-tray,.collection-detail,
+  .image-plan-sheet,.floorplan,.plan-preview,.explorer-app,.explorer-panel,.floor-unit,.empty-state,.shortlist-cta,
+  .itinerary-result,.local-map,.article-pullquote) {
+  background:#151515; color:#ededed; border-color:#454545;
+}
+body[data-tx-flagship] :is(.reference-car-host,.reference-liquid-sculpture,.abstract-map,.studio-map,.explorer-app) {
+  background:radial-gradient(ellipse at 50% 48%,#272727,#111 75%);
+}
+body[data-tx-flagship] :is(.field,.radio-card,.form-panel,.checkout-block,.planner-card,.journey-select,.explorer-panel) :is(input,select,textarea) {
+  background:#111; color:#f0f0f0; border-color:#565656; color-scheme:dark;
+}
+body[data-tx-flagship] :is(input,textarea)::placeholder { color:#aaa; }
+body[data-tx-flagship] :is(.mobile-nav,.all-pages) a { color:#ededed; }
+body[data-tx-flagship] :is(.reference-tunnel-backdrop,.ln-day-photo,.ln-light-photo):after {
+  background:linear-gradient(90deg,#000e,transparent 78%),linear-gradient(0deg,#000,transparent 40%);
+}
+body[data-tx-flagship] .ln-time-words>span {
+  background:linear-gradient(90deg,#eeeeee calc(var(--type-fill,.6)*100%),#979797 0);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+body[data-tx-flagship] .tx-menu-trigger { position:relative; z-index:2; }
+body[data-tx-flagship] .tx-story-art :is(img,video) { background:#000; }
+body[data-tx-flagship] .tx-story .tx-story-intro h2 { color:#f4f4f4; }
+body[data-tx-flagship] .reference-car-host canvas { background:transparent; }
+body[data-tx-flagship] :is(.reference-panorama-head,.reference-liquid-copy) h1 { color:#f5f5f5 }
+body[data-tx-flagship] .reference-panorama-head h1 em { color:#b8d5cd }
+body[data-tx-flagship] .reference-liquid-copy h1 em { color:#e4c3a1 }
+body[data-tx-flagship] :is(.reference-panorama-head p,.reference-panorama-head small,.reference-panorama-head>a,
+  .reference-panorama-plane>span,.reference-panorama-footer,.reference-liquid-copy>span,.reference-liquid-actions>a,
+  .reference-liquid-caption>span,.reference-liquid-footer>span,.reference-scrub-copy small,.reference-overline) { color:#c6c6c6 }
+body[data-tx-flagship] .reference-liquid-sculpture>img { mix-blend-mode:normal; }
+body[data-tx-flagship] .reference-liquid-sculpture:not([data-ready=true])>img { opacity:1; }
+body[data-tx-flagship] .ae-survey-frame img { z-index:0; }
+body[data-tx-flagship] .reference-tunnel-link { background:#c1dbb6; color:#19251a; }
+body[data-tx-flagship] .model-status { color:#dedede; }
+body[data-tx-flagship] .tx-story-kicker { color:var(--tx-accent); }
+body[data-tx-flagship] :is(.atl-spatial-study.is-odyssey,.atl-spatial-study.is-contextual,.cx-atlas-story,.atlas-japan,.object-story.travel-object,
+  .object-story.retreat-object,.aur-spatial-study,.aur-spatial-study.is-daylight,.aur-spatial-study.is-contextual,
+  .cx-vx-velocity,.vx-circuit-story,.material-study.mm-brand-8,.material-study.mm-brand-9,.orbital-gallery) {
+  background:#000; color:#ededed; --mm-accent:#d0c7bd; --orbital-paper:#000; --orbital-ink:#e9e9e9;
+  --orbital-copper:#d6ad91; --orbital-line:#525252;
+}
+body[data-tx-flagship] :is(.planner,.stay-summary,.motion-opening .motion-stage,.aur-spatial-note) {
+  background:radial-gradient(ellipse at 57% 55%,#252525,#0e0e0e 73%); color:#eee; border-color:#383838;
+}
+body[data-tx-flagship] :is(.aur-spatial-copy,.aur-spatial-note,.modern-stays-head,.modern-stay-copy,
+  .auralis-meadow-copy,.auralis-botanical-collection,.auralis-day-score,.auralis-quiet-coda,.auralis-light-portal,
+  .atl-spatial-study,.cx-atlas-story,.atlas-japan,.object-story,.vx-circuit-story,.cx-vx-velocity,.mm-copy,
+  .ae-collection-plane,.image-plan-copy) :is(h1,h2,h3,h4,strong,label) { color:#ededed }
+body[data-tx-flagship] :is(.aur-spatial-copy,.aur-spatial-note,.modern-stays-head,.modern-stay-copy,
+  .auralis-meadow-copy,.auralis-botanical-collection,.auralis-day-score,.auralis-quiet-coda,
+  .atl-spatial-study,.cx-atlas-story,.atlas-japan,.object-story-copy,.vx-circuit-story,.cx-vx-velocity,
+  .mm-copy,.ae-collection-plane,.image-plan-copy) :is(p,small,.text-link,.eyebrow,a:not(.btn)) { color:#c2c2c2; }
+body[data-tx-flagship] .material-study :is(.mm-top,.mm-bottom) :is(span,b) { color:#bbb; }
+body[data-tx-flagship] :is(.search-fields,.planner,.stay-summary) :is(label,legend) { color:#d0d0d0; }
+body[data-tx-flagship="6"] :is(.auralis-contour-statement,.motion-word-track,.summary-body) h2 { color:#ededed; }
+body[data-tx-flagship="6"] :is(.auralis-contour-statement,.motion-word-track,.summary-body) :is(p,small) { color:#c3c3c3; }
+body[data-tx-flagship] :is(.search-fields,.planner,.stay-summary) :is(input,select,textarea) { background:#171717; color:#eee; border-color:#545454 }
+@media(max-width:1000px) {
+  body[data-tx-flagship] :is(.header,header.nav)[data-tx-nav] :is(nav:not(.tx-menu-dialog nav),.desktop-nav) { display:none; }
+}
+@media(max-width:640px) {
+  body[data-tx-flagship] .tx-menu-trigger { gap:5px; padding-inline:8px; min-width:42px; font-size:11px; }
+  body[data-tx-flagship] :is(.header,header.nav)[data-tx-nav] { column-gap:6px; }
+  body[data-tx-flagship] :is(.reference-tunnel-copy,.reference-panorama-copy,.reference-liquid-copy,.reference-scrub-copy,.ln-section-copy,.ae-elevation-note>div) { min-width:0; }
+}
+
+/* Featured work and destinations are visible together, not on a horizontal rail. */
+body[data-tx-flagship] [data-flow-gallery] { height:auto; }
+body[data-tx-flagship] [data-flow-gallery] .motion-horizontal-stage { position:relative; top:auto; height:auto; overflow:visible; padding-block:clamp(50px,8vw,120px); }
+body[data-tx-flagship] [data-flow-gallery] .motion-horizontal-rail { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; width:auto; gap:clamp(17px,4vw,55px); will-change:auto; }
+body[data-tx-flagship] [data-flow-gallery] .motion-rail-card { width:100%; height:auto; min-height:0; max-width:none; aspect-ratio:1.3; transform:none; }
+body[data-tx-flagship] [data-flow-gallery] .motion-rail-card:nth-child(even) { margin-top:clamp(28px,5vw,72px); }
+body[data-tx-flagship] [data-flow-gallery] .motion-rail-card img { scale:calc(1.08 - var(--tx-flow-subject,.5)*.08); }
+@media(max-width:700px){
+  body[data-tx-flagship] [data-flow-gallery] .motion-horizontal-rail { grid-template-columns:1fr; }
+  body[data-tx-flagship] [data-flow-gallery] .motion-rail-card:nth-child(even) { margin-top:0; }
+}
+@media(prefers-reduced-motion:reduce){body[data-tx-flagship] [data-flow-gallery] .motion-rail-card img{scale:1}}
+
+
+/* One opening per concept. Photographs and reference studies flow into the
+   same pinned film; the content underneath keeps its real routes and controls. */
+body[data-tx-flagship] [data-story-integrated] [data-tx-opening]{position:relative;height:auto;min-height:var(--tx-stage-height);background:transparent;}
+body[data-tx-flagship] [data-story-integrated] [data-tx-opening]>[data-pin-stage]{position:relative;top:auto;height:auto;min-height:var(--tx-stage-height);}
+body[data-tx-flagship] .tx-story[data-story-integrated]:not([data-story-static]) [data-tx-opening] :is(.launch-image,.reference-tunnel-backdrop,.hero-media){opacity:clamp(0,calc(1 - var(--tx-film-in)*1.1),1);}
+body[data-tx-flagship="5"] .tx-story{--tx-accent:#a3d7ff}
+body[data-tx-flagship="5"] .atlas-launch .launch-image img{translate:calc(var(--tx-x)*1.45vw) calc(var(--tx-y)*1.2vh);scale:calc(1.07 + var(--tx-scroll)*.23);}
+body[data-tx-flagship="5"] .tx-story-stage .tx-story-field{opacity:.34}
+body[data-tx-flagship="6"] .reference-tunnel-backdrop img{translate:calc(var(--tx-x)*1.25vw) calc(var(--tx-y)*1.2vh);scale:calc(1.07 + var(--tx-scroll)*.32);}
+body[data-tx-flagship="6"] .tx-story-stage .tx-story-art{mask-image:radial-gradient(ellipse at 50% calc(49% + var(--tx-y)*7%),#000 calc(24% + var(--tx-film-in)*68%),transparent calc(44% + var(--tx-film-in)*70%));}
+body[data-tx-flagship="6"] .reference-tunnel-frame{box-shadow:0 28px 80px #000c;}
+body[data-tx-flagship="7"] .tx-story .launch-hero .hero-media img{translate:calc(var(--tx-x)*1vw) calc(var(--tx-y)*.8vh);scale:calc(1.05 + var(--tx-scroll)*.27);}
+body[data-tx-flagship="7"] .tx-story .launch-hero .hero-copy{text-shadow:0 1px 10px #000,0 5px 50px #0009;}
+body[data-tx-flagship="7"] .tx-story .launch-hero .hero-copy h1{font-size:clamp(3.4rem,10vw,11.5rem);}
+body[data-tx-flagship="8"] .reference-liquid-sculpture{translate:calc(var(--tx-x)*2.6vw) calc(var(--tx-y)*1.6vh);opacity:clamp(.35,calc(1 - var(--tx-film-in)*.65),1);}
+body[data-tx-flagship="8"] .reference-liquid-stage .reference-liquid-number{translate:calc(var(--tx-x)*-1.35vw) calc(var(--tx-y)*-1.35vh);}
+body[data-tx-flagship="9"] .reference-panorama-planes{perspective:1030px;}
+body[data-tx-flagship="9"] .reference-panorama-plane figure{overflow:hidden;}
+body[data-tx-flagship="9"] .reference-panorama-plane img{translate:calc(var(--tx-x)*1vw) calc(var(--tx-y)*.8vh);scale:calc(1.075 + var(--tx-scroll)*.32);}
+body[data-tx-flagship] .motion-rail-card[data-tx-scene] img{scale:calc(1.045 + (1 - var(--tx-enter))*.16);translate:0 calc((1 - var(--tx-enter))*4%);}
+body[data-tx-flagship] [data-tx-scene].tx-continuity{--tx-thread-glow:#7895aa1a}
+body[data-tx-flagship="6"] [data-tx-scene].tx-continuity{--tx-thread-glow:#87976a1a}
+body[data-tx-flagship="8"] [data-tx-scene].tx-continuity{--tx-thread-glow:#a67a501c}
+body[data-tx-flagship="9"] [data-tx-scene].tx-continuity{--tx-thread-glow:#75b7a01a}
+@media(max-width:650px){
+ body[data-tx-flagship] [data-story-integrated] [data-tx-opening]>[data-pin-stage]{min-height:0;}
+ body[data-tx-flagship] [data-story-integrated] [data-tx-opening]{min-height:0;}
+ body[data-tx-flagship="7"] .tx-story .launch-hero{min-height:calc(100svh - 72px)}
+}
+@media(prefers-reduced-motion:reduce){body[data-tx-flagship] .motion-rail-card[data-tx-scene] img{translate:none;scale:1}}
+
+body[data-tx-flagship="7"] .launch-hero .hero-copy .btn{text-shadow:none}
+body[data-tx-flagship="8"] .reference-meridian-photo{position:absolute;inset:5% -5.5% 5% 28%;margin:0;z-index:0;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 28% 90%,transparent),linear-gradient(180deg,transparent,#000 13% 78%,transparent);mask-composite:intersect;overflow:hidden;}
+body[data-tx-flagship="8"] .reference-meridian-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:69% 47%;transform:translate3d(calc(var(--tx-x)*1.2vw),calc(var(--tx-y)*1vh),0) scale(calc(1.025 + var(--tx-scroll)*.33));opacity:clamp(.38,calc(1 - var(--tx-film-in)*.7),1);}
+body[data-tx-flagship="8"] .reference-liquid-sculpture{pointer-events:none;background:transparent;border:0;box-shadow:none;opacity:clamp(.09,calc(.09 + var(--reference-progress,0)*.92 - var(--tx-film-in)*.46),.68);}
+body[data-tx-flagship="8"] .reference-liquid-copy{z-index:2;text-shadow:0 1px 7px #000,0 3px 20px #000c;}
+body[data-tx-flagship="8"] .reference-liquid-caption{z-index:2;}
+body[data-tx-flagship="8"] .reference-liquid-sculpture:not([data-ready="true"]){opacity:0;}
+@media(max-width:650px){
+ body[data-tx-flagship="8"] .reference-liquid-stage{display:flex;flex-direction:column;align-items:start;gap:0}
+ body[data-tx-flagship="8"] .reference-meridian-photo{position:relative;inset:auto;order:2;width:100%;height:clamp(220px,81vw,365px);mask-image:linear-gradient(180deg,#000 9% 85%,transparent);margin-top:5px}
+ body[data-tx-flagship="8"] .reference-meridian-photo img{object-position:71% center}
+ body[data-tx-flagship="8"] .reference-liquid-sculpture{position:absolute;inset:auto 0 2%;width:100%;height:clamp(220px,78vw,360px);z-index:1}
+ body[data-tx-flagship="8"] .reference-liquid-copy{order:1;position:relative;inset:auto;padding-top:clamp(38px,10vw,65px)}
+ body[data-tx-flagship="8"] .reference-liquid-footer{order:4}
+ body[data-tx-flagship="8"] .reference-liquid-caption{order:3;position:relative;inset:auto;text-align:left;padding-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){body[data-tx-flagship="8"] .reference-meridian-photo img{transform:none}}
+
+/* Do not revive the original ivory navigation when the mobile header sticks. */
+body[data-tx-flagship="9"]>header.nav.scrolled,body[data-tx-flagship="9"]>header.nav.menu-active { background:#000!important; color:#f3f3f3!important; border-color:#303030; backdrop-filter:none; }
+body[data-tx-flagship="9"]>header.nav .wordmark,body[data-tx-flagship="9"]>header.nav .nav-actions a{color:#f3f3f3;}

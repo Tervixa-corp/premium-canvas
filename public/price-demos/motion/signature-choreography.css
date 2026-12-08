@@ -1,0 +1,244 @@
+/* Original typographic/cartographic scores. Every plane is bounded by its own
+   scene; no synthetic scrolling, viewport curtain or interaction interception. */
+[data-signature-brand] .cx-atlas-story,[data-signature-brand] .cx-vx-velocity{box-sizing:border-box}
+[data-signature-brand] [class^="cx-"]{box-sizing:border-box}
+.cx-atlas-story a:focus-visible,.cx-vx-velocity a:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+
+/* ATLAS — one connected sentence, opening like a traveller's folded map. */
+.cx-atlas-story{height:190svh;position:relative;background:#fbf7e9;color:#173ac7}
+.cx-atlas-stage{position:sticky;top:var(--motion-nav,88px);height:calc(100svh - var(--motion-nav,88px));min-height:600px;overflow:clip;isolation:isolate;display:grid;grid-template-rows:auto 1fr auto;padding:32px 6% 30px;gap:20px}
+.cx-atlas-stage:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#173ac709 1px,transparent 1px),linear-gradient(90deg,#173ac709 1px,transparent 1px);background-size:8.333% 80px;mask-image:linear-gradient(transparent,#000 25%,#000 80%,transparent)}
+.cx-atlas-meta{display:flex;justify-content:space-between;gap:24px;font-size:8px;letter-spacing:.16em;line-height:1.7}
+.cx-atlas-meta>span:last-child{text-align:right;color:#a66745}
+.cx-atlas-heading{position:absolute;top:15%;left:6%;z-index:4;max-width:33%;pointer-events:none}
+.cx-atlas-heading h2{font-size:clamp(54px,6.5vw,100px);font-weight:500;line-height:.97;letter-spacing:-.065em;margin:0 0 24px}
+.cx-atlas-heading h2 em{color:#d86134}
+.cx-atlas-heading p{font-size:11px;line-height:1.9;max-width:240px;margin:0;color:#68758f}
+.cx-atlas-desk{position:relative;align-self:center;width:74%;height:min(49svh,480px);min-height:300px;margin:6svh 0 0 26%;perspective:1400px}
+.cx-atlas-folio{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(var(--cx-map-pitch,0deg) + var(--cx-pointer-x,0deg))) rotateY(var(--cx-pointer-y,0deg)) rotateZ(var(--cx-map-turn,0deg))}
+.cx-atlas-fold{position:absolute;top:0;bottom:0;width:33.333%;padding:22px 16px 25px;border:1px solid #173ac726;box-shadow:15px 25px 28px #263c6310;background:linear-gradient(90deg,#e6edff,#f2f5ff 50%,#e9edfa);display:flex;flex-direction:column;align-items:center;justify-content:center;transform-style:preserve-3d;transform-origin:0 50%;transform:translateY(var(--cx-fold-rise,0px)) rotateY(var(--cx-fold,0deg))}
+.cx-atlas-fold:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#173ac7);opacity:var(--cx-fold-light,.06);pointer-events:none}
+.cx-atlas-fold-a{left:0;transform-origin:100% 50%}.cx-atlas-fold-b{left:33.333%}.cx-atlas-fold-c{left:66.666%;background:linear-gradient(90deg,#e9edfa,#dfe8ff)}
+.cx-atlas-fold>small{position:absolute;top:23px;left:17px;right:10px;font-size:6px;line-height:1.7;letter-spacing:.12em}
+.cx-atlas-fold>b{font-size:clamp(55px,8.2vw,134px);line-height:.9;font-weight:500;letter-spacing:-.075em;transform:translateX(var(--cx-type-travel,0%));color:#1c3ec7}
+.cx-atlas-fold-c>b{font-size:clamp(48px,6.2vw,98px);font-style:italic;color:#d45c30}
+.cx-atlas-fold>span{position:absolute;bottom:23px;left:17px;font-size:6px;letter-spacing:.13em;line-height:1.5}
+.cx-atlas-thread{position:absolute;inset:0;z-index:4;width:100%;height:100%;overflow:visible;transform:translateZ(18px);pointer-events:none}
+.cx-atlas-thread-ghost{stroke:currentColor;stroke-width:1;stroke-dasharray:.003 .008;opacity:.18}
+.cx-atlas-thread-live{stroke:#df6b35;stroke-width:2;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--cx-route,1));stroke-linecap:round}
+.cx-atlas-thread text,.cx-atlas-ribbon text{fill:currentColor;font-family:inherit;font-size:13px;font-weight:600;letter-spacing:4px}
+.cx-atlas-traveller{fill:#f9f2d9;stroke:#db6537;stroke-width:2}
+.cx-atlas-bearing{fill:#d6532e;stroke:#f8f1da;stroke-width:1;filter:drop-shadow(0 3px 3px #182e9b26)}
+.cx-atlas-crosses{stroke:#1d3dbb;stroke-width:1;opacity:.5}
+.cx-atlas-directions{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding-top:22px;border-top:1px solid #173ac72d;position:relative;z-index:5}
+.cx-atlas-directions a{color:inherit;text-decoration:none;font-size:24px;letter-spacing:-.035em;min-height:52px;position:relative}
+.cx-atlas-directions a>span{display:block;font-size:6px;line-height:1.5;letter-spacing:.14em;color:#7c7d83;margin-bottom:8px}
+.cx-atlas-directions i{font-style:normal;font-size:20px;float:right;color:#d66032}
+.cx-atlas-context{isolation:isolate}
+.cx-atlas-ribbon{position:absolute;inset:0;z-index:2;overflow:clip;pointer-events:none;color:#fff6dc;transform:perspective(1000px) rotateX(var(--cx-pointer-x,0deg)) rotateY(var(--cx-pointer-y,0deg)) rotateZ(var(--cx-ribbon-turn,0deg));transform-origin:center}
+.cx-atlas-ribbon>svg{position:absolute;width:110%;height:90%;left:-5%;top:7%;overflow:visible;filter:drop-shadow(0 1px 3px #10256330)}
+.cx-atlas-ribbon .cx-atlas-thread-ghost{opacity:.35;stroke-dasharray:.004 .009}
+.cx-atlas-ribbon .cx-atlas-thread-live{stroke:#ffe8a9;stroke-width:1.5}
+.cx-atlas-ribbon circle{fill:#f9e4a8;stroke:#fff8dd;stroke-width:2}
+.cx-atlas-ribbon>span{position:absolute;bottom:26px;left:28px;font-size:6px;letter-spacing:.2em;text-shadow:0 1px 8px #102050}
+.cx-atlas-story.motion-near .cx-atlas-folio{will-change:transform}
+
+/* AURALIS — timber turns, shadows lengthen, and light follows a measured arc. */
+.cx-au-light-surface{isolation:isolate}
+.cx-au-light-instrument{position:absolute;inset:0;z-index:4;overflow:clip;border-radius:inherit;pointer-events:none;perspective:1000px;transform:rotateX(var(--cx-pointer-x,0deg)) rotateY(var(--cx-pointer-y,0deg));transform-style:preserve-3d}
+.cx-au-light-instrument:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at var(--cx-pointer-light,50%) 18%,#f6dea133,transparent 63%);mix-blend-mode:screen;pointer-events:none}
+.cx-au-shadow-field{position:absolute;inset:2% -30% 13%;background:repeating-linear-gradient(90deg,#153622 0 3.4%,transparent 3.4% 8.5%);opacity:var(--cx-shadow-strength,.18);transform:translateX(var(--cx-shadow-x,0%)) skewX(var(--cx-shadow-angle,-8deg));transform-origin:50% 0;mix-blend-mode:multiply;mask-image:linear-gradient(transparent 2%,#000 18%,#000 68%,transparent 95%)}
+.cx-au-louvres{position:absolute;inset:5% 17% 29% 6%;display:grid;grid-template-columns:repeat(11,1fr);gap:2%;perspective:900px;transform:rotateZ(-12deg) translateZ(20px);transform-style:preserve-3d;opacity:.58}
+.cx-au-louvres>i{display:block;position:relative;background:linear-gradient(90deg,#7c5e3c,#bc9c69 23%,#d1b683 43%,#896e47 78%,#5c4b32);border-left:1px solid #e5d4ac6e;border-right:1px solid #28433388;transform:rotateY(var(--cx-blade-turn,70deg)) rotateZ(var(--cx-blade-lean,0deg));transform-origin:50% 0;box-shadow:9px 18px 13px #1b382429}
+.cx-au-louvres>i:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 6px,#f4dfb214 7px,#362b1d12 8px);opacity:.7}
+.cx-au-light-words{position:absolute;left:5%;top:25%;display:grid;gap:0;z-index:3;color:#f5f0d7;mix-blend-mode:screen;text-shadow:0 1px 15px #16332115}
+.cx-au-light-words>span{display:block;font-family:inherit;font-weight:500;font-size:clamp(27px,3.5vw,57px);line-height:1.04;letter-spacing:-.055em;transform:translateX(var(--cx-word-distance,0px));opacity:var(--cx-word-ink,1)}
+.cx-au-light-words>span:nth-child(2){font-style:italic}
+.cx-au-sunplot{position:absolute;width:66%;right:1%;bottom:0;color:#617754;padding:0 5px 22px;font-family:inherit;transform:translateZ(30px)}
+.cx-au-sunplot svg{width:100%;height:auto;overflow:visible}
+.cx-au-sunplot svg path{stroke:currentColor;stroke-width:.8;opacity:.48}
+.cx-au-sunplot .cx-au-suntrack{stroke:#8b713e;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--cx-day,1))}
+.cx-au-sunplot circle{fill:#e8c879;stroke:#6b7246;stroke-width:.6}
+.cx-au-sunplot>span{position:absolute;top:65%;left:0;font-size:5px;letter-spacing:.13em}
+.cx-au-sunplot>span:nth-of-type(2){left:auto;right:0}
+.cx-au-sunplot>b{display:block;font-size:5px;font-weight:500;letter-spacing:.16em;text-align:center;margin-top:2px}
+.cx-au-light-compact .cx-au-light-words{display:none}
+.cx-au-light-compact .cx-au-louvres{inset:-3% 0 15%;opacity:.24}
+.cx-au-light-compact .cx-au-shadow-field{inset:0 -40%;mask-image:linear-gradient(#0005,#000,transparent 92%)}
+.cx-au-light-compact .cx-au-sunplot{width:40%;max-width:245px;left:20px;right:auto;bottom:20px;padding-bottom:8px;color:#f5eedb;text-shadow:0 1px 5px #1d392a}
+.cx-au-light-compact .cx-au-sunplot svg path{stroke:#f5eedb}
+.cx-au-light-compact .cx-au-sunplot circle{stroke:#fff3c9}
+
+/* VELOCE — a type-only gear change, followed by opposing diagonal body cuts. */
+.cx-vx-velocity{position:relative;min-height:min(940px,94svh);overflow:clip;padding:34px var(--pad,5vw) 38px;background:#dae6ec;color:#111f2d;display:flex;flex-direction:column;isolation:isolate}
+.cx-vx-velocity:before{content:"";position:absolute;width:28%;height:160%;top:-30%;left:53%;z-index:-1;transform:skewX(-18deg);background:linear-gradient(#abc1d150,#8aa6bd14);border-left:1px solid #6681982e;border-right:1px solid #6681982e}
+.cx-vx-velocity-meta{display:flex;justify-content:space-between;gap:24px;font:500 7px/1.7 Manrope,sans-serif;letter-spacing:.16em;color:#4e6578}
+.cx-vx-velocity-meta>span:last-child{text-align:right}
+.cx-vx-type-space{position:relative;flex:1;perspective:1200px;transform-style:preserve-3d;margin:32px 0 25px;transform:rotateX(var(--cx-pointer-x,0deg)) rotateY(var(--cx-pointer-y,0deg))}
+.cx-vx-type-space h2{position:relative;z-index:2;margin:0;font-family:Barlow,Manrope,sans-serif;font-size:clamp(77px,13.4vw,200px);font-weight:600;line-height:.86;letter-spacing:-.045em;transform-style:preserve-3d}
+.cx-vx-type-space h2>span{position:relative;display:block;transform:translate3d(var(--cx-velocity-x,0%),0,var(--cx-velocity-depth,0px)) skewX(var(--cx-velocity-skew,0deg));transform-origin:50% 50%}
+.cx-vx-type-space h2>span:nth-child(2){text-align:right;color:#bf573e}
+.cx-vx-type-space h2>span>b{font:inherit;position:relative;z-index:2}
+.cx-vx-type-space h2>span>i{position:absolute;inset:0;font:inherit;color:transparent;-webkit-text-stroke:.65px #49698175;transform:translateX(var(--cx-stroke-shift,0px));z-index:0}
+.cx-vx-type-ghost{position:absolute;top:28%;right:-10%;font:600 19vw/.8 Barlow,Manrope,sans-serif;letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px #6c87952c;transform:translateX(var(--cx-ghost-x,0%));z-index:0}
+.cx-vx-cutlines{position:absolute;inset:-3% -6%;z-index:4;pointer-events:none;display:flex;justify-content:space-between}
+.cx-vx-cutlines>i{display:block;width:1px;height:100%;background:linear-gradient(transparent,#566d823d 10%,#566d823d 85%,transparent);transform:skewX(-18deg) scaleY(calc(.25 + var(--cx-velocity,.5)*.75));transform-origin:50% 50%}
+.cx-vx-velocity-foot{display:flex;justify-content:space-between;align-items:end;gap:40px;position:relative;z-index:6;border-top:1px solid #1d354729;padding-top:20px}
+.cx-vx-velocity-foot p{max-width:330px;font-size:11px;line-height:1.8;margin:0;color:#526778}
+.cx-vx-velocity-foot a{display:flex;justify-content:space-between;align-items:center;gap:45px;min-height:44px;font-size:11px;text-decoration:none;color:inherit;border-bottom:1px solid #27405257;white-space:nowrap}
+.cx-vx-velocity-foot a>span{font-size:20px;color:#ad533d}
+.cx-vx-velocity-inner{min-height:0;padding-block:32px 34px;background:#132235;color:#e8f1f5}
+.cx-vx-velocity-inner:before{background:#6288b414;border-color:#6288b421}
+.cx-vx-velocity-inner .cx-vx-type-space{margin:35px 0}
+.cx-vx-velocity-inner .cx-vx-type-space h2{font-size:clamp(65px,8.7vw,125px);line-height:.92}
+.cx-vx-velocity-inner .cx-vx-type-space h2>span:nth-child(2){color:#a5c4df}
+.cx-vx-velocity-inner .cx-vx-type-space h2>span>i{-webkit-text-stroke-color:#9ebddf4d}
+.cx-vx-velocity-inner .cx-vx-velocity-meta,.cx-vx-velocity-inner .cx-vx-velocity-foot p{color:#94abc1}
+.cx-vx-velocity-inner .cx-vx-velocity-foot{border-color:#9abbda30}
+.cx-vx-velocity-inner .cx-vx-velocity-foot a{border-color:#9abbda65}
+.cx-vx-velocity-inner .cx-vx-velocity-foot a>span{color:#accced}
+.cx-vx-precision-blade{position:absolute;left:50%;top:48%;height:72%;width:1px;z-index:4;color:#bcd6ef;pointer-events:none;transform:translate(-50%,-50%) skewX(-14deg) rotateY(var(--cx-pointer-y,0deg));opacity:calc(.24 + var(--cx-cut-drive,.5)*.52)}
+.cx-vx-precision-blade>i{position:absolute;inset:0;background:linear-gradient(transparent,#d7eafa 18%,#d7eafa 80%,transparent);transform:scaleY(calc(.4 + var(--cx-cut-drive,.5)*.6))}
+.cx-vx-precision-blade>span{position:absolute;left:11px;top:15px;writing-mode:vertical-rl;font-size:6px;letter-spacing:.18em;white-space:nowrap}
+.cx-vx-precision-blade>b{position:absolute;left:-32px;bottom:10px;font-size:7px;letter-spacing:.15em;white-space:nowrap;font-weight:400;transform:skewX(14deg)}
+@media(min-width:760px) and (min-height:801px) and (prefers-reduced-motion:no-preference){
+  [data-signature-mode="full"] .cx-vx-diagonal .vx-body-panels{inset:70px -4% 85px}
+  [data-signature-mode="full"] .cx-vx-diagonal .vx-body-left{clip-path:polygon(0 0,100% 0,83% 100%,0 100%);transform:translate3d(calc(var(--cx-diagonal,0)*-108%),calc(var(--cx-diagonal,0)*-17%),0) rotate(calc(var(--cx-diagonal,0)*-8deg));transform-origin:100% 50%}
+  [data-signature-mode="full"] .cx-vx-diagonal .vx-body-right{clip-path:polygon(17% 0,100% 0,100% 100%,0 100%);transform:translate3d(calc(var(--cx-diagonal,0)*108%),calc(var(--cx-diagonal,0)*20%),0) rotate(calc(var(--cx-diagonal,0)*8deg));transform-origin:0 50%}
+  [data-signature-mode="full"] .cx-vx-diagonal .vx-body-right>div{padding-left:6vw}
+}
+
+/* ORA — typography revolves around the real live watch. Three quiet callouts
+   follow the same construction clock without replacing or covering its model. */
+.cx-ora-watch-stage,.cx-ora-context{isolation:isolate}
+.cx-ora-orbit-shell{position:absolute;left:50%;top:50%;width:91%;max-width:850px;aspect-ratio:1;z-index:1;pointer-events:none;color:#d2c4a7;opacity:var(--cx-orbit-ink,.35);transform:translate(-50%,-50%) perspective(1200px) rotateX(calc(var(--cx-orbit-pitch,0deg) + var(--cx-pointer-x,0deg))) rotateY(calc(var(--cx-orbit-yaw,0deg) + var(--cx-pointer-y,0deg))) rotateZ(var(--cx-orbit-turn,0deg)) scale(var(--cx-orbit-size,1));transform-style:preserve-3d}
+.cx-ora-orbit-shell>svg{display:block;width:100%;height:100%;overflow:visible}
+.cx-ora-orbit-shell text{font:500 12px "DM Sans",sans-serif;letter-spacing:4.4px;fill:currentColor}
+.cx-ora-orbit-track{stroke:currentColor;stroke-width:.65;opacity:.5}
+.cx-ora-orbit-dotted{stroke:currentColor;stroke-width:.6;stroke-dasharray:1 7;opacity:.5}
+.cx-ora-orbit-indices,.cx-ora-orbit-cross{stroke:currentColor;stroke-width:.8}
+.cx-ora-watch-stage>.cx-ora-orbit-shell{left:68%;width:min(64vw,93svh);max-width:980px}
+.cx-ora-calibre-notes{position:absolute;inset:0;z-index:3;pointer-events:none;color:#c6d8db}
+.cx-ora-calibre-notes>div{position:absolute;right:5%;top:25%;width:175px;transform:translateX(var(--cx-note-offset,0px));opacity:calc(.25 + var(--cx-note-focus,.4)*.75)}
+.cx-ora-calibre-notes>div:nth-child(2){right:auto;left:44%;top:70%;width:160px}
+.cx-ora-calibre-notes>div:nth-child(3){top:73%;right:5%;width:175px}
+.cx-ora-calibre-notes small{display:block;font:500 6px/1.6 "DM Sans",sans-serif;letter-spacing:.17em;color:#c8b08c;margin-bottom:7px}
+.cx-ora-calibre-notes b{display:block;font-size:11px;font-weight:400;line-height:1.5}
+.cx-ora-calibre-notes i{display:block;height:1px;background:linear-gradient(90deg,#bba78d,transparent);width:115%;margin-top:10px;transform-origin:0 50%;transform:scaleX(calc(.16 + var(--cx-note-focus,.4)*.84))}
+.cx-ora-calibre-notes>div:nth-child(2) i{width:150%;transform:rotate(-28deg) scaleX(calc(.16 + var(--cx-note-focus,.4)*.84))}
+.cx-ora-context>.cx-ora-orbit-shell{width:93%;max-width:none;z-index:2;mix-blend-mode:screen}
+.ln-mechanics-object.cx-ora-context>.cx-ora-orbit-shell{z-index:0;width:108%;color:#d0b17a}
+.ora-study-view.cx-ora-context>.cx-ora-orbit-shell{width:90%;color:#9cb9c4}
+.material-lab-image.cx-ora-context>.cx-ora-orbit-shell{width:80%;color:#f2dcc0}
+
+/* AETHER — the letters become architectural planes. Nested perspective frames
+   stage a camera journey around the existing drawing/cutaway, never its controls. */
+.cx-ae-type-host{isolation:isolate}
+.cx-ae-type-space{position:absolute;inset:0;overflow:clip;z-index:0;pointer-events:none;perspective:1400px;color:#9db0a5;transform-style:preserve-3d}
+.cx-ae-letter-planes{position:absolute;inset:12% -2% 7%;display:grid;grid-template-columns:repeat(6,1fr);gap:.4%;transform-style:preserve-3d;transform:rotateX(var(--cx-pointer-x,0deg)) rotateY(calc(var(--cx-ae-type-turn,0deg) + var(--cx-pointer-y,0deg)))}
+.cx-ae-letter-planes>span{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;border:1px solid #a4b9ab4a;background:linear-gradient(90deg,#b6cabc09,#e8f0df10,#7993860c);transform-origin:0 50%;transform:translate3d(0,var(--cx-letter-rise,0px),var(--cx-letter-z,0px)) rotateY(var(--cx-letter-turn,0deg));opacity:calc(.26 + var(--cx-letter-light,.15))}
+.cx-ae-letter-planes b{display:block;font:400 clamp(180px,24vw,390px)/.75 Manrope,sans-serif;letter-spacing:-.1em;color:transparent;-webkit-text-stroke:1px #9fb3a9a6;transform:translateX(-.03em)}
+.cx-ae-letter-planes i{position:absolute;bottom:9%;left:12%;font:400 5px/1.5 Manrope,sans-serif;letter-spacing:.13em;writing-mode:vertical-rl;font-style:normal;opacity:.9}
+.cx-ae-type-horizon{position:absolute;inset:50% 0 auto;height:1px;background:#b8c6b743;transform:rotate(-6deg);opacity:.45}
+.ln-ae-word.cx-ae-type-host h2,.ln-ae-word .cx-ae-type-host h2{position:relative;z-index:3}
+.ln-ae-word .cx-ae-type-host>.ln-ae-word-orbit{opacity:.35}
+.cx-ae-type-host:not(.ln-stage)>.cx-ae-type-space{opacity:.45}
+.cx-ae-camera-host{isolation:isolate}
+.cx-ae-camera-space{position:absolute;inset:-15% -8%;z-index:2;pointer-events:none;perspective:950px;transform-style:preserve-3d;transform:rotateX(calc(var(--cx-frame-pitch,0deg) + var(--cx-pointer-x,0deg))) rotateY(calc(var(--cx-frame-yaw,0deg) + var(--cx-pointer-y,0deg)));color:#c4ccb6}
+.cx-ae-camera-frame{position:absolute;inset:0;border:1px solid #c7d0b533;transform:translateZ(var(--cx-frame-z,0px)) scale(var(--cx-frame-scale,1));transform-style:preserve-3d;opacity:var(--cx-frame-ink,.28)}
+.cx-ae-camera-frame>i{position:absolute;width:24px;height:24px;border:solid #d7d1b9;border-width:1px 0 0 1px;left:0;top:0}
+.cx-ae-camera-frame>i:nth-child(2){left:auto;right:0;rotate:90deg}
+.cx-ae-camera-frame>i:nth-child(3){left:auto;top:auto;right:0;bottom:0;rotate:180deg}
+.cx-ae-camera-frame>i:nth-child(4){top:auto;bottom:0;rotate:270deg}
+.cx-ae-camera-frame>span{position:absolute;left:16px;top:14px;font:400 7px/1.6 Manrope,sans-serif;letter-spacing:.2em;opacity:var(--cx-frame-label,.6)}
+.cx-ae-camera-frame>b{position:absolute;left:5%;right:5%;bottom:3%;font:400 clamp(25px,4vw,65px)/1 Manrope,sans-serif;letter-spacing:.17em;opacity:calc(var(--cx-frame-label,.6)*.3);text-align:center}
+.plan-preview>.cx-ae-camera-space{inset:4%;color:#314c45}
+.plan-preview .cx-ae-camera-frame{border-color:#4d6b5a65}
+.plan-preview .cx-ae-camera-frame>i{border-color:#59745e}
+.plan-preview .cx-ae-camera-frame>b{display:none}
+.ae-spatial-art>.cx-ae-camera-space{inset:3% 4% 10%}
+.feature-image>.cx-ae-camera-space{inset:10%;color:#f6f2dd}
+.feature-image>.cx-ae-camera-space .cx-ae-camera-frame>span{font-size:6px}
+
+/* Short/compact windows switch the Atlas pin into a composed document section.
+   Existing brand scenes keep their own responsive behavior. */
+@media(max-width:900px),(max-height:720px){
+  .cx-atlas-story{height:auto}
+  .cx-atlas-stage{position:relative;top:auto;height:auto;min-height:0;padding:55px 6% 35px;gap:30px}
+  .cx-atlas-heading{position:relative;left:auto;top:auto;max-width:none;display:flex;justify-content:space-between;align-items:end;gap:30px;grid-row:2}
+  .cx-atlas-heading h2{font-size:68px;margin:0}.cx-atlas-heading p{max-width:250px;font-size:11px}
+  .cx-atlas-desk{grid-row:3;width:100%;margin:10px 0 25px;height:360px;min-height:0}
+  .cx-atlas-directions{grid-row:4}
+  .cx-atlas-fold>b{font-size:13vw}.cx-atlas-fold-c>b{font-size:10vw}
+  .cx-ora-calibre-notes{display:none}
+  .cx-vx-velocity{min-height:0}
+  .cx-vx-type-space h2{font-size:13.8vw}
+  .cx-vx-precision-blade{display:none}
+  .cx-ae-camera-frame>b{font-size:5vw}
+}
+@media(max-width:600px){
+  .cx-atlas-stage{padding:45px 6% 35px;gap:26px}
+  .cx-atlas-meta{font-size:6px;gap:20px}.cx-atlas-meta>span:last-child{max-width:110px}
+  .cx-atlas-heading{display:block}.cx-atlas-heading h2{font-size:57px}
+  .cx-atlas-heading p{max-width:240px;margin-top:20px;font-size:11px}
+  .cx-atlas-desk{height:250px;margin:7px 0 12px}
+  .cx-atlas-fold{padding:10px}.cx-atlas-fold>b{font-size:15vw}.cx-atlas-fold-c>b{font-size:11.5vw}
+  .cx-atlas-fold>small{font-size:4px;top:14px;left:10px;right:6px}
+  .cx-atlas-fold>span{font-size:4px;left:10px;bottom:15px;max-width:75px;line-height:1.9}
+  .cx-atlas-thread text{font-size:16px;letter-spacing:3px}
+  .cx-atlas-thread-live{stroke-width:3}
+  .cx-atlas-directions{gap:14px;padding-top:19px}
+  .cx-atlas-directions a{font-size:21px;min-height:58px}
+  .cx-atlas-directions a>span{font-size:4.5px;letter-spacing:.08em;min-height:17px;max-width:80px}
+  .cx-atlas-directions i{font-size:17px;float:none;margin-left:8px}
+  .cx-atlas-ribbon>span{font-size:5px;left:20px;bottom:20px}
+  .cx-atlas-ribbon text{font-size:16px}
+  .cx-au-louvres{inset:6% 14% 30% 5%;gap:1.5%;opacity:.38}
+  .cx-au-light-words{top:27%;left:5%}.cx-au-light-words>span{font-size:36px}
+  .cx-au-sunplot{width:70%;right:0;bottom:0}.cx-au-sunplot>b{font-size:4px}
+  .cx-au-light-compact .cx-au-louvres{opacity:.18}
+  .cx-au-light-compact .cx-au-sunplot{width:44%;left:15px;bottom:15px}
+  .cx-vx-velocity{padding:34px 6% 35px}
+  .cx-vx-velocity-meta{font-size:5px;gap:22px}.cx-vx-velocity-meta>span:last-child{max-width:90px}
+  .cx-vx-type-space{margin:39px 0 34px}.cx-vx-type-space h2{font-size:17vw;line-height:.95}
+  .cx-vx-velocity-inner .cx-vx-type-space h2{font-size:16vw}
+  .cx-vx-velocity-inner .cx-vx-type-space{margin:35px 0}
+  .cx-vx-type-ghost{font-size:24vw;right:-30%;top:30%}
+  .cx-vx-velocity-foot{display:block;padding-top:22px}
+  .cx-vx-velocity-foot p{font-size:10px;max-width:260px}
+  .cx-vx-velocity-foot a{max-width:260px;margin-top:17px;font-size:10px;white-space:normal}
+  .cx-ora-watch-stage>.cx-ora-orbit-shell{left:59%;width:96vw;max-width:none;top:50%}
+  .cx-ora-orbit-shell text{font-size:11px;letter-spacing:4px}
+  .cx-ora-context>.cx-ora-orbit-shell{width:86%}
+  .ln-mechanics-object.cx-ora-context>.cx-ora-orbit-shell{width:100%}
+  .cx-ae-letter-planes{inset:25% -8% 25%;gap:.5%;transform:none}
+  .cx-ae-letter-planes b{font-size:22vw}
+  .cx-ae-letter-planes i{font-size:3px;bottom:6%}
+  .cx-ae-camera-space{inset:-7% -3%}
+  .cx-ae-camera-frame>span{font-size:4px;letter-spacing:.13em;left:10px;top:10px}
+  .cx-ae-camera-frame>i{width:15px;height:15px}
+  .cx-ae-camera-frame>b{font-size:6vw;letter-spacing:.1em}
+}
+@media(max-width:370px){
+  .cx-atlas-heading h2{font-size:50px}
+  .cx-atlas-desk{height:220px}
+  .cx-atlas-directions a{font-size:18px}
+  .cx-atlas-directions i{margin-left:3px}
+  .cx-au-light-words>span{font-size:29px}
+}
+[data-signature-mode="still"] .cx-atlas-story{height:auto}
+[data-signature-mode="still"] .cx-atlas-stage{position:relative;top:auto;height:auto;min-height:730px}
+[data-signature-mode="still"] .cx-atlas-folio,[data-signature-mode="still"] .cx-atlas-fold,[data-signature-mode="still"] .cx-atlas-ribbon{transform:none!important}
+[data-signature-mode="still"] .cx-vx-type-space,[data-signature-mode="still"] .cx-vx-type-space h2>span{transform:none!important}
+[data-signature-mode="still"] .cx-vx-precision-blade{display:none}
+[data-signature-mode="still"] .cx-au-light-instrument,[data-signature-mode="still"] .cx-ae-letter-planes{transform:none!important}
+[data-signature-mode="still"] .cx-ae-letter-planes>span{transform:none!important}
+[data-signature-mode="still"] .cx-ora-calibre-notes{display:none}
+@media(max-width:900px),(max-height:720px){
+  [data-signature-mode="still"] .cx-atlas-stage{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .cx-atlas-story{height:auto}.cx-atlas-stage{position:relative;top:auto;height:auto}
+  .cx-atlas-folio,.cx-atlas-fold,.cx-atlas-ribbon,.cx-vx-type-space,.cx-vx-type-space h2>span,.cx-au-light-instrument,.cx-ae-letter-planes,.cx-ae-letter-planes>span{transform:none!important}
+  .cx-vx-precision-blade,.cx-ora-calibre-notes{display:none}
+}

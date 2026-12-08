@@ -1,0 +1,317 @@
+/* Auralis / an unhurried score. This is a brand-specific composition, not a
+   recolouring of the shared flagship stack / rail / marquee arrangement. */
+[data-motion-brand="6"] [data-auralis-motion]{--auralis-forest:#123c30;--auralis-leaf:#6e936b;--auralis-celadon:#c4d9bc;--auralis-paper:#f3f6ef;--auralis-rule:#b9cdb5}
+[data-motion-brand="6"] .arrival-background img{animation:none!important;transform:none!important}
+[data-motion-brand="6"] [data-auralis-motion] figure{margin:0}
+[data-motion-brand="6"] .auralis-botanical-collection{padding:100px 6% 115px;background:#edf3e8;overflow:clip}
+[data-motion-brand="6"] .auralis-score-heading{display:grid;grid-template-columns:.7fr 1.6fr .6fr;gap:5%;align-items:start;margin-bottom:55px}
+[data-motion-brand="6"] .auralis-score-heading>.eyebrow{max-width:180px;line-height:1.9;padding-top:8px}
+[data-motion-brand="6"] .auralis-score-heading h2{font-size:clamp(40px,4.5vw,72px);margin:0;line-height:1.05}
+[data-motion-brand="6"] .auralis-score-heading h2 em{color:#6d8d65}
+[data-motion-brand="6"] .auralis-score-heading>.line-link{justify-self:end;align-self:end;white-space:nowrap}
+[data-motion-brand="6"] .auralis-botanical-places{display:grid;grid-template-columns:1fr 1.12fr .88fr;gap:5%;align-items:start}
+[data-motion-brand="6"] .auralis-botanical-place{display:block;min-width:0;color:#183f30}
+[data-motion-brand="6"] .auralis-botanical-place:nth-child(1){padding-top:80px}
+[data-motion-brand="6"] .auralis-botanical-place:nth-child(3){padding-top:170px}
+[data-motion-brand="6"] .auralis-botanical-place figure{position:relative;height:430px;overflow:clip;border-radius:var(--auralis-arch,35%) var(--auralis-arch,35%) 3px 3px;transform:translateY(var(--auralis-garden-drift,0));background:#d3e2cc;isolation:isolate}
+[data-motion-brand="6"] .auralis-botanical-place:nth-child(2) figure{height:565px;border-radius:var(--auralis-arch,45%) var(--auralis-arch,45%) 3px 3px}
+[data-motion-brand="6"] .auralis-botanical-place:nth-child(3) figure{height:355px;border-radius:3px 3px var(--auralis-arch,35%) var(--auralis-arch,35%)}
+[data-motion-brand="6"] .auralis-botanical-place img{width:100%;height:100%;object-fit:cover;transition:filter .35s}
+[data-motion-brand="6"] .auralis-botanical-place:hover img{filter:saturate(1.12)}
+[data-motion-brand="6"] .auralis-botanical-place figure>span{position:absolute;left:20px;bottom:22px;color:#fff;font-size:11px;letter-spacing:2px}
+[data-motion-brand="6"] .auralis-botanical-place figure>i{position:absolute;right:18px;bottom:18px;border:1px solid #ffffff88;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;color:#fff;font-size:22px;font-style:normal}
+[data-motion-brand="6"] .auralis-botanical-place>div{padding:32px 0 25px;border-bottom:1px solid #bdcdb8}
+[data-motion-brand="6"] .auralis-botanical-place small{font-size:9px;letter-spacing:1.4px;color:#587453}
+[data-motion-brand="6"] .auralis-botanical-place h3{font-size:clamp(29px,3vw,45px);margin:15px 0}
+[data-motion-brand="6"] .auralis-botanical-place>div>span{font-size:8px;letter-spacing:1px;color:#647c60}
+[data-motion-brand="6"] .auralis-day-score{padding:95px 7% 55px;background:#e5eddc;position:relative}
+[data-motion-brand="6"] .auralis-day-heading{max-width:1100px;margin:auto auto 40px;display:grid;grid-template-columns:1fr 1.3fr;align-items:start;gap:9%}
+[data-motion-brand="6"] .auralis-day-heading>.eyebrow{padding-top:10px;max-width:200px;line-height:1.8}
+[data-motion-brand="6"] .auralis-day-heading h2{font-size:clamp(40px,4.8vw,76px);margin:0;line-height:1.05}
+[data-motion-brand="6"] .auralis-day-heading h2 em{color:#6a8d61}
+[data-motion-brand="6"] .auralis-day-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:11%;max-width:1300px;margin:auto;align-items:start}
+[data-motion-brand="6"] .auralis-day-atmosphere{position:sticky;top:calc(var(--motion-nav,90px) + 30px);height:calc(100svh - var(--motion-nav,90px) - 70px);min-height:430px;max-height:690px;overflow:clip;background:hsl(var(--auralis-day-hue,160) 24% var(--auralis-day-light,91%));border-radius:46% 46% 6px 6px;color:#315d43;isolation:isolate}
+[data-motion-brand="6"] .auralis-day-dial{position:absolute;width:63%;aspect-ratio:1;top:7%;left:18.5%;z-index:3}
+[data-motion-brand="6"] .auralis-day-dial svg{width:100%;height:100%}
+[data-motion-brand="6"] .auralis-day-path{transform:rotate(-90deg);transform-origin:center;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--auralis-day,.4))}
+[data-motion-brand="6"] .auralis-day-sun{position:absolute;width:11px;height:11px;border-radius:50%;background:#a5b983;left:calc(50% - 5.5px);top:calc(50% - 5.5px);transform:rotate(var(--auralis-sun-angle,-60deg)) translateY(calc(-1 * min(14vw,145px)));box-shadow:0 0 0 5px #f1f4d955}
+[data-motion-brand="6"] .auralis-day-dial-copy{position:absolute;inset:37% 10% auto;text-align:center;font-size:12px;letter-spacing:4px;line-height:2}
+[data-motion-brand="6"] .auralis-day-dial-copy b{display:block;font-size:7px;letter-spacing:1.3px;font-weight:400}
+[data-motion-brand="6"] .auralis-day-window{position:absolute;inset:44% 11% 8%;border-radius:46% 46% 2px 2px;overflow:clip}
+[data-motion-brand="6"] .auralis-day-window>img{width:100%;height:100%;object-fit:cover}
+[data-motion-brand="6"] .auralis-day-window>div{position:absolute;inset:0;background:linear-gradient(130deg,transparent 40%,hsl(calc(38 - var(--auralis-day,.4)*12) 65% 60% / .4));mix-blend-mode:soft-light;transform:translateX(calc((var(--auralis-day,.4) - .5)*22%))}
+[data-motion-brand="6"] .auralis-day-detail{position:absolute;width:31%;height:31%;right:4%;bottom:5%;z-index:4;border:6px solid #e6eddd;transform:translateY(var(--auralis-detail-drift,0));box-shadow:0 15px 35px #21402a16}
+[data-motion-brand="6"] .auralis-day-detail>img{height:100%;width:100%;object-fit:cover}
+[data-motion-brand="6"] .auralis-day-detail>figcaption{position:absolute;left:9%;right:5%;bottom:12%;color:#fff;line-height:1.7;font-size:6px;letter-spacing:1px}
+[data-motion-brand="6"] .auralis-day-weather{position:absolute;left:11%;bottom:4%;font-size:6px;letter-spacing:1.2px}
+[data-motion-brand="6"] .auralis-day-entries{position:relative}
+[data-motion-brand="6"] .auralis-day-entries:before{content:"";position:absolute;top:0;bottom:0;left:0;width:1px;background:#bccdb3}
+[data-motion-brand="6"] .auralis-day-entries:after{content:"";position:absolute;inset:0 auto 0 0;width:2px;transform:scaleY(var(--auralis-day,.4));transform-origin:top;background:#345c3f;pointer-events:none}
+[data-motion-brand="6"] .auralis-day-entry{min-height:68svh;display:grid;grid-template-columns:70px 1fr;gap:25px;align-content:center;padding:40px 0 40px 25px;position:relative}
+[data-motion-brand="6"] .auralis-day-time{font-size:10px;letter-spacing:.6px;position:relative;padding-top:8px;color:#738669;font-variant-numeric:tabular-nums}
+[data-motion-brand="6"] .auralis-day-time>i{position:absolute;left:-30px;top:10px;width:9px;height:9px;border:1px solid #739366;border-radius:50%;background:#e5eddc}
+[data-motion-brand="6"] .is-day-current .auralis-day-time>i{background:#345c3f;box-shadow:0 0 0 5px #afc3a655}
+[data-motion-brand="6"] .auralis-day-entry small{font-size:8px;letter-spacing:1.2px;color:#607c52}
+[data-motion-brand="6"] .auralis-day-entry h3{font-size:clamp(29px,3.1vw,48px);line-height:1.08;margin:20px 0;color:#274a31}
+[data-motion-brand="6"] .auralis-day-entry p{font-size:13px;line-height:1.9;color:#637b5c;margin:0 0 25px}
+[data-motion-brand="6"] .auralis-day-entry .line-link{font-size:10px}
+[data-motion-brand="6"] .auralis-light-portal{height:240svh;background:#f1f4eb;position:relative}
+[data-motion-brand="6"] .auralis-portal-stage{position:sticky;top:var(--motion-nav,90px);min-height:540px;height:calc(100svh - var(--motion-nav,90px));display:grid;grid-template-columns:.85fr 1.15fr;gap:6%;align-items:center;padding:clamp(25px,4svh,48px) 7%;overflow:clip}
+[data-motion-brand="6"] .auralis-portal-copy{position:relative;z-index:3;max-width:430px}
+[data-motion-brand="6"] .auralis-portal-copy h2{font-size:clamp(45px,6.8vw,102px);margin:30px 0;line-height:1.02}
+[data-motion-brand="6"] .auralis-portal-copy h2 em{color:#749270}
+[data-motion-brand="6"] .auralis-portal-copy p{font-size:13px;line-height:2;max-width:330px;color:#617957;margin-bottom:25px}
+[data-motion-brand="6"] .auralis-portal-landscape{position:relative;height:min(70svh,680px);min-height:410px;isolation:isolate}
+[data-motion-brand="6"] .auralis-portal-forest{position:absolute;inset:0 10% 5% 3%;border-radius:var(--auralis-aperture-radius,38%) 3% 40% 3%;overflow:clip;transform:rotate(var(--auralis-aperture-turn,-3deg));z-index:1}
+[data-motion-brand="6"] .auralis-portal-forest>img{width:100%;height:110%;object-fit:cover;transform:translateY(calc(var(--auralis-aperture,.5)*-8%))}
+[data-motion-brand="6"] .auralis-portal-courtyard{position:absolute;right:-2%;bottom:0;width:43%;height:43%;border:7px solid #f1f4eb;border-radius:2px 38% 2px 2px;overflow:clip;transform:translateY(calc((var(--auralis-aperture,.5) - .5)*-80px)) rotate(var(--auralis-courtyard-turn,3deg));z-index:3}
+[data-motion-brand="6"] .auralis-portal-courtyard>img{width:100%;height:100%;object-fit:cover}
+[data-motion-brand="6"] .auralis-portal-outline{position:absolute;inset:6% 3% -3% -3%;border:1px solid #87a17b;border-radius:3% 40% 3% 40%;transform:rotate(calc(var(--auralis-aperture,.5)*-16deg));z-index:0}
+[data-motion-brand="6"] .auralis-portal-axis{position:absolute;left:-6%;bottom:12%;writing-mode:vertical-rl;font-size:7px;line-height:1.8;letter-spacing:1.6px;z-index:3;color:#5e7b54}
+[data-motion-brand="6"] .auralis-portal-index{position:absolute;bottom:16px;left:7%;font-size:7px;letter-spacing:1.4px;color:#6a8263}
+[data-motion-brand="6"] .auralis-contour-statement{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:8%;padding:100px 8%;background:#dce8d3;overflow:clip;align-items:center;min-height:650px}
+[data-motion-brand="6"] .auralis-statement-map{position:relative;min-height:400px;color:#87a37b;display:grid;place-items:center}
+[data-motion-brand="6"] .auralis-statement-map>.auralis-contour{width:100%;height:100%;position:absolute;inset:0;transform:rotate(var(--auralis-leaf-turn,0deg))}
+[data-motion-brand="6"] .auralis-statement-map>span{font-size:7px;letter-spacing:1.4px;color:#587a4f;z-index:1;background:#dce8d3d9;padding:12px}
+[data-motion-brand="6"] .auralis-contour-statement h2{font-size:clamp(34px,4.2vw,66px);line-height:1.17;margin:28px 0;color:#25482e}
+[data-motion-brand="6"] .auralis-contour-statement p{font-size:13px;line-height:1.9;color:#5d7952;max-width:390px;margin-bottom:27px}
+[data-motion-brand="6"] .auralis-quiet-coda{position:relative;padding:80px 8%;display:grid;grid-template-columns:.5fr 1.5fr 1fr;gap:5%;align-items:center;background:#ecf2e7;overflow:clip}
+[data-motion-brand="6"] .auralis-quiet-coda>span{font-size:150px;line-height:1;font-family:Georgia,serif;font-style:italic;color:#acc6a2}
+[data-motion-brand="6"] .auralis-quiet-coda>p{font-size:clamp(18px,2.1vw,31px);letter-spacing:-.025em;line-height:1.6;color:#53794d}
+[data-motion-brand="6"] .auralis-quiet-coda>.line-link{justify-self:end}
+[data-motion-brand="6"] .auralis-arrival-orbit{position:absolute;right:5%;top:15%;width:48%;height:64%;pointer-events:none;color:#f2f7e9;opacity:.42;transform:rotate(calc(var(--auralis-arrival-progress,0)*11deg))}
+[data-motion-brand="6"] .auralis-arrival-orbit svg{width:100%;height:100%;stroke-dasharray:1;stroke-dashoffset:calc(.3 - var(--auralis-arrival-progress,0)*.3)}
+/* The inner pages use light shutters, contour tracing and staggered depth.
+   Photographs stay substantially visible at every progress value. */
+[data-motion-brand="6"] .auralis-window{position:relative;isolation:isolate;overflow:clip}
+[data-motion-brand="6"] .auralis-window>img{transform:translateY(var(--auralis-drift,0));object-fit:cover}
+[data-motion-brand="6"] .auralis-window-light{position:absolute;inset:-12% -20%;background:linear-gradient(112deg,transparent 24%,#eff6df1c 37%,#f5e9ba1f 44%,transparent 56%);transform:translateX(var(--auralis-shutter,0));pointer-events:none;z-index:2;mix-blend-mode:screen}
+[data-motion-brand="6"] .auralis-window-arch{border-top-left-radius:calc(8% + var(--auralis-window,.5)*18%);border-top-right-radius:calc(8% + var(--auralis-window,.5)*18%)}
+[data-motion-brand="6"] .auralis-window-water{border-bottom-left-radius:calc(3px + var(--auralis-window,.5)*38px);border-top-right-radius:calc(3px + var(--auralis-window,.5)*38px)}
+[data-motion-brand="6"] .auralis-window-ridge{clip-path:polygon(0 calc(2% + var(--auralis-window,.5)*4%),100% 0,100% 100%,0 97%)}
+[data-motion-brand="6"] .auralis-window-layered .spotlight-inset,[data-motion-brand="6"] .auralis-window-layered .property-photo-inset,[data-motion-brand="6"] .auralis-window-layered>div:not(.auralis-window-light){translate:0 calc(var(--auralis-drift,0)*-1)}
+[data-motion-brand="6"] .auralis-window-plate{border-radius:calc(4% + var(--auralis-window,.5)*25%) 3% 3% calc(4% + var(--auralis-window,.5)*25%)}
+[data-motion-brand="6"] .auralis-window-canopy>img{clip-path:ellipse(calc(105% - var(--auralis-window,.5)*9%) 77% at 50% 45%)}
+[data-motion-brand="6"] .auralis-rule-surface{position:relative}
+[data-motion-brand="6"] .auralis-grown-rule{position:absolute;left:0;right:0;bottom:0;height:1px;background:#719065;transform:scaleX(var(--auralis-trace,1));transform-origin:left;pointer-events:none;z-index:2}
+[data-motion-brand="6"] .auralis-rule-reverse>.auralis-grown-rule{transform-origin:right}
+[data-motion-brand="6"] .auralis-rule-vertical>.auralis-grown-rule{left:-8px;top:0;right:auto;bottom:0;width:1px;height:auto;transform:scaleY(var(--auralis-trace,1));transform-origin:top}
+[data-motion-brand="6"] .auralis-leaf-surface{position:relative;isolation:isolate}
+[data-motion-brand="6"] .auralis-leaf-lines{position:absolute;width:clamp(210px,35%,580px);aspect-ratio:1;right:0;top:0;color:#93b387;opacity:.18;pointer-events:none;overflow:clip;z-index:-1;transform:rotate(var(--auralis-leaf-turn,0deg))}
+[data-motion-brand="6"] .auralis-leaf-lines>.auralis-contour{width:100%;height:100%}
+[data-motion-brand="6"] .auralis-contour-statement>.auralis-leaf-lines{display:none}
+[data-motion-brand="6"] .auralis-contour path{stroke-dasharray:1;stroke-dashoffset:calc(.8 - var(--auralis-contour,.8)*.8)}
+[data-motion-brand="6"] .auralis-traced-drawing path,[data-motion-brand="6"] .auralis-traced-drawing circle,[data-motion-brand="6"] .auralis-traced-drawing rect{stroke-dasharray:1;stroke-dashoffset:calc(.65 - var(--auralis-drawing,.8)*.65)}
+[data-motion-brand="6"] .auralis-reading-surface{position:relative}
+[data-motion-brand="6"] .auralis-reading-rule{position:absolute;left:max(12px,calc(50% - 420px));top:45px;bottom:75px;width:1px;background:#c4d5b9;pointer-events:none}
+[data-motion-brand="6"] .auralis-reading-rule>i{position:absolute;inset:0;background:#557c46;transform:scaleY(var(--auralis-reading,0));transform-origin:top}
+[data-motion-brand="6"] .auralis-reading-rule>b{width:5px;height:5px;border-radius:50%;background:#739562;position:absolute;left:-2px;top:25%}
+[data-motion-brand="6"] .auralis-reading-rule>b:nth-of-type(2){top:50%}
+[data-motion-brand="6"] .auralis-reading-rule>b:nth-of-type(3){top:75%}
+[data-motion-brand="6"] .auralis-plan-growth{display:flex;align-items:center;gap:13px;color:#6a875c;font-size:7px;letter-spacing:1px;margin-top:25px}
+[data-motion-brand="6"] .auralis-plan-growth>i{display:block;width:65px;height:2px;background:#cbdac2;position:relative}
+[data-motion-brand="6"] .auralis-plan-growth>i:after{content:"";position:absolute;inset:0;background:#5e824d;transform:scaleX(var(--auralis-plan-growth,0));transform-origin:left}
+[data-motion-brand="6"] .philosophy-arrival .philosophy-glyph{transform:translateY(var(--auralis-glyph,0))}
+/* AURALIS cursor signature: a shaft of light and finite water rings. Native
+   pointer is retained; no following label, magnetic buttons or letter waves. */
+[data-motion-brand="6"] .auralis-water-surface{position:relative}
+[data-motion-brand="6"] .auralis-water-surface:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 190px 240px at var(--auralis-pointer-x,50%) var(--auralis-pointer-y,50%),#f4e8bb21,transparent 75%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:5;border-radius:inherit}
+[data-motion-brand="6"] .auralis-water-engaged:after{opacity:1}
+[data-motion-brand="6"] .auralis-water-ring{position:absolute;width:150px;height:150px;border:1px solid #f2edcb88;border-radius:50%;z-index:6;pointer-events:none;box-shadow:0 0 0 18px #e5ebd333,0 0 0 38px #f3e9be11}
+@media(min-width:701px) and (max-height:650px){[data-motion-brand="6"] .auralis-portal-stage{min-height:420px;padding-top:25px;padding-bottom:25px}[data-motion-brand="6"] .auralis-portal-landscape{height:390px;min-height:0}[data-motion-brand="6"] .auralis-portal-copy h2{font-size:65px;margin:18px 0}[data-motion-brand="6"] .auralis-day-atmosphere{min-height:360px}[data-motion-brand="6"] .auralis-day-entry{min-height:75svh}}
+/* Short desktop and tablet-landscape windows cannot contain the full botanical
+   frame above the fold. Give every image and link normal document space. */
+@media(min-width:701px) and (max-height:600px){
+  [data-motion-brand="6"] .auralis-day-atmosphere{position:relative;top:auto;height:440px;min-height:0}
+  [data-motion-brand="6"] .auralis-day-entry{min-height:0;padding-top:35px;padding-bottom:40px}
+  [data-motion-brand="6"] .auralis-light-portal{height:auto}
+  [data-motion-brand="6"] .auralis-portal-stage{position:relative;top:auto;height:auto;min-height:0;padding-top:60px;padding-bottom:65px}
+  [data-motion-brand="6"] .auralis-portal-landscape{height:430px;min-height:0}
+  [data-motion-brand="6"] .auralis-portal-copy h2{font-size:58px}
+}
+@media(max-width:1000px){[data-motion-brand="6"] .auralis-score-heading{grid-template-columns:.6fr 1.4fr;gap:25px}[data-motion-brand="6"] .auralis-score-heading>.line-link{grid-column:2;justify-self:start}[data-motion-brand="6"] .auralis-botanical-places{gap:25px}[data-motion-brand="6"] .auralis-botanical-place figure{height:350px}[data-motion-brand="6"] .auralis-botanical-place:nth-child(2) figure{height:430px}[data-motion-brand="6"] .auralis-botanical-place:nth-child(3) figure{height:300px}[data-motion-brand="6"] .auralis-botanical-place:nth-child(3){padding-top:120px}[data-motion-brand="6"] .auralis-day-layout{gap:6%;grid-template-columns:1fr 1.1fr}[data-motion-brand="6"] .auralis-day-entry{grid-template-columns:50px 1fr;gap:15px}[data-motion-brand="6"] .auralis-day-dial-copy{font-size:9px}[data-motion-brand="6"] .auralis-day-dial-copy b{font-size:6px}[data-motion-brand="6"] .auralis-day-detail{width:38%}[data-motion-brand="6"] .auralis-contour-statement{padding:75px 7%;gap:5%}}
+@media(max-width:700px){
+  [data-motion-brand="6"] .auralis-botanical-collection{padding:60px 7% 65px}
+  [data-motion-brand="6"] .auralis-score-heading{display:block;margin-bottom:35px}
+  [data-motion-brand="6"] .auralis-score-heading h2{font-size:42px;margin:25px 0}
+  [data-motion-brand="6"] .auralis-botanical-places{display:grid;grid-template-columns:1fr;gap:35px}
+  [data-motion-brand="6"] .auralis-botanical-place:nth-child(n){padding:0}
+  [data-motion-brand="6"] .auralis-botanical-place:nth-child(n) figure{height:360px;transform:none;border-radius:30% 30% 3px 3px}
+  [data-motion-brand="6"] .auralis-botanical-place:nth-child(2) figure{border-radius:3px 30% 3px 30%}
+  [data-motion-brand="6"] .auralis-botanical-place:nth-child(3) figure{border-radius:3px 3px 30% 30%}
+  [data-motion-brand="6"] .auralis-botanical-place>div{padding:22px 0}
+  [data-motion-brand="6"] .auralis-botanical-place h3{font-size:35px}
+  [data-motion-brand="6"] .auralis-day-score{padding:60px 7% 45px}
+  [data-motion-brand="6"] .auralis-day-heading{display:block;margin-bottom:35px}
+  [data-motion-brand="6"] .auralis-day-heading h2{font-size:43px;margin-top:25px}
+  [data-motion-brand="6"] .auralis-day-layout{display:block}
+  [data-motion-brand="6"] .auralis-day-atmosphere{position:relative;top:auto;height:470px;min-height:0;max-height:none;margin-bottom:35px;border-radius:38% 38% 4px 4px}
+  [data-motion-brand="6"] .auralis-day-sun{transform:rotate(var(--auralis-sun-angle,-60deg)) translateY(-24vw)}
+  [data-motion-brand="6"] .auralis-day-dial-copy{font-size:12px}
+  [data-motion-brand="6"] .auralis-day-dial-copy b{font-size:7px}
+  [data-motion-brand="6"] .auralis-day-entry{min-height:0;padding:30px 0 35px 24px;grid-template-columns:47px 1fr;gap:15px}
+  [data-motion-brand="6"] .auralis-day-entry h3{font-size:31px;margin-top:17px}
+  [data-motion-brand="6"] .auralis-day-entry p{font-size:12px}
+  [data-motion-brand="6"] .auralis-light-portal{height:auto}
+  [data-motion-brand="6"] .auralis-portal-stage{position:relative;top:auto;height:auto;min-height:0;display:flex;flex-direction:column;padding:60px 7% 65px;gap:45px;align-items:stretch}
+  [data-motion-brand="6"] .auralis-portal-copy h2{font-size:62px;margin:25px 0}
+  [data-motion-brand="6"] .auralis-portal-copy p{font-size:12px}
+  [data-motion-brand="6"] .auralis-portal-landscape{height:460px;min-height:0;margin:0 3% 0 5%}
+  [data-motion-brand="6"] .auralis-portal-axis{font-size:6px}
+  [data-motion-brand="6"] .auralis-portal-index{font-size:6px;bottom:18px}
+  [data-motion-brand="6"] .auralis-contour-statement{grid-template-columns:1fr;padding:45px 7% 60px;min-height:0;gap:20px}
+  [data-motion-brand="6"] .auralis-statement-map{min-height:270px}
+  [data-motion-brand="6"] .auralis-contour-statement h2{font-size:35px;line-height:1.2}
+  [data-motion-brand="6"] .auralis-contour-statement p{font-size:12px}
+  [data-motion-brand="6"] .auralis-quiet-coda{padding:45px 7%;grid-template-columns:60px 1fr;gap:20px}
+  [data-motion-brand="6"] .auralis-quiet-coda>span{font-size:95px}
+  [data-motion-brand="6"] .auralis-quiet-coda>p{font-size:17px}
+  [data-motion-brand="6"] .auralis-quiet-coda>.line-link{grid-column:2;justify-self:start}
+  [data-motion-brand="6"] .auralis-arrival-orbit{right:-20%;width:95%;top:17%;height:58%;opacity:.25}
+  [data-motion-brand="6"] .auralis-window>img{transform:none}
+  [data-motion-brand="6"] .auralis-window-layered .spotlight-inset,[data-motion-brand="6"] .auralis-window-layered .property-photo-inset,[data-motion-brand="6"] .auralis-window-layered>div:not(.auralis-window-light){translate:none}
+  [data-motion-brand="6"] .auralis-window-arch{border-radius:15% 15% 0 0}
+  [data-motion-brand="6"] .auralis-window-water{border-radius:0 20px 0 20px}
+  [data-motion-brand="6"] .auralis-window-ridge{clip-path:none}
+  [data-motion-brand="6"] .auralis-window-plate{border-radius:20% 2% 2% 20%}
+  [data-motion-brand="6"] .auralis-leaf-lines{width:55%;opacity:.13}
+  [data-motion-brand="6"] .auralis-reading-rule{left:15px;top:42px;bottom:55px}
+  [data-motion-brand="6"] .auralis-water-surface:after{display:none}
+}
+@media(max-width:370px){[data-motion-brand="6"] .auralis-day-entry{grid-template-columns:1fr;gap:0;padding-left:26px}[data-motion-brand="6"] .auralis-day-time{padding-top:0;margin-bottom:15px}[data-motion-brand="6"] .auralis-day-time>i{top:3px;left:-31px}[data-motion-brand="6"] .auralis-portal-landscape{height:370px}[data-motion-brand="6"] .auralis-botanical-place:nth-child(n) figure{height:315px}}
+@media(prefers-reduced-motion:reduce){
+  [data-motion-brand="6"] .auralis-botanical-place figure,[data-motion-brand="6"] .auralis-day-detail,[data-motion-brand="6"] .auralis-portal-forest,[data-motion-brand="6"] .auralis-portal-forest>img,[data-motion-brand="6"] .auralis-portal-courtyard,[data-motion-brand="6"] .auralis-portal-outline,[data-motion-brand="6"] .auralis-window>img,[data-motion-brand="6"] .philosophy-arrival .philosophy-glyph{transform:none!important;translate:none!important}
+  [data-motion-brand="6"] .auralis-light-portal{height:auto}
+  [data-motion-brand="6"] .auralis-portal-stage{position:relative;top:auto;min-height:650px;height:auto;padding-top:70px;padding-bottom:70px}
+  [data-motion-brand="6"] .auralis-day-atmosphere{position:relative;top:auto}
+  [data-motion-brand="6"] .auralis-day-entry{min-height:0;padding-top:45px;padding-bottom:50px}
+  [data-motion-brand="6"] .auralis-grown-rule,[data-motion-brand="6"] .auralis-reading-rule>i{transform:none!important}
+  [data-motion-brand="6"] .auralis-contour path,[data-motion-brand="6"] .auralis-traced-drawing path,[data-motion-brand="6"] .auralis-traced-drawing circle,[data-motion-brand="6"] .auralis-traced-drawing rect{stroke-dashoffset:0!important}
+  [data-motion-brand="6"] .auralis-water-surface:after,[data-motion-brand="6"] .auralis-water-ring{display:none!important}
+}
+
+/* Inner editions / setting, field guide, spatial study and the unhurried table.
+   The existing photograph controls and all application inputs stay stationary. */
+body[data-motion-brand="6"] main:not([data-auralis-motion="home"]) .auralis-window .auralis-frame-photo{
+  transform:translateY(clamp(-10px,var(--auralis-drift,0px),10px)) scale(1.1);
+  transition:filter .25s;transform-origin:center;backface-visibility:hidden;
+}
+body[data-motion-brand="6"] .auralis-window>.auralis-window-light{padding:0;border:0;font-size:0;line-height:0}
+body[data-motion-brand="6"] main:not([data-auralis-motion="home"]) .property-arrival-visual.auralis-window,
+body[data-motion-brand="6"] main:not([data-auralis-motion="home"]) .dining-hero-visual.auralis-window{overflow:visible;clip-path:none;isolation:isolate}
+body[data-motion-brand="6"] .property-collage-small.auralis-window{overflow:visible}
+body[data-motion-brand="6"] .property-collage-small.auralis-window>.auralis-window-light{inset:0;clip-path:inset(0)}
+body[data-motion-brand="6"] .property-arrival-visual.auralis-window>img{border-radius:inherit;clip-path:inset(0 round 4px)}
+body[data-motion-brand="6"] .property-arrival-visual.auralis-window-arch>img{clip-path:inset(0 round calc(10% + var(--auralis-window,.5)*17%) calc(10% + var(--auralis-window,.5)*17%) 4px 4px)}
+body[data-motion-brand="6"] .property-arrival-visual.auralis-window-ridge>img{clip-path:polygon(0 calc(2% + var(--auralis-window,.5)*4%),100% 0,100% 100%,0 97%)}
+body[data-motion-brand="6"] .property-arrival-visual.auralis-window>.auralis-window-light,
+body[data-motion-brand="6"] .dining-hero-visual.auralis-window>.auralis-window-light{inset:0;border-radius:inherit;clip-path:inset(0);z-index:1}
+body[data-motion-brand="6"] .property-arrival-visual.auralis-window>.property-photo-inset{translate:0 calc(var(--auralis-drift,0px)*-.65);z-index:3}
+body[data-motion-brand="6"] .dining-hero-visual.auralis-window>div{translate:0 calc(var(--auralis-drift,0px)*-.7);z-index:3}
+body[data-motion-brand="6"] .dining-hero-visual.auralis-window>img{border-radius:inherit}
+body[data-motion-brand="6"] .auralis-setting-study{position:absolute;right:16px;top:18px;width:clamp(135px,33%,210px);aspect-ratio:1.54;background:#f3f6e91c;border:1px solid #eef4e165;color:#f4f7e7;pointer-events:none;z-index:3;overflow:clip;backdrop-filter:blur(3px);padding:8px}
+body[data-motion-brand="6"] .property-arrival-visual>.auralis-setting-study{top:auto;bottom:22px}
+body[data-motion-brand="6"] .auralis-setting-study svg{display:block;width:100%;height:100%;overflow:visible;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+body[data-motion-brand="6"] .auralis-setting-study path{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--auralis-landscape-draw,.7))}
+body[data-motion-brand="6"] .auralis-study-roof{translate:0 var(--auralis-roof-light,0px)}
+body[data-motion-brand="6"] .auralis-study-sun{stroke:#f3e0aa}
+body[data-motion-brand="6"] .auralis-spatial-sheet{position:relative;background-image:linear-gradient(120deg,transparent 20%,#f6f5d226 45%,transparent 70%);background-position:calc((var(--auralis-plan-light,.5) - .5)*120px) 0}
+body[data-motion-brand="6"] .auralis-plan-zones{pointer-events:none}
+body[data-motion-brand="6"] .auralis-plan-zones path{fill:#7b9d63;fill-opacity:calc(.025 + var(--auralis-zone-growth,.7)*.055);stroke:#5c8251;stroke-width:2;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--auralis-zone-growth,.7));transition:fill-opacity .3s,stroke .3s}
+body[data-motion-brand="6"] .auralis-plan-zones[data-selected-zone="0"] [data-auralis-zone="0"],
+body[data-motion-brand="6"] .auralis-plan-zones[data-selected-zone="1"] [data-auralis-zone="1"],
+body[data-motion-brand="6"] .auralis-plan-zones[data-selected-zone="2"] [data-auralis-zone="2"]{fill-opacity:.18;stroke:#3e733f;stroke-width:3}
+body[data-motion-brand="6"] .walking-notes article>span{position:relative;isolation:isolate;flex-shrink:0}
+body[data-motion-brand="6"] .auralis-field-frond{position:absolute;top:15px;left:-40px;width:72px;height:128px;pointer-events:none;z-index:-1;opacity:.45;overflow:visible}
+body[data-motion-brand="6"] .auralis-field-frond>svg{display:block;width:100%;height:100%;overflow:visible}
+body[data-motion-brand="6"] .auralis-frond-stem{fill:none;stroke:#6b8e59;stroke-width:1.1}
+body[data-motion-brand="6"] .auralis-frond-leaves{fill:#c2d6b1;fill-opacity:.55;stroke:#8eae78;stroke-width:.7;transform:rotate(calc((1 - var(--auralis-frond-growth,.7))*var(--auralis-frond-direction,1)*-18deg));transform-origin:50px 170px}
+body[data-motion-brand="6"] .auralis-frond-leaves path{transform:scaleY(calc(.65 + var(--auralis-frond-growth,.7)*.35));transform-origin:50px 170px}
+body[data-motion-brand="6"] .journey-day-number{position:relative;isolation:isolate;z-index:0}
+body[data-motion-brand="6"] .auralis-itinerary-daylight{position:absolute;left:-27px;top:-5px;width:210px;height:210px;z-index:-1;pointer-events:none;opacity:.42}
+body[data-motion-brand="6"] .auralis-itinerary-daylight svg{width:100%;height:100%;overflow:visible;stroke:#769363;stroke-width:1}
+body[data-motion-brand="6"] .auralis-itinerary-arc{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--auralis-itinerary-progress,.7))}
+body[data-motion-brand="6"] .auralis-itinerary-sun{transform:rotate(calc(var(--auralis-day-angle,0deg) + var(--auralis-itinerary-angle,0deg)));transform-origin:90px 119px;stroke:#a59158;fill:#e6e4ba;fill-opacity:.2}
+body[data-motion-brand="6"] .menu-paper{isolation:isolate;overflow:clip}
+body[data-motion-brand="6"] .auralis-table-study{position:absolute;inset:25px 14px;color:#7f9f68;pointer-events:none;opacity:.19;z-index:-1}
+body[data-motion-brand="6"] .auralis-table-study svg{width:100%;height:100%;display:block;stroke:currentColor;stroke-width:1.1}
+body[data-motion-brand="6"] .auralis-table-study path,body[data-motion-brand="6"] .auralis-table-study circle{stroke-dasharray:1;stroke-dashoffset:calc(.85 - var(--auralis-table-draw,.7)*.85)}
+body[data-motion-brand="6"] .menu-paper>div{position:relative}
+body[data-motion-brand="6"] .auralis-course-seed{position:absolute;top:50%;left:-21px;width:16px;height:20px;transform:translateY(-50%) rotate(calc((var(--auralis-course-open,.5) - .5)*var(--auralis-course-side,1)*35deg));pointer-events:none;color:#93ab79;opacity:.6;padding:0!important;margin:0!important}
+body[data-motion-brand="6"] .menu-paper>div:nth-of-type(even)>.auralis-course-seed{left:auto;right:-21px}
+body[data-motion-brand="6"] .auralis-course-seed svg{width:100%;height:100%;stroke:currentColor;stroke-width:1;fill:#d6e0c766}
+body[data-motion-brand="6"] .auralis-article-body>h2{position:relative}
+body[data-motion-brand="6"] .auralis-reading-folio{position:absolute;left:-34px;top:0;width:21px;height:44px;color:#829d6e;pointer-events:none}
+body[data-motion-brand="6"] .auralis-reading-folio svg{width:20px;height:33px;stroke:currentColor;stroke-width:.8;transform:rotate(calc((var(--auralis-folio-open,.5) - .5)*-15deg));transform-origin:bottom}
+body[data-motion-brand="6"] .auralis-reading-folio i{display:block;text-align:center;font-size:7px;font-weight:400;letter-spacing:1px;line-height:1;font-style:normal}
+body[data-motion-brand="6"] [data-auralis-motion="room"] .space-index>p:not(.space-note){color:#536e4c;font-size:14px;line-height:1.9}
+@media(max-width:760px){
+  body[data-motion-brand="6"] main:not([data-auralis-motion="home"]) .auralis-window .auralis-frame-photo{transform:scale(1.06)}
+  body[data-motion-brand="6"] .property-arrival-visual.auralis-window>.property-photo-inset,
+  body[data-motion-brand="6"] .dining-hero-visual.auralis-window>div{translate:none}
+  body[data-motion-brand="6"] .auralis-setting-study{width:125px;top:12px;right:12px;padding:5px;backdrop-filter:none}
+  body[data-motion-brand="6"] .auralis-field-frond{left:-19px;top:12px;width:49px;height:103px;opacity:.4}
+  body[data-motion-brand="6"] .auralis-itinerary-daylight{width:68px;height:82px;left:-9px;top:6px;opacity:.45}
+  body[data-motion-brand="6"] [data-auralis-motion="journal"] .auralis-article-body{width:100%;padding-inline:7%}
+  body[data-motion-brand="6"] .auralis-reading-folio{left:-17px;top:2px;width:12px;height:30px}
+  body[data-motion-brand="6"] .auralis-reading-folio svg{width:12px;height:23px}
+  body[data-motion-brand="6"] .auralis-reading-folio i{font-size:6px}
+  body[data-motion-brand="6"] [data-auralis-motion="room"] .space-index>p:not(.space-note){font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-motion-brand="6"] main:not([data-auralis-motion="home"]) .auralis-window .auralis-frame-photo,
+  body[data-motion-brand="6"] .auralis-study-roof,body[data-motion-brand="6"] .auralis-frond-leaves,
+  body[data-motion-brand="6"] .auralis-frond-leaves path,body[data-motion-brand="6"] .auralis-itinerary-sun,
+  body[data-motion-brand="6"] .auralis-course-seed,body[data-motion-brand="6"] .auralis-reading-folio svg{transform:none;translate:none;transition:none}
+  body[data-motion-brand="6"] .auralis-setting-study path,body[data-motion-brand="6"] .auralis-plan-zones path,
+  body[data-motion-brand="6"] .auralis-itinerary-arc,body[data-motion-brand="6"] .auralis-table-study path,
+  body[data-motion-brand="6"] .auralis-table-study circle{stroke-dashoffset:0;transition:none}
+  body[data-motion-brand="6"] .property-arrival-visual.auralis-window>.property-photo-inset,
+  body[data-motion-brand="6"] .dining-hero-visual.auralis-window>div{translate:none}
+}
+.footer.auralis-meadow-footer {padding-top:0;background:#254e3f;color:#e8eee1}
+.auralis-meadow {
+  position:relative;
+  isolation:isolate;
+  min-height:clamp(390px,46vw,690px);
+  margin:0 -8.15% clamp(18px,4vw,72px);
+  padding:clamp(47px,8vw,110px) 6% clamp(145px,20vw,275px);
+  overflow:clip;
+  background:radial-gradient(ellipse at 71% 5%,#f4ead5,transparent 54%),linear-gradient(#eff0e4,#d7e1d1 67%,#254e3f);
+  color:#244437;
+}
+.auralis-meadow-canvas,.auralis-meadow-fallback {position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1}
+.auralis-meadow-canvas {opacity:0}
+.auralis-meadow[data-meadow-ready=true] .auralis-meadow-canvas {opacity:1}
+.auralis-meadow[data-meadow-ready=true] .auralis-meadow-fallback {visibility:hidden}
+.auralis-meadow-copy {max-width:880px;margin-inline:auto;text-align:center}
+.auralis-meadow-copy .eyebrow {color:#3b6252;font-size:10px;letter-spacing:.14em}
+.auralis-meadow-copy h2 {margin:.16em auto .12em;color:#244437;font-size:clamp(58px,8vw,136px);font-weight:500;line-height:.88;letter-spacing:-.07em;text-wrap:balance}
+.auralis-meadow-copy h2 em {font:400 italic 1em/.85 Georgia,serif;color:#4a6a51;letter-spacing:-.08em}
+.footer.auralis-meadow-footer .auralis-meadow-copy p {margin:16px auto;color:#3d5d51;font-size:clamp(13px,1.35vw,18px);line-height:1.55;max-width:37ch}
+.footer.auralis-meadow-footer .auralis-meadow-cta {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:24px;
+  min-height:44px;
+  padding:0 18px;
+  border:1px solid #254e3f;
+  border-radius:2px;
+  color:#f3f4e9;
+  background:#254e3f;
+  font-size:12px;
+  font-weight:600;
+  transition:background-color .2s,color .2s;
+}
+.footer.auralis-meadow-footer .auralis-meadow-cta:hover {background:#e2ead9;color:#254e3f}
+.footer.auralis-meadow-footer .auralis-meadow-cta:focus-visible {outline:2px solid #254e3f;outline-offset:4px}
+.footer.auralis-meadow-footer .footer-main {gap:clamp(25px,4vw,60px)}
+.footer.auralis-meadow-footer :is(.footer-main a,.footer-main .eyebrow,.footer-bottom a) {color:#eef2e8}
+.footer.auralis-meadow-footer .footer-links a {display:block;padding-block:5px;font-size:12px;line-height:1.4}
+.footer.auralis-meadow-footer .footer-main p,.footer.auralis-meadow-footer .footer-main .footer-note p {color:#d5e2d1!important}
+.footer.auralis-meadow-footer .footer-bottom {border-color:#c7dccc53;color:#d5e2d1;font-size:10px}
+@media(max-width:700px) {
+  .auralis-meadow {min-height:0;padding-block:56px 145px}
+  .auralis-meadow-copy h2 {font-size:clamp(48px,12.4vw,78px)}
+}

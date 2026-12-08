@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /demo/
+Disallow: /backup-reader
+Sitemap: https://canvas.tervixa.in/sitemap.xml

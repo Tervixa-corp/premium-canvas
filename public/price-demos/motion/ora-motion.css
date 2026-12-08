@@ -1,0 +1,291 @@
+/* ORA / horological motion vocabulary. All editorial content is visible at rest. */
+body[data-motion-brand="8"] main{--ora-ink:#f0ebe3;--ora-muted:#b5bebc;--ora-metal:#c5ac82;--ora-line:#d5cab83c;--ora-paper:#131719;--ora-turn:0deg;--ora-draw:.3}
+
+/* Keep the Meridian viewer in the same type and material palette as the
+   bezel introduction and the movement drawings below it. */
+#ora-watch-study .motion-hero-title,#ora-watch-study .motion-copy-step h2 {
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:500;
+  letter-spacing:-.045em;
+  line-height:.9;
+}
+#ora-watch-study .motion-copy-step h2 {font-size:clamp(47px,6.3vw,106px)}
+#ora-watch-study .motion-copy-step p {color:#d1d1c8}
+#ora-watch-study .motion-chapters button[aria-pressed=true] {background:#dfd2bc;color:#29251f}
+@media(max-width:700px) {
+  #ora-watch-study .motion-copy-step h2 {font-size:clamp(42px,12vw,65px)}
+}
+body[data-motion-brand="8"] .ora-arrival,body[data-motion-brand="8"] .ora-chapter-index,body[data-motion-brand="8"] .ora-calibration{color:var(--ora-ink);background:var(--ora-paper);box-sizing:border-box;isolation:isolate}
+body[data-motion-brand="8"] .ora-kicker{font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:.17em;color:var(--ora-metal);display:block;line-height:1.8}
+body[data-motion-brand="8"] .ora-link{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;color:inherit;text-decoration:none;border-bottom:1px solid var(--ora-line);padding:12px 0;font-size:12px;min-height:44px;position:relative;z-index:2}
+body[data-motion-brand="8"] .ora-link span{color:var(--ora-metal)}
+body[data-motion-brand="8"] .ora-arrival{display:grid;grid-template-columns:.95fr 1.05fr;min-height:min(900px,calc(100svh - var(--motion-nav,76px)));position:relative;overflow:clip;padding:5vw 5.5% 7vw;gap:4vw;align-items:center}
+body[data-motion-brand="8"] .ora-arrival-copy{position:relative;z-index:2;padding-block:30px}
+body[data-motion-brand="8"] .ora-arrival-title{font-family:"Cormorant Garamond",serif;font-size:clamp(70px,8.4vw,145px);font-weight:400;letter-spacing:-.06em;line-height:.94;margin:34px 0}
+body[data-motion-brand="8"] .ora-arrival-title span{color:var(--ora-metal)}
+body[data-motion-brand="8"] .ora-arrival-note{color:var(--ora-muted);font-size:13px;line-height:1.9;margin:0 0 24px}
+body[data-motion-brand="8"] .ora-arrival-image{height:min(650px,69svh);position:relative;min-width:0;margin:0;overflow:clip;border:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-arrival-image>img{width:100%;height:100%;object-fit:cover;object-position:65% center;transform:translateX(var(--ora-arrival-pan,0%)) scale(1.1)}
+body[data-motion-brand="8"] .ora-arrival-image:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 80px #07121b80;pointer-events:none}
+body[data-motion-brand="8"] .ora-arrival-reticle{position:absolute;width:95%;aspect-ratio:1;left:2.5%;top:50%;transform:translateY(-50%);opacity:.58;pointer-events:none;mix-blend-mode:screen}
+body[data-motion-brand="8"] .ora-arrival-image figcaption{position:absolute;bottom:0;left:0;right:0;padding:15px 18px;display:flex;justify-content:space-between;gap:12px;background:#07121ba6;font-size:7px;letter-spacing:.12em;line-height:1.7;color:#dce8e9}
+body[data-motion-brand="8"] .ora-arrival-measure{position:absolute;bottom:24px;left:5.5%;font-size:7px;letter-spacing:.15em;color:var(--ora-muted)}
+body[data-motion-brand="8"] .ora-instrument{width:100%;height:100%;fill:none;stroke:var(--ora-metal);stroke-width:.8;overflow:visible;pointer-events:none}
+body[data-motion-brand="8"] .ora-index-ticks{transform-origin:300px 300px;transform:rotate(var(--ora-turn,0deg));stroke:var(--ora-muted)}
+body[data-motion-brand="8"] .ora-major-tick{stroke-width:1.8;stroke:var(--ora-metal)}
+body[data-motion-brand="8"] .ora-calibration-rings{transform-origin:300px 300px;transform:rotate(var(--ora-counter-turn,0deg));stroke:var(--ora-line)}
+body[data-motion-brand="8"] .ora-calibration-arc{stroke-width:2;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--ora-draw,.3));transform-origin:300px 300px;transform:rotate(-90deg)}
+body[data-motion-brand="8"] .ora-dial-hand{transform-origin:300px 300px;transform:rotate(var(--ora-turn,0deg));stroke-width:1.5}
+body[data-motion-brand="8"] .ora-dial-cross{stroke-width:1;stroke:var(--ora-muted)}
+body[data-motion-brand="8"] .ora-chapter-index{height:165svh;min-height:1050px;border-block:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-index-stage{position:sticky;top:var(--motion-nav,76px);min-height:620px;height:calc(100svh - var(--motion-nav,76px));display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:7vw;padding:45px 7%;box-sizing:border-box;overflow:clip}
+body[data-motion-brand="8"] .ora-index-copy h2,body[data-motion-brand="8"] .ora-calibration-copy h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(50px,5.7vw,92px);letter-spacing:-.045em;line-height:.99;margin:24px 0}
+body[data-motion-brand="8"] .ora-index-copy>p,body[data-motion-brand="8"] .ora-calibration-copy>p{font-size:12px;line-height:1.9;color:var(--ora-muted);max-width:340px}
+body[data-motion-brand="8"] .ora-index-notes{display:grid;gap:0;margin-top:25px;max-width:370px}
+body[data-motion-brand="8"] .ora-index-notes>a{color:inherit;text-decoration:none;padding:16px 15px;border-block-start:1px solid var(--ora-line);border-inline-start:2px solid transparent;transition:background .3s,border-color .3s;min-height:62px;box-sizing:border-box}
+body[data-motion-brand="8"] .ora-index-notes>a span{font-size:7px;letter-spacing:.12em;color:var(--ora-metal);display:block;margin-bottom:7px}
+body[data-motion-brand="8"] .ora-index-notes>a strong{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:23px}
+body[data-motion-brand="8"] .ora-index-notes>a.ora-index-current{background:#c2ab8812;border-inline-start-color:var(--ora-metal)}
+body[data-motion-brand="8"] .ora-index-art{position:relative;aspect-ratio:1;width:100%;max-width:650px;margin:auto;isolation:isolate}
+body[data-motion-brand="8"] .ora-index-art>.ora-instrument{position:absolute;inset:0}
+body[data-motion-brand="8"] .ora-index-art>figure{position:absolute;inset:20%;border-radius:50%;overflow:hidden;margin:0;border:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-index-art>figure>img{width:100%;height:100%;object-fit:cover;object-position:68% center;transform:rotate(var(--ora-counter-turn,0deg)) scale(1.14)}
+body[data-motion-brand="8"] .ora-dial-coordinate{position:absolute;left:50%;transform:translateX(-50%);font-size:7px;letter-spacing:.13em;background:var(--ora-paper);padding:6px 10px;white-space:nowrap;color:var(--ora-muted)}
+body[data-motion-brand="8"] .ora-coordinate-top{top:6%}body[data-motion-brand="8"] .ora-coordinate-bottom{bottom:6%}
+body[data-motion-brand="8"] .ora-index-readout{position:absolute;right:8%;bottom:11%;font-family:"Cormorant Garamond",serif;font-size:65px;line-height:1;color:var(--ora-metal);background:var(--ora-paper);padding:4px}
+body[data-motion-brand="8"] .ora-index-readout small{font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:.1em}
+body[data-motion-brand="8"] .ora-calibration{height:150svh;min-height:1000px;position:relative;border-block:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-calibration-stage{position:sticky;top:var(--motion-nav,76px);height:calc(100svh - var(--motion-nav,76px));min-height:600px;display:grid;grid-template-columns:1.15fr .85fr;gap:8vw;align-items:center;padding:50px 7%;box-sizing:border-box;overflow:clip}
+body[data-motion-brand="8"] .ora-calibration-art{position:relative;aspect-ratio:1;max-width:650px;width:100%;background:radial-gradient(ellipse,#c2ab880b,transparent 65%)}
+body[data-motion-brand="8"] .ora-calibration-art>.ora-instrument{position:absolute;inset:0;transform:scale(calc(1 + var(--ora-draw,.3)*.025))}
+body[data-motion-brand="8"] .ora-calibration-art .ora-calibration-rings circle:nth-child(2){transform-origin:center;transform:translateY(var(--ora-ring-spread,0px))}
+body[data-motion-brand="8"] .ora-calibration-centre{position:absolute;inset:35% 24%;text-align:center;display:flex;flex-direction:column;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:clamp(80px,10vw,150px);line-height:.9}
+body[data-motion-brand="8"] .ora-calibration-centre small{font-family:"DM Sans",sans-serif;font-size:7px;letter-spacing:.14em;margin-top:20px;line-height:1.7}
+body[data-motion-brand="8"] .ora-spec-tag{position:absolute;font-family:"DM Sans",sans-serif;font-size:6px;letter-spacing:.12em;background:var(--ora-paper);border-bottom:1px solid var(--ora-metal);padding:8px;max-width:150px;line-height:1.7}
+body[data-motion-brand="8"] .ora-spec-one{top:12%;left:1%}body[data-motion-brand="8"] .ora-spec-two{top:49%;right:-3%}body[data-motion-brand="8"] .ora-spec-three{bottom:13%;left:4%}
+body[data-motion-brand="8"] .ora-calibration-caption{display:block;font-size:6px;letter-spacing:.12em;color:var(--ora-muted);line-height:1.8;margin-top:50px}
+body[data-motion-brand="8"] .ora-measured-surface{position:relative;isolation:isolate}
+body[data-motion-brand="8"] .ora-rule-decoration{position:absolute;inset:auto 0 0;height:1px;pointer-events:none;z-index:1;overflow:visible}
+body[data-motion-brand="8"] .ora-rule-decoration>i{display:block;width:100%;height:1px;background:var(--ora-metal);transform:scaleX(var(--ora-rule,.18));transform-origin:left}
+body[data-motion-brand="8"] .ora-rule-decoration>b{position:absolute;bottom:-5px;right:0;color:var(--ora-metal);font:10px/1 monospace;transform:rotate(var(--ora-turn,0deg))}
+body[data-motion-brand="8"] .ora-dial-decoration{position:absolute;inset:12px 12px auto auto;width:115px;aspect-ratio:1;pointer-events:none;z-index:1;opacity:.42}
+body[data-motion-brand="8"] .page-head>.ora-dial-decoration,body[data-motion-brand="8"] .article-header>.ora-dial-decoration{width:clamp(120px,19vw,270px);inset:20px 1% auto auto;opacity:.24;z-index:-1}
+body[data-motion-brand="8"] .page-head h1,body[data-motion-brand="8"] .article-header h1{letter-spacing:var(--ora-title-spacing,-.04em)}
+body[data-motion-brand="8"] .ora-reference-study .ora-dial-decoration{width:70%;inset:15%;opacity:.25;z-index:2}
+body[data-motion-brand="8"] .ora-reference-study .card-image,body[data-motion-brand="8"] .ora-plinth-study .card-image{position:relative;z-index:1}
+body[data-motion-brand="8"] .ora-reference-study .card-image .product-photo,body[data-motion-brand="8"] .ora-plinth-study .card-image .product-photo{transform:translateY(var(--ora-object-offset,0px)) rotate(var(--ora-object-angle,0deg));transform-origin:50% 70%}
+body[data-motion-brand="8"] .ora-plinth-study:after{content:"";position:absolute;left:12%;right:12%;bottom:10%;height:1px;background:var(--ora-line);transform:scaleX(var(--ora-rule,.65));pointer-events:none;z-index:1}
+body[data-motion-brand="8"] .ora-aperture{position:relative;overflow:clip;isolation:isolate}
+body[data-motion-brand="8"] .ora-aperture>img{transform:translateX(var(--ora-aperture-x,0%)) scale(var(--ora-aperture-scale,1.04));transform-origin:center;clip-path:inset(0 var(--ora-slit,0%) 0 var(--ora-slit,0%))}
+body[data-motion-brand="8"] .ora-aperture:before{content:"";position:absolute;inset:5% auto 5% var(--ora-line-position,15%);width:1px;background:linear-gradient(transparent,#d3c4a75c,transparent);z-index:1;pointer-events:none}
+body[data-motion-brand="8"] .product-focus.ora-aperture>img{clip-path:inset(0 var(--ora-slit,0%) 0 0)}
+body[data-motion-brand="8"] .article-body>.ora-rule-decoration{inset:0 auto 0 -20px;width:1px;height:auto;overflow:hidden}
+body[data-motion-brand="8"] .article-body>.ora-rule-decoration>i{width:1px;height:100%;transform:scaleY(var(--ora-rule,.18));transform-origin:top}
+body[data-motion-brand="8"] .article-body blockquote>.ora-dial-decoration{width:80px;inset:-20px -20px auto auto;z-index:-1;opacity:.25}
+body[data-motion-brand="8"] .atelier-statement>.ora-dial-decoration{width:22%;inset:10% 6% auto auto;z-index:-1;opacity:.2}
+body[data-motion-brand="8"] .studio-panel>.ora-rule-decoration{inset:0 0 auto;z-index:2}
+body[data-motion-brand="8"] .appointment-form label>.ora-rule-decoration{inset:auto 0 -5px;opacity:.35}
+body[data-motion-brand="8"] .appointment-form label:focus-within>.ora-rule-decoration{opacity:1}
+body[data-motion-brand="8"] .checkout-light{--ora-metal:#695138;--ora-line:#273d4b38;--ora-muted:#425968;--ora-ink:#142c40}
+body[data-motion-brand="8"] .ora-stamp-decoration{position:absolute;right:16px;top:-35px;display:grid;place-items:center;width:90px;height:90px;color:var(--ora-metal);pointer-events:none;transform:rotate(var(--ora-turn,-12deg));font-family:"DM Sans",sans-serif;background:#0a1721ef;border-radius:50%;border:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-stamp-decoration>i{position:absolute;inset:6px;border:1px dashed currentColor;border-radius:50%}
+body[data-motion-brand="8"] .ora-stamp-decoration>b{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:400;padding-top:10px}
+body[data-motion-brand="8"] .ora-stamp-decoration>small{font-size:4px;letter-spacing:.11em;align-self:start}
+.ora-pointer-lens{position:fixed;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;z-index:120;pointer-events:none;border-radius:50%;opacity:0;color:#c7b18c;isolation:isolate;transition:opacity .14s;backdrop-filter:brightness(1.13);-webkit-backdrop-filter:brightness(1.13)}
+.ora-pointer-lens.ora-pointer-visible{opacity:.86}.ora-pointer-ticks{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from 0deg,currentColor 0deg 1deg,transparent 1deg 15deg);mask:radial-gradient(transparent 61%,#000 62% 67%,transparent 68%);transform:rotate(var(--ora-cursor-turn,0deg))}.ora-pointer-lens>i{position:absolute;inset:7px;border:1px solid #c7b18c60;border-radius:50%}.ora-pointer-lens>b{position:absolute;inset:0;display:grid;place-items:center;font:12px/1 monospace;font-weight:400}
+@media(max-height:740px) and (min-width:761px){
+ body[data-motion-brand="8"] .ora-chapter-index,body[data-motion-brand="8"] .ora-calibration{height:auto;min-height:0}
+ body[data-motion-brand="8"] .ora-index-stage,body[data-motion-brand="8"] .ora-calibration-stage{position:relative;top:auto;height:auto;padding-block:40px;min-height:0;overflow:visible}
+ body[data-motion-brand="8"] .ora-index-copy h2,body[data-motion-brand="8"] .ora-calibration-copy h2{font-size:54px;margin-block:16px}
+ body[data-motion-brand="8"] .ora-index-notes{margin-top:14px}
+ body[data-motion-brand="8"] .ora-index-notes>a{padding-block:10px;min-height:52px}
+ body[data-motion-brand="8"] .ora-index-art,body[data-motion-brand="8"] .ora-calibration-art{max-width:450px}
+}
+@media(max-width:760px){
+ body[data-motion-brand="8"] .ora-arrival{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:45px 6% 65px;gap:28px}
+ body[data-motion-brand="8"] .ora-arrival-copy{padding:0}.ora-arrival .ora-kicker{font-size:7px!important}
+ body[data-motion-brand="8"] .ora-arrival-title{font-size:clamp(62px,14vw,104px);margin:25px 0}
+ body[data-motion-brand="8"] .ora-arrival-note{font-size:11px;line-height:1.8}.ora-arrival .ora-link{font-size:11px}
+ body[data-motion-brand="8"] .ora-arrival-image{height:105vw;max-height:570px}
+ body[data-motion-brand="8"] .ora-arrival-image figcaption{font-size:6px;padding:12px;gap:12px;flex-wrap:wrap}
+ body[data-motion-brand="8"] .ora-arrival-measure{bottom:23px;font-size:5px}
+ body[data-motion-brand="8"] .ora-chapter-index,body[data-motion-brand="8"] .ora-calibration{height:auto;min-height:0}
+ body[data-motion-brand="8"] .ora-index-stage,body[data-motion-brand="8"] .ora-calibration-stage{position:relative;top:auto;height:auto;min-height:0;display:flex;flex-direction:column;padding:55px 6%;gap:35px;overflow:hidden}
+ body[data-motion-brand="8"] .ora-index-copy{width:100%}.ora-index-copy h2,.ora-calibration-copy h2{font-size:57px!important}.ora-index-copy>p,.ora-calibration-copy>p{font-size:11px!important}
+ body[data-motion-brand="8"] .ora-index-notes{max-width:none;margin-top:22px}.ora-index-notes>a{padding:14px 12px!important;min-height:58px!important}.ora-index-notes>a strong{font-size:22px!important}
+ body[data-motion-brand="8"] .ora-index-art{width:95%;max-width:440px}.ora-index-readout{font-size:48px!important}.ora-dial-coordinate{font-size:5px!important}
+ body[data-motion-brand="8"] .ora-calibration-art{width:94%;max-width:440px}.ora-calibration-copy{width:100%}
+ body[data-motion-brand="8"] .ora-calibration-centre{font-size:110px}.ora-calibration-centre small{font-size:5px!important;margin-top:13px!important}
+ body[data-motion-brand="8"] .ora-spec-tag{font-size:4px;max-width:112px;padding:5px}.ora-spec-two{right:-5%!important}.ora-calibration-caption{margin-top:25px!important}
+ body[data-motion-brand="8"] .page-head>.ora-dial-decoration,body[data-motion-brand="8"] .article-header>.ora-dial-decoration{width:140px;top:30px;right:-5px;opacity:.17}
+ body[data-motion-brand="8"] .ora-dial-decoration{width:75px}.ora-stamp-decoration{width:68px!important;height:68px!important;right:10px!important;top:-24px!important}.ora-stamp-decoration>b{font-size:22px!important}.ora-stamp-decoration>small{font-size:3px!important}
+ body[data-motion-brand="8"] .ora-aperture>img{transform:translateX(calc(var(--ora-aperture-x,0%) * .4)) scale(var(--ora-aperture-scale,1.04))}
+ body[data-motion-brand="8"] .article-body>.ora-rule-decoration{left:6px}
+ .ora-pointer-lens{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ body[data-motion-brand="8"] .ora-chapter-index,body[data-motion-brand="8"] .ora-calibration{height:auto;min-height:0}
+ body[data-motion-brand="8"] .ora-index-stage,body[data-motion-brand="8"] .ora-calibration-stage{position:relative;top:auto;height:auto;min-height:0;padding-block:65px}
+ body[data-motion-brand="8"] .ora-arrival-image>img,body[data-motion-brand="8"] .ora-aperture>img,body[data-motion-brand="8"] .ora-reference-study .card-image .product-photo,body[data-motion-brand="8"] .ora-plinth-study .card-image .product-photo{transform:none;clip-path:none}
+ body[data-motion-brand="8"] .ora-index-art>figure>img{transform:none}
+ .ora-pointer-lens{display:none}
+}
+
+/* Inner craftsmanship: photographs, solid material studies and considered
+   presentation. The commerce and live 3D controls keep their original boxes. */
+body[data-motion-brand="8"] :is(.product-layout,.catalogue-tools,.account-layout,.checkout-layout,.appointment-layout)>*{min-width:0}
+body[data-motion-brand="8"] :is(.product-purchase h1,.page-head h1,.article-header h1,.account-entry h1){overflow-wrap:break-word;max-width:100%}
+body[data-motion-brand="8"] .product-purchase h1{font-size:clamp(62px,6.6vw,112px);line-height:.96}
+body[data-motion-brand="8"] .product-purchase :is(.product-description,details p){line-height:1.85}
+body[data-motion-brand="8"] :is(.gallery-caption,.gallery-ref,.product-price small,.purchase-note){font-size:clamp(8px,.61vw,10px);line-height:1.7}
+body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints,.ora-care-study,.ora-collection-context){box-sizing:border-box;color:var(--ora-ink);margin-block:85px;isolation:isolate}
+body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header{max-width:950px;margin-bottom:45px}
+body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header h2,body[data-motion-brand="8"] :is(.ora-care-study,.ora-collection-context)>div h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(49px,5.9vw,92px);line-height:1.02;letter-spacing:-.045em;margin:24px 0;overflow-wrap:break-word}
+body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header p,body[data-motion-brand="8"] :is(.ora-care-study,.ora-collection-context)>div p{max-width:650px;color:var(--ora-muted);font-size:13px;line-height:1.9}
+body[data-motion-brand="8"] .ora-specimen-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;min-width:0}
+body[data-motion-brand="8"] .ora-specimen-layout>figure{min-width:0;margin:0;height:610px;position:relative;box-sizing:border-box}
+body[data-motion-brand="8"] .ora-specimen-portrait{background:#162a35;overflow:clip;padding:26px 24px 90px;perspective:1000px}
+body[data-motion-brand="8"] .ora-specimen-mount{height:100%;min-height:0;position:relative;box-shadow:0 16px 50px #0004;transform:rotateX(var(--craft-pointer-rx,0deg)) rotateY(var(--craft-pointer-ry,0deg));transform-origin:center}
+body[data-motion-brand="8"] .ora-specimen-mount>.product-photo{width:100%;height:100%}
+body[data-motion-brand="8"] .ora-specimen-mount svg{width:100%;height:100%;display:block}
+body[data-motion-brand="8"] :is(.ora-specimen-portrait,.ora-study-view)>figcaption{position:absolute;left:25px;right:25px;bottom:25px;font-size:12px;line-height:1.5;color:var(--ora-ink);z-index:3}
+body[data-motion-brand="8"] :is(.ora-specimen-portrait,.ora-study-view)>figcaption>span{display:block;font-size:7px;letter-spacing:.09em;color:var(--ora-muted);margin-top:10px;line-height:1.7}
+body[data-motion-brand="8"] .ora-specimen-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin:0;padding:30px 0;border-bottom:1px solid var(--ora-line)}
+body[data-motion-brand="8"] .ora-specimen-facts>div{min-width:0}.ora-specimen-facts dt{font-size:10px;color:var(--ora-muted);margin-bottom:10px}.ora-specimen-facts dd{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1.3;margin:0;overflow-wrap:break-word}
+body[data-motion-brand="8"] .ora-study-view{height:580px;position:relative;perspective:1100px;overflow:clip;margin:0;background:radial-gradient(ellipse at var(--craft-light-position,50%) 25%,#9fa9a321,transparent 56%),linear-gradient(135deg,#182b35,#091823);isolation:isolate}
+body[data-motion-brand="8"] .ora-study-assembly{position:absolute;inset:0 0 80px;transform-style:preserve-3d;perspective:1100px}
+body[data-motion-brand="8"] :is(.ora-model-watch,.ora-model-arc,.ora-model-form){position:relative;transform-style:preserve-3d;transform:rotateX(calc(var(--craft-rx,22deg) + var(--craft-pointer-rx,0deg))) rotateY(calc(var(--craft-ry,-7deg) + var(--craft-pointer-ry,0deg))) rotateZ(var(--craft-rz,-7deg));margin:auto}
+body[data-motion-brand="8"] .ora-model-watch{width:252px;height:390px;top:calc(50% - 185px)}
+body[data-motion-brand="8"] .ora-model-strap{position:absolute;inset:-34px 85px -22px;background:repeating-linear-gradient(0deg,#5d6f76 0 7px,#c2c9c4 8px 15px,#53656c 17px 19px);border-inline:3px solid #b9c3bf;border-radius:15px;transform:translateZ(-24px);box-shadow:4px 14px 17px #0005}
+body[data-motion-brand="8"] .ora-model-leather .ora-model-strap{background:repeating-linear-gradient(90deg,#382b23 0 1px,#5c4330 2px 5px);border-color:#654d36}
+body[data-motion-brand="8"] .ora-model-case{position:absolute;inset:64px 0 auto;height:252px;border-radius:68px;background:linear-gradient(135deg,#e0e0c8,#829597 25%,#d2d3bc 36%,#4d646a 65%,#bac4b8 85%);box-shadow:inset 0 0 0 4px #d4d9c788,inset 0 0 0 14px #384d55,inset 0 0 0 19px #ced3bf,5px 9px 0 #66777b,9px 17px 18px #0007}
+body[data-motion-brand="8"] .ora-model-case:after{content:"";position:absolute;width:19px;height:38px;right:-18px;top:106px;background:repeating-linear-gradient(0deg,#80918b 0 2px,#d7d4b9 3px 4px);border-radius:4px;box-shadow:4px 3px 5px #0005}
+body[data-motion-brand="8"] .ora-model-solstice .ora-model-case{background:linear-gradient(135deg,#e7d8b4,#a18b5c 25%,#d8c69b 36%,#776d4f 65%,#c7b58b 85%);box-shadow:inset 0 0 0 4px #e6d3a988,inset 0 0 0 14px #796e4b,inset 0 0 0 19px #d4c29a,5px 9px 0 #8d7b55,9px 17px 18px #0007}
+body[data-motion-brand="8"] .ora-model-umbra .ora-model-case{background:linear-gradient(135deg,#66726b,#283a3c 25%,#51625e 36%,#14292f 65%,#465b58 85%);box-shadow:inset 0 0 0 4px #78867a66,inset 0 0 0 14px #182c31,inset 0 0 0 19px #465953,5px 9px 0 #1c3237,9px 17px 18px #0007}
+body[data-motion-brand="8"] .ora-model-dial{position:absolute;inset:84px 20px auto;height:212px;border-radius:50%;background:repeating-conic-gradient(from 10deg,#dce4d709 0deg .4deg,transparent .5deg 3deg),radial-gradient(circle at 40% 25%,#e0d8bc28,transparent 70%),var(--model-dial,#26352f);border:2px solid #d1d4b8;box-shadow:0 4px 11px #0009;transform:translateZ(var(--craft-gap,18px));color:#dfddbd}
+body[data-motion-brand="8"] .ora-model-dial>i{position:absolute;left:calc(50% - 1px);top:10px;width:2px;height:13px;background:#d4d9c6;transform-origin:1px 94px;transform:rotate(calc(var(--hour)*30deg));box-shadow:1px 1px 1px #0008}
+body[data-motion-brand="8"] .ora-model-dial>span{position:absolute;top:40px;left:0;right:0;text-align:center;font:25px/1.1 "Cormorant Garamond",serif;letter-spacing:.04em}
+body[data-motion-brand="8"] .ora-model-dial>span small{display:block;font:5px/1.5 "DM Sans",sans-serif;letter-spacing:.12em;margin-top:5px}
+body[data-motion-brand="8"] .ora-model-dial>b{position:absolute;left:50%;top:50%;width:3px;background:linear-gradient(90deg,#f2e6c4,#9da99a);transform-origin:50% 100%;box-shadow:2px 2px 3px #0005}
+body[data-motion-brand="8"] .ora-model-hour{height:51px;transform:translate(-50%,-100%) rotate(-52deg)}
+body[data-motion-brand="8"] .ora-model-minute{height:73px;transform:translate(-50%,-100%) rotate(43deg)}
+body[data-motion-brand="8"] .ora-model-dial>em{position:absolute;left:calc(50% - 4px);top:calc(50% - 4px);width:8px;height:8px;background:#e3dcc3;border-radius:50%;box-shadow:0 1px 3px #0008}
+body[data-motion-brand="8"] .ora-model-glass{position:absolute;inset:75px 10px auto;height:232px;border-radius:50%;border:1px solid #dbeae58c;background:linear-gradient(135deg,#def4f51c 5%,#fff0 35% 50%,#def4f527 51%,#fff0 55% 70%,#fff1);transform:translateZ(calc(var(--craft-gap,18px)*2));box-shadow:inset 3px 4px 12px #e2e5cf26,0 4px 10px #0004}
+body[data-motion-brand="8"] .ora-model-ground{position:absolute;inset:auto -10px 50px;height:100px;border-radius:50%;background:#0003;filter:blur(16px);transform:translateZ(-40px)}
+body[data-motion-brand="8"] .ora-model-arc{width:270px;height:350px;top:calc(50% - 165px)}
+body[data-motion-brand="8"] .ora-model-stone{position:absolute;inset:12px 0 13px;border-radius:130px 130px 10px 10px;background:repeating-linear-gradient(5deg,#d6c8a7 0 3px,#bfb192 4px 5px,#dfd1b1 6px 14px,#b9ad96 15px 17px);box-shadow:inset 10px 1px 24px #f6e7c677,15px 17px 0 #887d65,20px 23px 25px #0005}
+body[data-motion-brand="8"] .ora-model-clock{position:absolute;left:47px;top:85px;width:176px;height:176px;border-radius:50%;background:radial-gradient(circle,#d9c487,#9c824b);box-shadow:inset 0 0 0 6px #b79a5e,inset 0 0 0 8px #d7c899,0 5px 16px #0005;transform:translateZ(var(--craft-gap,15px))}
+body[data-motion-brand="8"] .ora-model-clock:before{content:"";position:absolute;inset:13px;border-radius:50%;background:repeating-conic-gradient(#6d623e 0deg 1deg,transparent 1.1deg 30deg);mask:radial-gradient(transparent 66%,#000 67% 72%,transparent 73%)}
+body[data-motion-brand="8"] .ora-model-clock :is(i,em){position:absolute;left:50%;bottom:50%;width:3px;height:48px;background:#383e31;transform-origin:bottom;transform:rotate(-52deg)}
+body[data-motion-brand="8"] .ora-model-clock em{height:63px;transform:rotate(42deg)}
+body[data-motion-brand="8"] .ora-model-clock>span{position:absolute;top:34px;left:0;right:0;text-align:center;color:#645838;font:17px/1 "Cormorant Garamond",serif}
+body[data-motion-brand="8"] .ora-model-plinth{position:absolute;bottom:8px;left:-12px;right:-12px;height:24px;border-radius:3px;background:linear-gradient(#d8ccaf,#938a74);transform:translateZ(-10px);box-shadow:9px 12px 20px #0004}
+body[data-motion-brand="8"] .ora-model-form{width:335px;height:230px;top:calc(50% - 90px)}
+body[data-motion-brand="8"] .ora-model-bowl{position:absolute;inset:45px 0 0;border-radius:50%;background:radial-gradient(ellipse at 40% 25%,#a8ac8e,#53685c 55%,#a4a88c 70%,#3b5149);box-shadow:9px 20px 0 #3d5147,14px 29px 25px #0007}
+body[data-motion-brand="8"] .ora-model-lip{position:absolute;inset:40px 0 auto;height:150px;border-radius:50%;border:5px solid #9da78b;background:linear-gradient(0deg,#263b3111,#c8ceb855);transform:translateZ(calc(var(--craft-gap,15px)*.4))}
+body[data-motion-brand="8"] .ora-model-basin{position:absolute;inset:54px 18px auto;height:122px;border-radius:50%;background:radial-gradient(ellipse at 60% 70%,#aab69911,#334f434f),repeating-linear-gradient(35deg,#788d7220 0 3px,#354f4310 4px 7px);box-shadow:inset 3px 9px 12px #142e2866;transform:translateZ(calc(var(--craft-gap,15px)*.3))}
+body[data-motion-brand="8"] .ora-model-shadow{position:absolute;inset:auto 15px 5px;height:80px;border-radius:50%;filter:blur(12px);background:#0005;transform:translateZ(-30px)}
+body[data-motion-brand="8"] .ora-craft-photo{position:relative;isolation:isolate;overflow:clip}
+body[data-motion-brand="8"] .ora-craft-photo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 25%,#dce8d91c 45%,transparent 65%);background-size:220% 100%;background-position:var(--craft-light-position,50%) 0;z-index:2}
+body[data-motion-brand="8"] .ora-craft-photo>img,body[data-motion-brand="8"] .ora-craft-photo .product-photo>svg{translate:0 var(--craft-photo-y,0px);rotate:var(--craft-photo-turn,0deg);transform-origin:center}
+body[data-motion-brand="8"] .ora-collection-specimen{perspective:1000px;background:#1b2c34}
+body[data-motion-brand="8"] .ora-collection-specimen .card-image .product-photo>svg{rotate:calc(var(--craft-shelf,0)*3deg);scale:1.025}
+body[data-motion-brand="8"] .ora-collection-context{display:grid;grid-template-columns:1.1fr .9fr;gap:7%;align-items:center;margin-top:70px}
+body[data-motion-brand="8"] .ora-collection-context>figure{margin:0;height:540px;min-width:0;background:#11242f}
+body[data-motion-brand="8"] .ora-collection-context>figure>img{width:100%;height:100%;object-fit:cover;scale:1.05}
+body[data-motion-brand="8"] .ora-material-bench{padding-block:30px}
+body[data-motion-brand="8"] .ora-swatch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+body[data-motion-brand="8"] .ora-swatch-study{background:#142731;border:1px solid #9caeac25;color:var(--ora-ink);padding:0 20px 25px;position:relative;text-align:left;min-width:0;min-height:290px;box-sizing:border-box;overflow:visible}
+body[data-motion-brand="8"] .ora-swatch-study[aria-pressed="true"]{background:#263a42;border-color:#c2ab88;box-shadow:0 12px 35px #0002}
+body[data-motion-brand="8"] .ora-swatch-space{height:210px;display:block;position:relative;perspective:800px;transform-style:preserve-3d;pointer-events:none;transform:rotateX(var(--swatch-rx,20deg)) rotateY(var(--swatch-ry,0deg)) translateY(calc(var(--swatch-lift,0px)*-1))}
+body[data-motion-brand="8"] .ora-swatch-space>i{position:absolute;inset:35px 4% 32px;display:block;border-radius:5px;transform-style:preserve-3d}
+body[data-motion-brand="8"] .ora-swatch-back{background:#71827f;transform:translateZ(-12px);box-shadow:12px 24px 30px #0004}
+body[data-motion-brand="8"] .ora-swatch-top{background:repeating-linear-gradient(2deg,#aebbb1 0 .5px,#748b8533 1px,#aab8b0 2px),linear-gradient(135deg,#ccd0bd,#5e7776);transform:translateZ(8px);box-shadow:inset 0 0 0 1px #d9e0cc66}
+body[data-motion-brand="8"] .ora-swatch-ceramic .ora-swatch-back{background:#222f32}
+body[data-motion-brand="8"] .ora-swatch-ceramic .ora-swatch-top{background:radial-gradient(ellipse at 30% 15%,#596462,#27373a 45%,#111f25 80%);box-shadow:inset 0 0 0 2px #9daaa344}
+body[data-motion-brand="8"] .ora-swatch-stone .ora-swatch-back{background:#8a8069}
+body[data-motion-brand="8"] .ora-swatch-stone .ora-swatch-top{background:repeating-linear-gradient(8deg,#d2c5a7 0 4px,#a79d8740 6px 8px,#d8cfb6 10px 18px),#c0b398}
+body[data-motion-brand="8"] .ora-swatch-patina .ora-swatch-back{background:#435a4c}
+body[data-motion-brand="8"] .ora-swatch-patina .ora-swatch-top{background:radial-gradient(ellipse at 25% 35%,#b2b89044,transparent 55%),repeating-linear-gradient(37deg,#536d5a20 0 3px,#354e4520 4px 7px),#7a9179}
+body[data-motion-brand="8"] .ora-swatch-beam{transform:translateZ(9px);background:linear-gradient(110deg,transparent 20%,#e9f0d337 46%,transparent 70%);background-size:230% 100%;background-position:var(--craft-light-position,50%) 0;pointer-events:none}
+body[data-motion-brand="8"] .ora-swatch-copy{display:block;position:relative;z-index:2}
+body[data-motion-brand="8"] .ora-swatch-copy strong{font:30px/1.1 "Cormorant Garamond",serif;display:block;font-weight:400}
+body[data-motion-brand="8"] .ora-swatch-copy small{font-size:10px;line-height:1.8;color:var(--ora-muted);display:block;margin-top:12px}
+body[data-motion-brand="8"] .ora-print-collage{display:grid;grid-template-columns:1.15fr .85fr;gap:5%;align-items:start;padding-block:25px 45px}
+body[data-motion-brand="8"] .ora-print-collage>figure{margin:0;padding:14px 14px 22px;background:#d0d5c8;color:#142a34;box-shadow:0 14px 40px #0003;translate:0 var(--craft-print-y,0px);rotate:var(--craft-print-angle,0deg);transform:rotateX(var(--craft-pointer-rx,0deg)) rotateY(var(--craft-pointer-ry,0deg));min-width:0}
+body[data-motion-brand="8"] .ora-print-collage>figure:nth-child(2){margin-top:110px}
+body[data-motion-brand="8"] .ora-print-collage img{width:100%;height:440px;object-fit:cover;object-position:65% center}
+body[data-motion-brand="8"] .ora-print-collage figcaption{font-size:8px;letter-spacing:.09em;line-height:1.7;padding-top:18px}
+body[data-motion-brand="8"] .ora-journal-print{background:#c6cec5;box-shadow:0 14px 35px #0002}
+body[data-motion-brand="8"] .ora-journal-print>img{scale:1.04}
+body[data-motion-brand="8"] .ora-editorial-plate{margin:55px 0;background:#cfdbd1;color:#172e37;padding:13px 13px 24px;box-shadow:0 15px 42px #0003;transform:perspective(900px) rotateX(var(--craft-pointer-rx,0deg)) rotateY(var(--craft-pointer-ry,0deg))}
+body[data-motion-brand="8"] .ora-editorial-plate>img{width:100%;height:410px;object-fit:cover;object-position:65% center;scale:1.035}
+body[data-motion-brand="8"] .ora-editorial-plate>figcaption{position:relative;z-index:3;background:#cfdbd1;padding:24px 10px 0}
+body[data-motion-brand="8"] .ora-editorial-plate>figcaption strong{display:block;font:30px/1.1 "Cormorant Garamond",serif;font-weight:400}
+body[data-motion-brand="8"] .ora-editorial-plate>figcaption span{display:block;font-size:7px;letter-spacing:.09em;margin-top:12px;line-height:1.7}
+body[data-motion-brand="8"] .ora-article-spread{overflow:clip}
+body[data-motion-brand="8"] .ora-care-study{display:grid;grid-template-columns:1fr .8fr;gap:8%;align-items:center}
+body[data-motion-brand="8"] .ora-care-study>.ora-study-view{min-width:0}
+body[data-motion-brand="8"] .ora-private-studio>img,body[data-motion-brand="8"] .ora-collector-window>img{scale:1.04}
+body[data-motion-brand="8"] .ora-collector-window:after{background:linear-gradient(120deg,#c3d7cc18,transparent 38%,#09192320);box-shadow:inset 0 0 80px #06131d66}
+body[data-motion-brand="8"] .ora-presentation-study{margin:0 0 28px;position:relative;min-width:0;isolation:isolate}
+body[data-motion-brand="8"] .ora-presentation-space{height:260px;position:relative;perspective:850px;background:radial-gradient(ellipse at 50% 60%,#81978c19,transparent 66%);overflow:clip}
+body[data-motion-brand="8"] .ora-presentation-box{position:absolute;width:220px;height:150px;top:60px;left:calc(50% - 110px);transform-style:preserve-3d;transform:rotateX(48deg) rotateZ(var(--box-turn,-12deg))}
+body[data-motion-brand="8"] .ora-presentation-box>i{position:absolute;inset:0;border-radius:7px;transform-style:preserve-3d}
+body[data-motion-brand="8"] .ora-box-base{background:linear-gradient(135deg,#465954,#132c32);box-shadow:0 6px 0 #152e34,0 13px 0 #0e242c,6px 25px 25px #0005}
+body[data-motion-brand="8"] .ora-box-liner{inset:10px!important;background:linear-gradient(135deg,#65776a,#2f4942);box-shadow:inset 0 0 0 8px #93a18a22;transform:translateZ(4px)}
+body[data-motion-brand="8"] .ora-box-lid{background:repeating-linear-gradient(35deg,#a1b19b04 0 1px,transparent 2px 5px),linear-gradient(130deg,#3d5650,#1c373a);box-shadow:inset 0 0 0 1px #c6cbb94d,0 5px 0 #0b242b,6px 15px 20px #0004;transform:translate3d(0,calc(var(--box-open,.25)*-36px),calc(16px + var(--box-open,.25)*67px)) rotateX(calc(var(--box-open,.25)*-8deg))}
+body[data-motion-brand="8"] .ora-box-lid>b{position:absolute;inset:0;display:grid;place-items:center;color:#d8d9bd;font:36px/1 "Cormorant Garamond",serif;font-style:normal;font-weight:400;letter-spacing:.06em}
+body[data-motion-brand="8"] .ora-box-ribbon{inset:67px -5px auto!important;height:16px;background:linear-gradient(0deg,#b9bda2,#d0d1b3);transform:translateZ(7px);box-shadow:0 4px 6px #0004}
+body[data-motion-brand="8"] .ora-presentation-study>figcaption{font:23px/1.2 "Cormorant Garamond",serif;text-align:center;color:inherit}
+body[data-motion-brand="8"] .ora-presentation-study>figcaption>span{font:8px/1.8 "DM Sans",sans-serif;display:block;letter-spacing:.09em;color:var(--ora-muted);margin-top:10px}
+body[data-motion-brand="8"] .checkout-light .order-summary .ora-presentation-study{--ora-muted:#b6c6cd;color:#e3ecee}
+body[data-motion-brand="8"] .ora-presentation-compact .ora-presentation-space{height:230px}
+body[data-motion-brand="8"] .ora-presentation-compact .ora-presentation-box{scale:.84;top:42px}
+body[data-motion-brand="8"] .checkout-light .ora-presentation-space{background:radial-gradient(ellipse,#e1e6db,transparent 65%)}
+body[data-motion-brand="8"] .order-pieces>a.ora-craft-photo{overflow:clip}
+@media(max-width:1100px){
+ body[data-motion-brand="8"] .ora-swatch-grid{grid-template-columns:repeat(2,1fr)}
+ body[data-motion-brand="8"] .ora-specimen-layout>figure{height:550px}.ora-specimen-mount{min-height:0}
+ body[data-motion-brand="8"] .ora-model-watch{scale:.9}
+ body[data-motion-brand="8"] .ora-model-form{scale:.85}
+}
+@media(max-width:760px){
+ body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints,.ora-care-study,.ora-collection-context){margin-block:55px}
+ body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header{margin-bottom:28px}
+ body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header h2,body[data-motion-brand="8"] :is(.ora-care-study,.ora-collection-context)>div h2{font-size:clamp(40px,11vw,62px);line-height:1.05}
+ body[data-motion-brand="8"] :is(.ora-specimen-study,.ora-material-bench,.ora-atelier-prints)>header p,body[data-motion-brand="8"] :is(.ora-care-study,.ora-collection-context)>div p{font-size:12px}
+ body[data-motion-brand="8"] :is(.ora-specimen-layout,.ora-care-study,.ora-collection-context){grid-template-columns:1fr;gap:24px}
+ body[data-motion-brand="8"] .ora-specimen-layout>figure{height:480px}
+ body[data-motion-brand="8"] .ora-specimen-portrait{padding:15px 15px 80px}
+ body[data-motion-brand="8"] :is(.ora-specimen-portrait,.ora-study-view)>figcaption{left:18px;right:18px;bottom:20px;font-size:11px}
+ body[data-motion-brand="8"] .ora-study-view{height:470px}
+ body[data-motion-brand="8"] .ora-study-assembly{inset:0 0 70px}
+ body[data-motion-brand="8"] .ora-model-watch{scale:.82;top:calc(50% - 182px)}
+ body[data-motion-brand="8"] .ora-model-arc{scale:.78;top:calc(50% - 165px)}
+ body[data-motion-brand="8"] .ora-model-form{scale:.74;top:calc(50% - 100px)}
+ body[data-motion-brand="8"] .ora-specimen-facts{grid-template-columns:1fr;gap:20px;padding-block:25px}
+ body[data-motion-brand="8"] .ora-specimen-facts dd{font-size:25px}.ora-specimen-facts dt{font-size:10px}
+ body[data-motion-brand="8"] .ora-collection-context>figure{height:400px}
+ body[data-motion-brand="8"] .ora-swatch-grid{gap:12px}
+ body[data-motion-brand="8"] .ora-swatch-study{padding:0 13px 20px;min-height:250px}
+ body[data-motion-brand="8"] .ora-swatch-space{height:165px}
+ body[data-motion-brand="8"] .ora-swatch-space>i{inset:30px 2% 25px}
+ body[data-motion-brand="8"] .ora-swatch-copy strong{font-size:28px}.ora-swatch-copy small{font-size:9px!important}
+ body[data-motion-brand="8"] .ora-print-collage{grid-template-columns:1fr;gap:28px;padding-block:0}
+ body[data-motion-brand="8"] .ora-print-collage>figure:nth-child(2){margin:0 0 0 12%;width:88%}
+ body[data-motion-brand="8"] .ora-print-collage img{height:360px}
+ body[data-motion-brand="8"] .ora-editorial-plate{padding:10px 10px 20px;margin-block:40px}
+ body[data-motion-brand="8"] .ora-editorial-plate>img{height:310px}
+ body[data-motion-brand="8"] .ora-editorial-plate>figcaption{padding:20px 5px 0}
+ body[data-motion-brand="8"] .ora-editorial-plate>figcaption strong{font-size:27px}
+ body[data-motion-brand="8"] .ora-presentation-compact .ora-presentation-space{height:210px}
+ body[data-motion-brand="8"] .ora-presentation-compact .ora-presentation-box{scale:.76;top:35px}
+ body[data-motion-brand="8"] .product-purchase h1{font-size:64px}
+}
+@media(prefers-reduced-motion:reduce){
+ body[data-motion-brand="8"] :is(.ora-craft-photo>img,.ora-craft-photo .product-photo>svg,.ora-print-collage>figure){translate:none;rotate:none}
+ body[data-motion-brand="8"] :is(.ora-specimen-mount,.ora-editorial-plate){transform:none}
+ body[data-motion-brand="8"] .ora-swatch-space{transform:rotateX(15deg)}
+ body[data-motion-brand="8"] .ora-model-watch,body[data-motion-brand="8"] .ora-model-arc,body[data-motion-brand="8"] .ora-model-form{transform:rotateX(10deg) rotateZ(-5deg)}
+}

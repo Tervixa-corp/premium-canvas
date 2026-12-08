@@ -1,0 +1,122 @@
+[
+  {
+    "name": "bedroom",
+    "file": "bedroom.webp",
+    "source": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 385408,
+    "size": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "name": "living",
+    "file": "living.webp",
+    "source": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 316976,
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "name": "pool",
+    "file": "pool.webp",
+    "source": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 527770,
+    "size": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "name": "landscape",
+    "file": "landscape.webp",
+    "source": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 640282,
+    "size": [
+      1600,
+      1104
+    ]
+  },
+  {
+    "name": "terrace",
+    "file": "terrace.webp",
+    "source": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 218710,
+    "size": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "name": "wellbeing",
+    "file": "wellbeing.webp",
+    "source": "https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 217796,
+    "size": [
+      1280,
+      1600
+    ]
+  },
+  {
+    "name": "dining",
+    "file": "dining.webp",
+    "source": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 378258,
+    "size": [
+      1600,
+      1600
+    ]
+  },
+  {
+    "name": "architecture",
+    "file": "architecture.webp",
+    "source": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 437064,
+    "size": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "name": "shore",
+    "file": "shore.webp",
+    "source": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 158404,
+    "size": [
+      1068,
+      1600
+    ]
+  },
+  {
+    "name": "craft",
+    "file": "craft.webp",
+    "source": "https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 447460,
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "name": "cafe",
+    "file": "cafe.webp",
+    "source": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 408634,
+    "size": [
+      1600,
+      1097
+    ]
+  },
+  {
+    "name": "garden",
+    "file": "garden.webp",
+    "source": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=max&w=1600&h=1600&q=82",
+    "bytes": 347490,
+    "size": [
+      1600,
+      1067
+    ]
+  }
+]

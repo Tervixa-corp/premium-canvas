@@ -1,0 +1,299 @@
+@layer legacy{
+/* Shared spacing for public, customer and owner screens.
+   Keep primary choices above explanations; preserve 44px controls and native details. */
+:root { --canvas-nav-space:112px; }
+#root>main>.section { padding-block:34px 48px; }
+#root>main>.section>h1,.plans-page>h1 { font-size:clamp(32px,4.2vw,54px);margin:0 0 12px;line-height:1.12; }
+#root>main .plans-page>.lead { font-size:16px;line-height:1.6;margin:0 0 20px; }
+.section-title { margin-bottom:20px;gap:16px; }
+.section-title h2 { font-size:clamp(27px,3vw,38px);margin-block:8px; }
+.public-footer { padding-block:28px;gap:24px; }
+.case-grid { gap:36px; }
+.case-copy h3 { font-size:28px;margin-block:12px; }
+.case-copy p { font-size:15px;line-height:1.7; }
+.process-grid { gap:16px;margin-block:24px; }
+.process-grid>article { padding:20px; }
+.process-grid>article>span { width:36px;height:36px;margin-bottom:12px; }
+.process-grid h3 { font-size:22px;margin-block:10px; }
+.process-grid p { font-size:15px;line-height:1.65; }
+.prose h2 { font-size:25px;margin-top:28px; }
+.prose p { line-height:1.7; }
+
+.workspace .workspace-main { padding:22px 28px; }
+.workspace .workspace-top { padding:12px 18px;gap:16px;margin-bottom:16px;border-radius:18px; }
+.workspace .workspace-top h1 { font-size:clamp(25px,2.25vw,32px);margin:0;line-height:1.2; }
+.workspace .workspace-top .credits-badge { padding:8px 12px;min-width:0;font-size:14px;gap:8px; }
+.workspace .workspace-top .credits-badge small { font-size:11px; }
+.workspace .panel:not(.conversation) { padding:20px;margin-bottom:16px; }
+.workspace .panel h2 { font-size:26px;margin-block:8px 12px; }
+.workspace .panel h3 { font-size:22px;margin-block:4px 10px; }
+.workspace .panel p { font-size:15px;line-height:1.65;margin-block:10px; }
+.workspace .panel form { gap:14px; }
+.workspace .notice { padding:12px 16px;margin-block:12px;font-size:14px;line-height:1.6; }
+.workspace .dashboard-summary { padding:0 0 14px;gap:16px;align-items:center; }
+.workspace .dashboard-summary>p { margin:0;color:var(--muted);font-size:15px;line-height:1.6; }
+.workspace .project-tabs { margin:0 0 16px;gap:8px; }
+.workspace .project-tabs button { padding:9px 14px;min-height:44px; }
+.workspace .project-heading { margin:16px 0;gap:18px; }
+.workspace .project-heading h2 { font-size:28px;margin:10px 0 4px;overflow-wrap:anywhere; }
+.workspace .editor-layout { gap:18px; }
+.workspace .empty-state { padding:32px 20px; }
+.workspace .empty-state>span { width:54px;height:54px;font-size:28px; }
+.workspace .empty-state h2 { font-size:28px;margin:16px 0 10px; }
+.workspace .empty-state p { margin-bottom:18px; }
+.workspace .workspace-foot { margin-top:24px;padding-top:16px; }
+:is(.project-brief-summary,.compact-help)>summary { min-height:44px;display:list-item;padding-block:12px;cursor:pointer;color:var(--green-hover);font-weight:600;font-size:14px; }
+.project-brief-summary p { white-space:pre-wrap;overflow-wrap:anywhere;max-width:780px;font-size:15px;line-height:1.7; }
+.compact-help p { margin:8px 0 12px; }
+
+.new-project-screen .new-project-intro { display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px; }
+.new-project-intro>p { margin:0;font-size:14px;color:var(--muted);line-height:1.5; }
+.new-project-intro>.text-link { padding:6px 0;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;font-size:13px; }
+.new-project-screen .ai-invitation { margin:0 0 16px;padding:12px 16px;gap:16px;min-height:82px;border-radius:16px; }
+.ai-invitation .ai-invitation-copy { flex:1;max-width:none;min-width:0;padding:0; }
+.ai-invitation .ai-invitation-copy h3 { font-size:19px;margin:0 0 5px;line-height:1.2; }
+.ai-invitation .ai-invitation-copy p { font-size:13px;line-height:1.5; }
+.ai-invitation .ai-invitation-cta { flex-shrink:0;margin:0;gap:8px;font-size:13px;position:relative;z-index:1; }
+.ai-invitation .ai-invitation-model { position:relative;right:auto;bottom:auto;width:64px;height:54px;opacity:1;flex-shrink:0; }
+.ai-invitation .ai-invitation-model>i { width:46px;height:34px;left:4px;top:6px;border-radius:7px;box-shadow:5px 7px 12px #4f49cc1f; }
+.ai-invitation .ai-invitation-model>i:last-child { font-size:23px; }
+.ai-invitation .ai-invitation-model>i:first-child { translate:5px 10px; }
+.ai-invitation .ai-invitation-model>i:nth-child(2) { translate:3px 5px; }
+
+.compact-catalog .catalog-heading { margin:0 0 12px;align-items:center;flex-wrap:wrap;gap:8px 16px; }
+.compact-catalog .catalog-heading h2 { font-size:26px;margin:0;line-height:1.2; }
+.compact-catalog .catalog-heading>.small { font-size:13px; }
+.compact-catalog .human-plan-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start; }
+.compact-catalog .compact-plan { padding:20px;border-radius:18px;display:flex;flex-direction:column;min-width:0; }
+.compact-catalog .plan-card-heading { display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:28px; }
+.compact-catalog .plan-card-heading h3 { font-size:23px;margin:0;letter-spacing:-.04em; }
+.plan-style-tag { color:#3c34d1;background:#e6e5f5;padding:4px 7px;border-radius:7px;font-size:10px;white-space:nowrap; }
+.compact-catalog .compact-plan>strong { font-size:32px;line-height:1.12;margin-top:14px;letter-spacing:-.045em; }
+.compact-catalog .compact-plan>strong.quoted-price { font-size:25px; }
+.compact-catalog .compact-plan>strong>small { font-size:12px;margin-top:4px;line-height:1.5;letter-spacing:0; }
+.compact-catalog .compact-plan .plan-at-a-glance { font-size:14px;line-height:1.6;margin:12px 0 0;min-height:46px; }
+.plan-at-a-glance>span { display:block;font-size:12px;color:var(--muted);margin-top:3px; }
+.compact-catalog .included-care { margin:12px 0;padding:10px 12px;gap:3px; }
+.compact-catalog .included-care b { font-size:14px; }
+.compact-catalog .included-care small { font-size:12px;line-height:1.5; }
+.compact-catalog .plan-actions { display:flex;flex-wrap:wrap;gap:8px; }
+.compact-catalog .plan-actions .button { flex:1;min-height:44px;padding:10px 9px;font-size:13px;gap:6px;white-space:nowrap;justify-content:center; }
+.compact-catalog .plan-details { margin-top:10px;border-top:1px solid var(--line); }
+.compact-catalog .plan-details>summary { min-height:44px;padding:12px 0;cursor:pointer;font-size:13px;color:var(--green-hover);font-weight:600; }
+.compact-catalog .plan-details h4 { font-size:14px;margin:16px 0 6px; }
+.compact-catalog .plan-details ul { display:block;margin:4px 0 8px;line-height:1.6;font-size:13px; }
+.compact-catalog .plan-details li { padding:5px 0; }
+.compact-catalog .plan-details .scope-limits li { color:var(--muted); }
+.compact-catalog .first-project-note { display:block;margin:14px 0 8px;padding:11px 14px;border-radius:12px;font-size:13px;line-height:1.6; }
+.compact-catalog .pricing-note { font-size:13px;line-height:1.6;margin:10px 0 16px; }
+.compact-catalog .catalog-extra { margin-top:14px;border:1px solid var(--field-line);border-radius:14px;background:#ffffff88;overflow:hidden; }
+.catalog-extra>summary { display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:14px;padding:12px 16px;cursor:pointer;list-style:none; }
+.catalog-extra>summary::-webkit-details-marker { display:none; }
+.catalog-extra>summary small { display:block;font-size:12px;color:var(--muted);line-height:1.5;margin-top:3px; }
+.catalog-extra>summary b { font-size:15px; }
+.catalog-chevron { font-size:22px;transition:transform .2s; }
+.catalog-extra[open] .catalog-chevron { transform:rotate(180deg); }
+.catalog-extra-content { padding:0 16px 16px;border-top:1px solid var(--line); }
+.compact-catalog .catalog-extra-content .section-title { margin:16px 0; }
+.compact-catalog .domain-options-row { display:flex;justify-content:space-between;align-items:center;gap:20px;margin:22px 0 12px; }
+.domain-options-row h3 { margin:0 0 6px;font-size:21px; }
+.domain-options-row p { margin:0;color:var(--muted);font-size:14px;line-height:1.6; }
+.domain-options-row>.button { white-space:nowrap; }
+.compact-catalog .domain-extension-grid { margin-top:16px;gap:10px; }
+.compact-catalog .domain-extension-grid article { padding:12px;gap:6px; }
+.compact-catalog .domain-extension-grid b { font-size:23px; }
+.new-project-screen .project-brief { margin-top:24px!important;scroll-margin-top:110px; }
+
+.ai-studio .ai-idea-space,.ai-studio.ai-studio-new .ai-idea-space { margin-top:18px; }
+.ai-studio .ai-idea-space h2 { font-size:clamp(27px,3vw,39px);margin:0 0 10px; }
+.ai-studio .ai-studio-intro { font-size:15px;line-height:1.6;margin:0 0 16px; }
+.ai-studio .ai-project-name { margin:14px auto; }
+.ai-studio .ai-composer textarea { min-height:115px;padding:20px 22px 12px; }
+.ai-studio .ai-idea-chips { margin:14px 0 18px;gap:8px; }
+.ai-studio .ai-studio-shortcuts { margin-bottom:20px;padding:10px 12px; }
+.ai-studio :is(.ai-draft-section,.ai-tools-summary,.ai-human-handoff) { margin-top:20px; }
+.ai-studio :is(.ai-tools-summary,.ai-plan-options,.ai-human-handoff) { padding:20px; }
+.ai-studio .ai-section-heading { margin-bottom:16px;gap:16px; }
+.ai-studio .ai-section-heading h3,.ai-studio .ai-human-heading h3 { font-size:24px;margin-block:0 8px; }
+.ai-studio .ai-human-heading p:last-child { margin-bottom:0; }
+.ai-studio .ai-plan-card { padding:18px; }
+.ai-studio .ai-plan-card>h4 { margin-top:12px; }
+
+.workspace.admin-workspace .admin-section-heading { margin:6px 0 16px;gap:16px; }
+.workspace.admin-workspace .admin-section-heading p { margin:0; }
+.workspace.admin-workspace .admin-section-heading h2 { font-size:28px; }
+.workspace.admin-workspace .admin-metrics { gap:12px;margin:14px 0 18px; }
+.workspace.admin-workspace .admin-metrics>a { padding:16px; }
+.workspace.admin-workspace .admin-metrics strong { font-size:28px; }
+.workspace.admin-workspace .admin-overview-grid { gap:16px; }
+.workspace.admin-workspace .admin-project-filters { gap:14px; }
+.workspace.admin-workspace .admin-table th,.workspace.admin-workspace .admin-table td { padding:12px 14px; }
+.workspace.admin-workspace .admin-queue>a { padding:11px 0; }
+.workspace.admin-workspace .admin-project-state { margin:12px 0; }
+.workspace.admin-workspace .admin-delivery-grid { gap:18px; }
+.workspace.admin-workspace .admin-role-badge { padding:8px 12px;font-size:12px; }
+.workspace .detail-facts>div { padding-block:10px; }
+.workspace .customer-summary { padding:18px; }
+.workspace .customer-metrics { gap:12px; }
+.workspace .customer-metrics>article { padding:16px; }
+.workspace .guide-columns { gap:16px; }
+.workspace .invoice-list,.workspace .paid-invoice-list { margin-top:22px; }
+.workspace .invoice-list>h2,.workspace .paid-invoice-list>h2 { font-size:25px;margin-bottom:14px; }
+.workspace .conversation-heading { padding:14px 18px; }
+.workspace .chat-projects { padding:18px; }
+.workspace .chat-projects h3 { font-size:20px;margin:0 0 14px; }
+.workspace .chat-welcome { padding:24px 16px; }
+.workspace .chat-welcome h3 { font-size:22px; }
+.workspace .chat-welcome p { font-size:14px; }
+.workspace .operations-screen { gap:16px; }
+.workspace .pilot-intro { display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0; }
+.workspace .pilot-intro p { margin:4px 0 0; }
+.workspace .operations-metrics { gap:12px; }
+.workspace .operations-metrics>article { padding:16px; }
+.workspace .operations-metrics strong { font-size:26px;margin:8px 0; }
+.workspace .operations-metrics small { font-size:12px;line-height:1.5; }
+.workspace .pilot-grid { gap:16px; }
+.workspace .priority-list li { padding-bottom:12px; }
+.workspace .pilot-grid form label { margin-block:12px; }
+
+#root>main .auth-layout { padding-block:28px 44px;gap:48px;align-items:start; }
+#root>main .auth-story { padding-top:18px; }
+#root>main .auth-story h1 { font-size:clamp(34px,4.4vw,56px);line-height:1.15;margin-block:0 16px; }
+#root>main .auth-story p { font-size:16px;line-height:1.7; }
+#root>main .auth-symbol { width:100px;height:100px;margin-top:24px; }
+#root>main .auth-card { padding:26px;box-shadow:0 15px 40px #3e3a8322; }
+#root>main .auth-heading h2 { font-size:28px; }
+#root>main .auth-heading p { margin:8px 0 20px;font-size:14px;line-height:1.6; }
+#root>main .auth-card form { gap:14px; }
+#root>main .oauth-buttons { gap:10px; }
+
+.cinematic-home .cinema-track:not(.is-static) { height:300svh; }
+.cinematic-home .cinema-section { padding-block:56px; }
+.cinematic-home .cinema-section-heading { margin-bottom:24px; }
+.cinematic-home .cinema-pricing .cinema-section-heading { display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap; }
+.cinematic-home :is(.cinema-section-heading,.cinema-work-copy,.cinema-trial-copy) h2 { font-size:clamp(30px,3.6vw,46px);margin:0 0 14px;line-height:1.12; }
+.cinematic-home .cinema-section-heading>p:last-child { margin-bottom:0;line-height:1.65; }
+.cinematic-home .cinema-services-grid { gap:16px; }
+.cinematic-home .cinema-service { padding:22px; }
+.cinematic-home .cinema-service-art { height:110px;margin-bottom:12px;scale:.75;transform-origin:center top; }
+.cinematic-home .cinema-service-number { margin-block:0 12px; }
+.cinematic-home .cinema-service h3 { font-size:24px;margin-block:12px; }
+.cinematic-home .cinema-service p { margin-bottom:0;line-height:1.65; }
+.cinematic-home .cinema-plan { padding:22px; }
+.cinematic-home .cinema-plan h3 { margin-top:16px; }
+.cinematic-home .cinema-plan>p { min-height:0;margin-bottom:16px;line-height:1.6; }
+.cinematic-home .cinema-plan>strong { min-height:70px;font-size:34px; }
+.cinematic-home .cinema-plan>strong small { margin-top:8px;font-size:12px; }
+.cinematic-home .cinema-plan ul { margin-bottom:16px; }
+.cinematic-home .cinema-plan li { padding-block:6px; }
+.cinematic-home .cinema-care { margin-bottom:16px;padding:12px; }
+.cinematic-home .cinema-work-layout { gap:36px; }
+.cinematic-home .cinema-trial { gap:40px; }
+.cinematic-home .cinema-credit-card { padding:24px; }
+.cinematic-home .cinema-credit-card>strong { font-size:64px; }
+.cinematic-home .cinema-outro { padding-block:48px 56px; }
+.cinematic-home .cinema-outro-copy h2 { font-size:clamp(34px,5vw,64px);line-height:1.12;margin:0 0 20px; }
+.cinematic-home .cinema-outro-copy .button { margin-top:0; }
+
+@media(max-width:1200px) {
+ .compact-catalog .human-plan-grid { grid-template-columns:repeat(3,minmax(0,1fr));gap:10px; }
+ .compact-catalog .compact-plan { padding:16px; }
+ .compact-catalog .plan-card-heading { align-items:flex-start;flex-wrap:wrap; }
+ .compact-catalog .plan-actions .button { flex-basis:100%; }
+}
+@media(max-width:900px) {
+ :root { --canvas-nav-space:104px; }
+ .workspace .sidebar,.workspace.admin-workspace .sidebar { padding:10px 16px;gap:8px; }
+ .workspace .sidebar .workspace-menu>.mobile-menu-toggle { min-height:44px;padding-block:8px; }
+ .workspace .workspace-main { padding:16px; }
+ .workspace .workspace-top { padding:12px 14px;gap:12px;margin-bottom:12px; }
+ .workspace .workspace-top h1 { font-size:25px; }
+ .workspace .dashboard-summary { align-items:flex-start; }
+ .compact-catalog .plan-actions .button { flex-basis:auto; }
+ .compact-catalog .human-plan-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .compact-catalog .plan-style-tag { display:none; }
+ .compact-catalog .compact-plan>strong.quoted-price { font-size:22px; }
+ .new-project-screen .ai-invitation { min-height:76px;margin-bottom:14px; }
+ .cinematic-home .cinema-track:not(.is-static) { height:280svh; }
+ #root>main .auth-layout { gap:24px;padding-block:22px 36px; }
+ #root>main .auth-story { padding:0; }
+ #root>main .auth-story h1 { font-size:32px;margin-bottom:10px; }
+ #root>main .auth-symbol { display:none; }
+}
+@media(max-width:700px) {
+ .compact-catalog .human-plan-grid { grid-template-columns:1fr;gap:12px; }
+ .compact-catalog .compact-plan { padding:18px; }
+ .compact-catalog .plan-card-heading { align-items:center;flex-wrap:nowrap; }
+ .compact-catalog .plan-style-tag { display:inline-block; }
+ .compact-catalog .plan-actions .button { flex-basis:auto; }
+ .compact-catalog .compact-plan .plan-at-a-glance { min-height:0; }
+ .compact-catalog .domain-options-row { align-items:flex-start;flex-direction:column;gap:12px; }
+ .compact-catalog .domain-options-row>.button { width:100%; }
+ .workspace.admin-workspace .admin-section-heading { gap:12px; }
+ .workspace.admin-workspace .admin-metrics,.workspace .operations-metrics { grid-template-columns:repeat(2,minmax(0,1fr));gap:10px; }
+ .workspace.admin-workspace .admin-metrics>a { padding:14px; }
+ .workspace.admin-workspace .admin-metrics span { font-size:12px; }
+ .workspace .pilot-intro { align-items:flex-start; }
+ .cinematic-home .cinema-pricing .cinema-section-heading { align-items:flex-start;flex-direction:column;gap:4px; }
+}
+@media(max-width:600px) {
+ #root>main>.section { padding-block:24px 36px; }
+ #root>main>.section>h1,.plans-page>h1 { font-size:32px; }
+ .section-title { margin-bottom:16px; }
+ .workspace .workspace-top { flex-wrap:nowrap;align-items:center; }
+ .workspace .workspace-top h1 { font-size:23px; }
+ .workspace .workspace-top .credits-badge { padding:8px;font-size:12px;gap:4px;border-radius:10px; }
+ .workspace .workspace-top .credits-badge small { font-size:10px; }
+ .workspace .panel:not(.conversation) { padding:18px; }
+ .workspace .panel p { font-size:15px; }
+ .workspace .button,.compact-catalog .button,.workspace .text-link { min-height:44px; }
+ .workspace .dashboard-summary { flex-wrap:wrap;gap:10px; }
+ .workspace .dashboard-summary>p { font-size:14px; }
+ .new-project-screen .new-project-intro { gap:10px; }
+ .new-project-intro>p { font-size:13px;max-width:200px; }
+ .new-project-intro>.text-link { font-size:12px; }
+ .new-project-screen .ai-invitation { padding:12px;gap:10px;display:grid;grid-template-columns:48px minmax(0,1fr);min-height:0; }
+ .ai-invitation .ai-invitation-model { width:48px;height:44px;grid-row:1/3; }
+ .ai-invitation .ai-invitation-copy h3 { font-size:17px;margin-bottom:3px; }
+ .ai-invitation .ai-invitation-copy p { font-size:12px;line-height:1.5; }
+ .ai-invitation .ai-invitation-cta { grid-column:2;font-size:12px;margin-top:2px; }
+ .compact-catalog .catalog-heading h2 { font-size:24px; }
+ .compact-catalog .catalog-heading>.small { font-size:12px; }
+ .compact-catalog .compact-plan>strong { margin-top:10px; }
+ .compact-catalog .plan-details ul { font-size:14px; }
+ .compact-catalog .domain-extension-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .compact-catalog .domain-extension-grid article { padding:10px; }
+ .compact-catalog .domain-extension-grid span { font-size:12px; }
+ .new-project-screen .project-brief { scroll-margin-top:24px; }
+ .ai-studio .ai-idea-space,.ai-studio.ai-studio-new .ai-idea-space { margin-top:14px; }
+ .ai-studio .ai-idea-space h2 { font-size:28px; }
+ .ai-studio .ai-studio-intro { font-size:14px; }
+ .ai-studio .ai-composer textarea { min-height:115px;padding:18px 16px 10px; }
+ .ai-studio .ai-section-heading h3,.ai-studio .ai-human-heading h3 { font-size:22px; }
+ #root>main .auth-layout { gap:18px; }
+ #root>main .auth-story h1 { font-size:28px; }
+ #root>main .auth-story p { margin:0;font-size:14px; }
+ #root>main .auth-card { padding:22px; }
+ #root>main .auth-heading h2 { font-size:25px; }
+ .process-grid>article { padding:18px; }
+ .public-footer { padding-block:24px; }
+ .cinematic-home .cinema-track:not(.is-static) { height:260svh; }
+ .cinematic-home .cinema-section { padding-block:36px; }
+ .cinematic-home .cinema-service { padding:20px; }
+ .cinematic-home .cinema-service-art { height:94px;scale:.65; }
+ .cinematic-home .cinema-service h3 { font-size:22px; }
+ .cinematic-home .cinema-plan { padding:20px; }
+ .cinematic-home .cinema-plan>strong { min-height:0;font-size:32px;margin-bottom:18px; }
+ .cinematic-home .cinema-work-layout,.cinematic-home .cinema-trial { gap:24px; }
+ .cinematic-home .cinema-credit-card>strong { font-size:56px; }
+ .cinematic-home .cinema-outro { padding-block:36px 44px; }
+}
+@media(max-width:360px) {
+ .workspace .workspace-top h1 { font-size:21px; }
+ .workspace .workspace-top .credits-badge small { max-width:90px; }
+ .workspace.admin-workspace .admin-metrics>a,.workspace .operations-metrics>article { padding:12px; }
+ .compact-catalog .catalog-heading { align-items:flex-start; }
+}
+@media(prefers-reduced-motion:reduce) { .catalog-chevron { transition:none; } }
+
+}

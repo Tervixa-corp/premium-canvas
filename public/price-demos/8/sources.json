@@ -1,0 +1,198 @@
+{
+  "site": "ORA Atelier",
+  "assets": [
+    {
+      "original_public_url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+      "download_url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=80",
+      "source": "Unsplash",
+      "license_reference": "https://unsplash.com/license",
+      "downloaded_at_utc": "2026-10-15T04:11:38.559024+00:00",
+      "reference_date": "2026-10-15",
+      "http_status": 200,
+      "content_type": "image/webp",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 187426,
+      "sha256": "706b8a997d60a179bba1ee55dfc8b3fbd22f028c8c95dd4c270901da6c8f9ea8",
+      "file": "photo-1487958449943-2429e8be8625.webp",
+      "local_path": "./assets/photo-1487958449943-2429e8be8625.webp",
+      "purpose": "architecture"
+    },
+    {
+      "original_public_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+      "download_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
+      "source": "Unsplash",
+      "license_reference": "https://unsplash.com/license",
+      "downloaded_at_utc": "2026-10-15T04:11:37.817328+00:00",
+      "reference_date": "2026-10-15",
+      "http_status": 200,
+      "content_type": "image/webp",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 317322,
+      "sha256": "ea9ca57d513156f8d46c83d0c4af19dac7d484f37caebe8ed973b65ecd3416f9",
+      "file": "photo-1600210492486-724fe5c67fb0.webp",
+      "local_path": "./assets/photo-1600210492486-724fe5c67fb0.webp",
+      "purpose": "studio"
+    },
+    {
+      "original_public_url": "https://images.unsplash.com/photo-1455390582262-044cdead277a",
+      "download_url": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=80",
+      "source": "Unsplash",
+      "license_reference": "https://unsplash.com/license",
+      "downloaded_at_utc": "2026-10-15T04:11:37.360828+00:00",
+      "reference_date": "2026-10-15",
+      "http_status": 200,
+      "content_type": "image/webp",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1201,
+      "bytes": 120774,
+      "sha256": "375d9843e06a7b8f3a9bb2c1a7c6e82a3ec10fba22b792f81f48a49682fa98d4",
+      "file": "photo-1455390582262-044cdead277a.webp",
+      "local_path": "./assets/photo-1455390582262-044cdead277a.webp",
+      "purpose": "workbench"
+    },
+    {
+      "original_public_url": "https://images.unsplash.com/photo-1600210492493-0946911123ea",
+      "download_url": "https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1600&q=80",
+      "source": "Unsplash",
+      "license_reference": "https://unsplash.com/license",
+      "downloaded_at_utc": "2026-10-15T04:11:39.449010+00:00",
+      "reference_date": "2026-10-15",
+      "http_status": 200,
+      "content_type": "image/webp",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 447560,
+      "sha256": "87e6cba1e9b1254d959a952c6c7f02e0e1262e3b013c75755fd557c0fa55d45c",
+      "file": "photo-1600210492493-0946911123ea.webp",
+      "local_path": "./assets/photo-1600210492493-0946911123ea.webp",
+      "purpose": "interior"
+    },
+    {
+      "original_public_url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b",
+      "download_url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1600&q=80",
+      "source": "Unsplash",
+      "license_reference": "https://unsplash.com/license",
+      "downloaded_at_utc": "2026-10-15T04:11:37.539919+00:00",
+      "reference_date": "2026-10-15",
+      "http_status": 200,
+      "content_type": "image/webp",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 149936,
+      "sha256": "0ae27bbdc940d83c92ec4624b4a5cc5924b8803d72b96ed697dec5c68d6ce7c3",
+      "file": "photo-1518837695005-2083093ee35b.webp",
+      "local_path": "./assets/photo-1518837695005-2083093ee35b.webp",
+      "purpose": "material"
+    }
+  ],
+  "reference_date": "2026-10-15",
+  "license_reference": "https://unsplash.com/license",
+  "original_artwork": [
+    "Code-native ORA wordmark",
+    "Six detailed product SVG illustrations",
+    "Procedural Three.js watch model and generated dial/environment textures"
+  ],
+  "third_party_code": {
+    "name": "Three.js",
+    "source": "Workspace installed node_modules/three",
+    "license": "MIT",
+    "notice": "./vendor/THREE-LICENSE.txt"
+  },
+  "fonts": {
+    "stylesheet_source": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap",
+    "subsets": "latin",
+    "files": [
+      {
+        "source_url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSo.woff2",
+        "file": "./assets/fonts/font-291655adcb38.woff2",
+        "bytes": 39260,
+        "format": "woff2",
+        "sha256": "6f2f5c3b1abc3d0bb035a927f66a90ca873f94fc31c4966c8d024142c2036e55",
+        "downloaded_at_utc": "2026-10-15T04:30:52.537817+00:00"
+      },
+      {
+        "source_url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+        "file": "./assets/fonts/font-d9ec821052ff.woff2",
+        "bytes": 37640,
+        "format": "woff2",
+        "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235",
+        "downloaded_at_utc": "2026-10-15T04:30:52.537817+00:00"
+      },
+      {
+        "source_url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+        "file": "./assets/fonts/font-713ca32c3c8b.woff2",
+        "bytes": 36932,
+        "format": "woff2",
+        "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+        "downloaded_at_utc": "2026-10-15T04:30:52.540312+00:00"
+      }
+    ]
+  },
+  "generated_campaign_v3": [
+    {
+      "file": "./assets/campaign-hero-v3.webp",
+      "method": "OpenAI built-in image generation",
+      "purpose": "campaign-hero-v3",
+      "width": 1672,
+      "height": 941,
+      "bytes": 113914,
+      "sha256": "3c9ccaaac97de9bf6d6fc6fb35cc116286cca1954c9c7735c861ad04b51d6980",
+      "notes": "Original fictional product concept; no copied luxury-brand media. Format conversion only after generation."
+    },
+    {
+      "file": "./assets/campaign-macro-v3.webp",
+      "method": "OpenAI built-in image generation",
+      "purpose": "campaign-macro-v3",
+      "width": 1672,
+      "height": 941,
+      "bytes": 225186,
+      "sha256": "d05bd0993536bf63034ebd2660e6c2a3723a7d3fb6c8c7d7809269fb33957aa3",
+      "notes": "Original fictional product concept; no copied luxury-brand media. Format conversion only after generation."
+    },
+    {
+      "file": "./assets/collection-photography-v3.webp",
+      "method": "OpenAI built-in image generation",
+      "purpose": "collection-photography-v3",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 210364,
+      "sha256": "a5d79d97492ef8a44854c6e229121ee3d5a3a141b9bb2a36494bba9e0ee5cd06",
+      "notes": "Original fictional product concept; no copied luxury-brand media. Format conversion only after generation."
+    },
+    {
+      "file": "./assets/objects-photography-v3.webp",
+      "method": "OpenAI built-in image generation",
+      "purpose": "objects-photography-v3",
+      "width": 1672,
+      "height": 941,
+      "bytes": 191708,
+      "sha256": "ca22a352ae23883b0b8432336fcef71fd63d6d9f63e49114d9a097c87a63f7f0",
+      "notes": "Original fictional product concept; no copied luxury-brand media. Format conversion only after generation."
+    }
+  ],
+  "creative_rebuild_v3": {
+    "date": "2026-10-15",
+    "direction": "Ink, cool silver, restrained warm metal; original photographic concept campaign; dedicated interactive atelier",
+    "primary_references": [
+      "https://www.richardmille.com/collections/rm-67-01-automatic-extra-flat",
+      "https://www.tagheuer.com/us/en/tag-heuer-connected-calibre-e5/collection-connected.html",
+      "https://www.buildinamsterdam.com/article/unveiling-polaroids-new-showpiece-minisite",
+      "https://i2-camera.polaroid.com/",
+      "https://www.lovieawards.com/features/inside-polaroids-lovie-winning-digital-experience/"
+    ],
+    "documentation": "./DESIGN-RESEARCH.md",
+    "image_briefs": "./IMAGE-BRIEFS.md",
+    "borrowed_reference_brand_media": false,
+    "procedural_3d": "Original locally generated geometry, dial, grain and softbox environment; not a manufactured-product engineering model",
+    "runtime_fonts": [
+      "DM Sans"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model": {
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "artist": "Eric Chadwick",
+    "owner": "Darmstadt Graphics Group GmbH",
+    "year": 2024,
+    "license": "CC-BY-4.0",
+    "modifications": "Cloned materials, custom paint/rims/cabin palette, license plate and emblem meshes hidden, custom lighting/cameras/staging. No endorsement implied."
+  },
+  "images": [
+    {
+      "file": "cabin.webp",
+      "source": "OpenAI image_gen original generated interior",
+      "original": "exec-ea94652c-d075-4a62-8bbb-a6cff921ed09.png",
+      "date": "2026-10-15"
+    },
+    {
+      "file": "coast.webp",
+      "source": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+    },
+    {
+      "file": "forest.webp",
+      "source": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8"
+    }
+  ]
+}
